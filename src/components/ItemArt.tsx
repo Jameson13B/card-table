@@ -2,10 +2,12 @@ import type { PublicItem } from '../../shared/types.ts';
 import { formatPrice } from '../../shared/types.ts';
 
 /** How an item physically sits on the table: sealed box, graded slab or toploader. */
-export function ItemArt({ item, large = false }: { item: PublicItem; large?: boolean }) {
+export function ItemArt({ item, large = false, eager = false }: { item: PublicItem; large?: boolean; eager?: boolean }) {
   const src = large ? item.image : item.imageSmall;
+  // Stacked copies sit mostly hidden, and iOS may never lazy-load them.
+  const loading = eager ? 'eager' : 'lazy';
   if (item.sealed) {
-    return <img className="art-sealed" src={src} alt="" loading="lazy" draggable={false} />;
+    return <img className="art-sealed" src={src} alt="" loading={loading} draggable={false} />;
   }
   if (item.graded) {
     const [company, ...grade] = item.graded.split(/\s+/);
@@ -17,14 +19,14 @@ export function ItemArt({ item, large = false }: { item: PublicItem; large?: boo
           <span className="slab-grade">{grade.join(' ')}</span>
         </div>
         <div className="slab-well">
-          <img src={src} alt="" loading="lazy" draggable={false} />
+          <img src={src} alt="" loading={loading} draggable={false} />
         </div>
       </div>
     );
   }
   return (
     <div className="art-toploader">
-      <img src={src} alt="" loading="lazy" draggable={false} />
+      <img src={src} alt="" loading={loading} draggable={false} />
     </div>
   );
 }

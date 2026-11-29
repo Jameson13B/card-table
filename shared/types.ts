@@ -94,12 +94,14 @@ export function finalPrice(myPrice: number | null, marketPrice: number | null, l
   return roundPrice(Math.max(...candidates));
 }
 
+/** Round up to the next 50¢, like a sticker at a show ($1.17 → $1.50, $4.62 → $5). */
 function roundPrice(p: number): number {
-  // Whole dollars read like a sticker at a show; keep cents under $5.
-  return p >= 5 ? Math.round(p) : Math.round(p * 100) / 100;
+  // Trim float noise first so an exact $3.50 doesn't creep up to $4.
+  return Math.ceil(Math.round(p * 200) / 100) / 2;
 }
 
 export function formatPrice(p: number | null): string {
   if (p == null) return 'Make offer';
-  return p >= 5 ? `$${p.toLocaleString('en-US')}` : `$${p.toFixed(2)}`;
+  const cents = Number.isInteger(p) ? 0 : 2;
+  return `$${p.toLocaleString('en-US', { minimumFractionDigits: cents, maximumFractionDigits: cents })}`;
 }
