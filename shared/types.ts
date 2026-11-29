@@ -80,7 +80,8 @@ export interface InquiryRequest {
   contact: string;
   intent: Intent;
   message: string;
-  itemIds: string[];
+  /** What's in their pile and how many of each. */
+  items: { id: string; qty: number }[];
   /** Honeypot: real people leave this empty. */
   website?: string;
 }

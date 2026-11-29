@@ -117,14 +117,29 @@ const INTENT_LABEL: Record<Intent, string> = {
   sell: '🫴 Selling to you (from your Buying list)',
 };
 
+/** Pile lines from the request body; also accepts the older `itemIds` list (one each). */
+function parseItems(body: Partial<InquiryRequest> & { itemIds?: unknown }): InquiryRequest['items'] {
+  const raw: unknown[] = Array.isArray(body.items) ? body.items : Array.isArray(body.itemIds) ? body.itemIds : [];
+  return raw.slice(0, 50).flatMap((x) => {
+    if (typeof x === 'string') return [{ id: clip(x, 20), qty: 1 }];
+    if (x && typeof x === 'object' && 'id' in x) {
+      const qty = Math.floor(Number((x as { qty?: unknown }).qty));
+      return [{ id: clip((x as { id: unknown }).id, 20), qty: Number.isFinite(qty) ? Math.min(Math.max(qty, 1), 99) : 1 }];
+    }
+    return [];
+  });
+}
+
 function inquiryHtml(req: InquiryRequest): string {
-  const items = req.itemIds
-    .map((id) => catalog.items.find((i) => i.id === id))
-    .filter((i) => i !== undefined);
-  const total = items.reduce((sum, i) => sum + (priceOf(i) ?? 0), 0);
-  const lines = items.map((i) => {
+  const items = req.items.flatMap(({ id, qty }) => {
+    const item = catalog.items.find((i) => i.id === id);
+    return item ? [{ item, qty: Math.min(qty, Math.max(item.qty, 1)) }] : [];
+  });
+  const total = items.reduce((sum, { item, qty }) => sum + (priceOf(item) ?? 0) * qty, 0);
+  const lines = items.map(({ item: i, qty }) => {
     const bits = [i.number && `#${i.number}`, i.set, i.graded || i.condition].filter(Boolean).join(' · ');
-    return `<li><a href="${esc(i.tcgUrl)}">${esc(i.name)}</a> (${esc(bits)}): <strong>${esc(formatPrice(priceOf(i)))}</strong></li>`;
+    const each = qty > 1 ? ' each' : '';
+    return `<li>${qty > 1 ? `<strong>${qty} ×</strong> ` : ''}<a href="${esc(i.tcgUrl)}">${esc(i.name)}</a> (${esc(bits)}): <strong>${esc(formatPrice(priceOf(i)))}</strong>${each}</li>`;
   });
   return [
     `<p>🃏 <strong>New table inquiry</strong> from <strong>${esc(req.name)}</strong></p>`,
@@ -165,10 +180,10 @@ app.post('/api/inquiry', async (c) => {
     contact: clip(body.contact, 120),
     intent,
     message: clip(body.message, 2000),
-    itemIds: Array.isArray(body.itemIds) ? body.itemIds.slice(0, 50).map((id) => clip(id, 20)) : [],
+    items: parseItems(body),
   };
   if (!req.name || !req.contact) return c.json({ ok: false, error: 'Please add your name and how to reach you.' }, 400);
-  if (!req.message && !req.itemIds.length) return c.json({ ok: false, error: 'Add a message or some items.' }, 400);
+  if (!req.message && !req.items.length) return c.json({ ok: false, error: 'Add a message or some items.' }, 400);
 
   if (!CAMPFIRE_POST_URL) {
     console.warn('CAMPFIRE_POST_URL not set; inquiry not delivered:\n', inquiryHtml(req));

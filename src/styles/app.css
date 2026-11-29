@@ -510,24 +510,16 @@ img {
   background: #fff;
   font-size: 0.85rem;
 }
-.sticker-trade,
-.mini-trade {
-  display: inline-block;
-  padding: 3px 7px;
-  border-radius: 999px;
-  background: var(--trade);
-  color: var(--trade-ink);
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  white-space: nowrap;
-}
 .sticker-qty {
   padding: 2px 7px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.14);
+  background: rgba(10, 10, 12, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #fff;
   font-size: 0.72rem;
   font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
 }
 .tape {
   position: absolute;
@@ -615,6 +607,49 @@ img {
 }
 .kind-sealed .sticker-price {
   font-size: 0.95rem;
+}
+/* More than one in stock: extra copies stacked behind the top one */
+.is-stacked .lift {
+  isolation: isolate;
+}
+.stack-copy {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  pointer-events: none;
+  transform: translate(calc(var(--i) * 9px), calc(var(--i) * -7px)) rotate(calc(var(--i) * 2deg));
+  filter: brightness(calc(1 - var(--i) * 0.2));
+}
+.stack-copy > .art-toploader,
+.stack-copy > .art-slab {
+  width: 100%;
+}
+.kind-sealed .stack-copy {
+  transform: translate(calc(var(--i) * 12px), calc(var(--i) * -8px));
+}
+
+/* Singles and slabs: the price sticker is stuck on the toploader/slab itself */
+.kind-single .stickers,
+.kind-slab .stickers {
+  position: absolute;
+  left: 50%;
+  bottom: 3%;
+  margin: 0;
+  transform: translateX(-50%);
+  flex-wrap: nowrap;
+  gap: 4px;
+  pointer-events: none;
+}
+.kind-single .sticker-price,
+.kind-slab .sticker-price {
+  font-size: 0.9rem;
+  padding: 0 7px 1px;
+  box-shadow:
+    0 1px 1px rgba(0, 0, 0, 0.35),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.08);
 }
 
 /* ── Glass showcase ── */
@@ -1546,6 +1581,7 @@ img {
   color: var(--muted);
 }
 .intent label {
+  position: relative;
   flex: 1;
   display: grid;
   place-items: center;
@@ -1566,6 +1602,10 @@ img {
 }
 .intent input {
   position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
   opacity: 0;
   pointer-events: none;
 }
@@ -1747,4 +1787,58 @@ img {
   .bulk-box:hover .bulk-peek {
     transform: none;
   }
+}
+
+/* ── Quantity stepper (pile counts for items with more than one copy) ── */
+.qty-stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel-2);
+}
+.qty-stepper button {
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--text);
+  font-size: 1.15rem;
+  line-height: 1;
+}
+.qty-stepper button:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.08);
+}
+.qty-stepper button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+.qty-stepper output {
+  min-width: 1.6em;
+  text-align: center;
+  font-weight: 700;
+}
+.qty-stepper.is-compact button {
+  width: 30px;
+  height: 30px;
+  font-size: 1rem;
+}
+.modal-pile-qty {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1 1 100%;
+  font-weight: 600;
+}
+.modal-pile-qty .of {
+  color: var(--muted);
+  font-weight: 400;
+}
+.pile-price small {
+  display: block;
+  font-family: var(--font);
+  font-size: 0.7rem;
+  color: var(--muted);
+  text-align: right;
 }

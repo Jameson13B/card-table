@@ -1,24 +1,25 @@
 import { useLayoutEffect, useRef } from 'react';
 import type { PublicItem } from '../../shared/types.ts';
 import { formatPrice } from '../../shared/types.ts';
-import { gsap, mailtoHref, reducedMotion, subtitle } from '../lib.ts';
+import { gsap, mailtoHref, maxQty, reducedMotion, subtitle } from '../lib.ts';
 import { useDeviceTilt } from '../useDeviceTilt.ts';
-import { ItemArt, StatusTape, TradeSticker } from './ItemArt.tsx';
+import { ItemArt, StatusTape } from './ItemArt.tsx';
+import { QtyStepper } from './QtyStepper.tsx';
 import { useDialog } from './useDialog.ts';
 
 interface Props {
   item: PublicItem;
   from: HTMLElement | null;
-  inPile: boolean;
+  pileQty: number;
   email: string;
   tableName: string;
   onAdd: (item: PublicItem, from: HTMLElement) => void;
-  onRemove: (id: string) => void;
+  onSetQty: (id: string, qty: number) => void;
   onClose: () => void;
 }
 
 /** You picked something up off the table. */
-export function CardModal({ item, from, inPile, email, tableName, onAdd, onRemove, onClose }: Props) {
+export function CardModal({ item, from, pileQty, email, tableName, onAdd, onSetQty, onClose }: Props) {
   const ref = useRef<HTMLDivElement>(null);
   const holder = useRef<HTMLDivElement>(null);
   const art = useRef<HTMLDivElement>(null);
@@ -130,7 +131,6 @@ export function CardModal({ item, from, inPile, email, tableName, onAdd, onRemov
 
           <div className="modal-price">
             <span className="big-price">{formatPrice(item.price)}</span>
-            {item.trade && !sold && <TradeSticker />}
           </div>
 
           <dl className="facts">
@@ -149,8 +149,21 @@ export function CardModal({ item, from, inPile, email, tableName, onAdd, onRemov
           <div className="modal-actions">
             {sold ? (
               <p className="sold-note">This one’s already sold.</p>
-            ) : inPile ? (
-              <button type="button" className="btn btn-ghost" onClick={() => onRemove(item.id)}>
+            ) : pileQty > 0 && maxQty(item) > 1 ? (
+              <div className="modal-pile-qty">
+                <QtyStepper
+                  qty={pileQty}
+                  max={maxQty(item)}
+                  name={item.name}
+                  onDec={() => onSetQty(item.id, pileQty - 1)}
+                  onInc={() => onAdd(item, art.current?.querySelector('img') ?? art.current!)}
+                />
+                <span>
+                  in your pile <span className="of">· {maxQty(item)} available</span>
+                </span>
+              </div>
+            ) : pileQty > 0 ? (
+              <button type="button" className="btn btn-ghost" onClick={() => onSetQty(item.id, 0)}>
                 ✓ In your pile · remove
               </button>
             ) : (
@@ -164,7 +177,7 @@ export function CardModal({ item, from, inPile, email, tableName, onAdd, onRemov
               </button>
             )}
             {email && !sold && (
-              <a className="btn btn-ghost" href={mailtoHref(email, [item], tableName)}>
+              <a className="btn btn-ghost" href={mailtoHref(email, [{ item, qty: 1 }], tableName)}>
                 Ask about this
               </a>
             )}

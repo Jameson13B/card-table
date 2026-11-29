@@ -28,6 +28,18 @@ export async function sendInquiry(req: InquiryRequest): Promise<{ ok: boolean; e
   }
 }
 
+// ── Pile ─────────────────────────────────────────────────────────────────
+export interface PileLine {
+  item: PublicItem;
+  qty: number;
+}
+
+/** How many of an item someone can put in their pile. */
+export const maxQty = (item: PublicItem) => Math.max(item.qty, 1);
+
+export const pileCount = (lines: PileLine[]) => lines.reduce((n, l) => n + l.qty, 0);
+export const pileTotal = (lines: PileLine[]) => lines.reduce((s, l) => s + (l.item.price ?? 0) * l.qty, 0);
+
 // ── Display helpers ──────────────────────────────────────────────────────
 export function subtitle(item: PublicItem): string {
   return [item.number && `#${item.number}`, item.set].filter(Boolean).join(' · ');
@@ -48,15 +60,16 @@ export function sellMailtoHref(email: string, tableName: string, message: string
   return `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
-export function mailtoHref(email: string, items: PublicItem[], tableName: string): string {
-  const subject = items.length === 1 ? `${tableName}: ${items[0].name}` : `${tableName}: ${items.length} items`;
-  const total = items.reduce((s, i) => s + (i.price ?? 0), 0);
+export function mailtoHref(email: string, lines: PileLine[], tableName: string): string {
+  const count = pileCount(lines);
+  const subject = count === 1 ? `${tableName}: ${lines[0].item.name}` : `${tableName}: ${count} items`;
+  const total = pileTotal(lines);
   const body = [
     'Hi! I’m interested in:',
     '',
-    ...items.map((i) => `• ${itemLine(i)}`),
+    ...lines.map((l) => `• ${l.qty > 1 ? `${l.qty} × ` : ''}${itemLine(l.item)}${l.qty > 1 ? ' each' : ''}`),
     '',
-    items.length > 1 && total ? `Pile total: ${formatPrice(total)}` : '',
+    count > 1 && total ? `Pile total: ${formatPrice(total)}` : '',
     '',
     'Looking to: buy / trade (circle one)',
     '',
@@ -73,20 +86,18 @@ export interface Filters {
   q: string;
   kind: Kind;
   price: PriceBand;
-  tradeOnly: boolean;
   sort: Sort;
 }
 
-export const DEFAULT_FILTERS: Filters = { q: '', kind: 'all', price: 'any', tradeOnly: false, sort: 'featured' };
+export const DEFAULT_FILTERS: Filters = { q: '', kind: 'all', price: 'any', sort: 'featured' };
 
 export function isFiltering(f: Filters): boolean {
-  return Boolean(f.q.trim()) || f.kind !== 'all' || f.price !== 'any' || f.tradeOnly;
+  return Boolean(f.q.trim()) || f.kind !== 'all' || f.price !== 'any';
 }
 
 export function matches(item: PublicItem, f: Filters): boolean {
   if (f.kind === 'sealed' && !item.sealed) return false;
   if (f.kind === 'singles' && item.sealed) return false;
-  if (f.tradeOnly && !item.trade) return false;
   const p = item.price;
   if (f.price === 'u25' && !(p != null && p < 25)) return false;
   if (f.price === '25-100' && !(p != null && p >= 25 && p <= 100)) return false;

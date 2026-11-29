@@ -9,20 +9,20 @@ interface Props {
   bulkMatching: number;
   filtering: boolean;
   isMatch: (item: PublicItem) => boolean;
-  inPile: (id: string) => boolean;
+  pileQty: (id: string) => number;
   onPick: (item: PublicItem, from: HTMLElement) => void;
   onOpenBulk: () => void;
   tableName: string;
 }
 
 export function Table(props: Props) {
-  const { sealed, showcase, bulk, bulkMatching, filtering, isMatch, inPile, onPick, onOpenBulk, tableName } = props;
+  const { sealed, showcase, bulk, bulkMatching, filtering, isMatch, pileQty, onPick, onOpenBulk, tableName } = props;
   // While filtering, a section with nothing matching folds down to a strip so
   // the matches aren't buried below a shelf of faded items.
   const folded = (items: PublicItem[]) => filtering && !items.some(isMatch);
   const renderItems = (items: PublicItem[]) =>
     items.map((item) => (
-      <TableItem key={item.id} item={item} dimmed={!isMatch(item)} inPile={inPile(item.id)} onPick={onPick} />
+      <TableItem key={item.id} item={item} dimmed={!isMatch(item)} pileQty={pileQty(item.id)} onPick={onPick} />
     ));
 
   return (

@@ -70,11 +70,6 @@ export function Toolbar({ filters, onChange, matching, total }: Props) {
         </select>
       </label>
 
-      <label className="toggle">
-        <input type="checkbox" checked={filters.tradeOnly} onChange={(e) => set('tradeOnly', e.target.checked)} />
-        <span>Trade only</span>
-      </label>
-
       <p className={`match-count${active ? ' is-on' : ''}`} aria-live="polite">
         {active ? (
           <>

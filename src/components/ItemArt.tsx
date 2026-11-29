@@ -37,14 +37,6 @@ export function PriceSticker({ price, tilt = 0 }: { price: number | null; tilt?:
   );
 }
 
-export function TradeSticker() {
-  return (
-    <span className="sticker-trade" title="Open to trades">
-      TRADE <span aria-hidden>✓</span>
-    </span>
-  );
-}
-
 export function StatusTape({ status }: { status: PublicItem['status'] }) {
   if (status === 'available') return null;
   return <span className={`tape tape-${status}`}>{status === 'sold' ? 'SOLD' : 'ON HOLD'}</span>;
@@ -59,5 +51,5 @@ export function tiltFor(id: string, range = 6): number {
 
 export function itemAria(item: PublicItem): string {
   const status = item.status === 'sold' ? ', sold' : item.status === 'pending' ? ', on hold' : '';
-  return `${item.name}${item.number ? ` ${item.number}` : ''}, ${formatPrice(item.price)}${item.trade ? ', open to trades' : ''}${status}`;
+  return `${item.name}${item.number ? ` ${item.number}` : ''}, ${formatPrice(item.price)}${item.qty > 1 ? `, ${item.qty} available` : ''}${status}`;
 }

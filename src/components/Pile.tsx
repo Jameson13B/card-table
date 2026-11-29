@@ -1,17 +1,20 @@
 import { forwardRef, useRef, useState } from 'react';
-import type { Intent, PublicItem } from '../../shared/types.ts';
+import type { Intent } from '../../shared/types.ts';
 import { formatPrice } from '../../shared/types.ts';
-import { conditionLabel, mailtoHref, sellMailtoHref, sendInquiry, subtitle } from '../lib.ts';
+import { conditionLabel, mailtoHref, maxQty, pileCount, pileTotal, sellMailtoHref, sendInquiry, subtitle } from '../lib.ts';
+import type { PileLine } from '../lib.ts';
+import { QtyStepper } from './QtyStepper.tsx';
 import { useDialog } from './useDialog.ts';
 
 /** The little stack of picked-out cards sitting at the corner of the table. */
-export const PileButton = forwardRef<HTMLButtonElement, { items: PublicItem[]; onOpen: () => void }>(function PileButton(
-  { items, onOpen },
+export const PileButton = forwardRef<HTMLButtonElement, { lines: PileLine[]; onOpen: () => void }>(function PileButton(
+  { lines, onOpen },
   ref,
 ) {
-  const top = items.slice(-3);
+  const top = lines.slice(-3).map((l) => l.item);
+  const count = pileCount(lines);
   return (
-    <button type="button" className={`pile-button${items.length ? '' : ' is-empty'}`} onClick={onOpen} ref={ref}>
+    <button type="button" className={`pile-button${count ? '' : ' is-empty'}`} onClick={onOpen} ref={ref}>
       <span className="pile-stack" aria-hidden>
         {top.length === 0 && <span className="pile-ghost" />}
         {top.map((item, i) => (
@@ -20,25 +23,25 @@ export const PileButton = forwardRef<HTMLButtonElement, { items: PublicItem[]; o
       </span>
       <span className="pile-text">
         <strong>Your pile</strong>
-        <span>{items.length ? `${items.length} item${items.length === 1 ? '' : 's'}` : 'empty'}</span>
+        <span>{count ? `${count} item${count === 1 ? '' : 's'}` : 'empty'}</span>
       </span>
-      {items.length > 0 && <span className="pile-badge">{items.length}</span>}
+      {count > 0 && <span className="pile-badge">{count}</span>}
     </button>
   );
 });
 
 interface DrawerProps {
-  items: PublicItem[];
+  lines: PileLine[];
   email: string;
   tableName: string;
-  onRemove: (id: string) => void;
+  onSetQty: (id: string, qty: number) => void;
   onClear: () => void;
   onClose: () => void;
   /** Opened from the Buying sign: they're selling to you, so the pile stays out of it. */
   sell?: { message: string } | null;
 }
 
-export function PileDrawer({ items, email, tableName, onRemove, onClear, onClose, sell }: DrawerProps) {
+export function PileDrawer({ lines, email, tableName, onSetQty, onClear, onClose, sell }: DrawerProps) {
   const ref = useRef<HTMLDivElement>(null);
   useDialog(ref, onClose);
 
@@ -54,30 +57,30 @@ export function PileDrawer({ items, email, tableName, onRemove, onClear, onClose
             </button>
           </header>
           <p className="hint">Tell me what you’ve got, its condition, and what you’d want for it (cash or something off my table).</p>
-          <InquiryForm items={[]} email={email} tableName={tableName} onSent={() => {}} sellMessage={sell.message} />
+          <InquiryForm lines={[]} email={email} tableName={tableName} onSent={() => {}} sellMessage={sell.message} />
         </aside>
       </div>
     );
   }
 
-  const total = items.reduce((s, i) => s + (i.price ?? 0), 0);
-  const hasOffers = items.some((i) => i.price == null);
+  const total = pileTotal(lines);
+  const hasOffers = lines.some((l) => l.item.price == null);
 
   return (
     <div className="overlay overlay-drawer" role="dialog" aria-modal="true" aria-labelledby="pile-title" ref={ref}>
       <div className="overlay-backdrop" onClick={onClose} />
       <aside className="drawer">
         <header className="drawer-head">
-          <h2 id="pile-title">{items.length ? 'Your pile' : 'Talk to the vendor'}</h2>
+          <h2 id="pile-title">{lines.length ? 'Your pile' : 'Talk to the vendor'}</h2>
           <button type="button" className="btn-close" onClick={onClose} aria-label="Close">
             ×
           </button>
         </header>
 
-        {items.length > 0 ? (
+        {lines.length > 0 ? (
           <>
             <ul className="pile-list">
-              {items.map((item) => (
+              {lines.map(({ item, qty }) => (
                 <li key={item.id}>
                   <img src={item.imageSmall} alt="" className={item.sealed ? 'is-sealed' : ''} />
                   <span className="pile-info">
@@ -85,10 +88,24 @@ export function PileDrawer({ items, email, tableName, onRemove, onClear, onClose
                     <span>{[subtitle(item), conditionLabel(item)].filter(Boolean).join(' · ')}</span>
                     {item.status !== 'available' && <span className="warn">{item.status === 'sold' ? 'Sold' : 'On hold'}</span>}
                   </span>
-                  <span className="pile-price">{formatPrice(item.price)}</span>
-                  <button type="button" className="pile-remove" onClick={() => onRemove(item.id)} aria-label={`Remove ${item.name}`}>
-                    ×
-                  </button>
+                  <span className="pile-price">
+                    {formatPrice(item.price == null ? null : item.price * qty)}
+                    {qty > 1 && item.price != null && <small>{formatPrice(item.price)} ea</small>}
+                  </span>
+                  {maxQty(item) > 1 ? (
+                    <QtyStepper
+                      className="is-compact"
+                      qty={qty}
+                      max={maxQty(item)}
+                      name={item.name}
+                      onDec={() => onSetQty(item.id, qty - 1)}
+                      onInc={() => onSetQty(item.id, Math.min(qty + 1, maxQty(item)))}
+                    />
+                  ) : (
+                    <button type="button" className="pile-remove" onClick={() => onSetQty(item.id, 0)} aria-label={`Remove ${item.name}`}>
+                      ×
+                    </button>
+                  )}
                 </li>
               ))}
             </ul>
@@ -102,7 +119,7 @@ export function PileDrawer({ items, email, tableName, onRemove, onClear, onClose
           <p className="hint">Your pile is empty. Pick things up off the table to add them, or just send a question below.</p>
         )}
 
-        <InquiryForm items={items} email={email} tableName={tableName} onSent={onClear} />
+        <InquiryForm lines={lines} email={email} tableName={tableName} onSent={onClear} />
       </aside>
     </div>
   );
@@ -111,7 +128,7 @@ export function PileDrawer({ items, email, tableName, onRemove, onClear, onClose
 type FormState = { kind: 'idle' } | { kind: 'sending' } | { kind: 'sent' } | { kind: 'error'; message: string };
 
 interface FormProps {
-  items: PublicItem[];
+  lines: PileLine[];
   email: string;
   tableName: string;
   onSent: () => void;
@@ -119,12 +136,12 @@ interface FormProps {
   sellMessage?: string;
 }
 
-function InquiryForm({ items, email, tableName, onSent, sellMessage }: FormProps) {
+function InquiryForm({ lines, email, tableName, onSent, sellMessage }: FormProps) {
   const selling = sellMessage != null;
   const [state, setState] = useState<FormState>({ kind: 'idle' });
   const [intent, setIntent] = useState<Intent>(selling ? 'sell' : 'either');
   const [message, setMessage] = useState(sellMessage ?? '');
-  const fallbackHref = selling ? sellMailtoHref(email, tableName, message) : mailtoHref(email, items, tableName);
+  const fallbackHref = selling ? sellMailtoHref(email, tableName, message) : mailtoHref(email, lines, tableName);
 
   if (state.kind === 'sent') {
     return (
@@ -145,7 +162,7 @@ function InquiryForm({ items, email, tableName, onSent, sellMessage }: FormProps
       message,
       website: String(f.get('website') ?? ''),
       intent,
-      itemIds: items.map((i) => i.id),
+      items: lines.map((l) => ({ id: l.item.id, qty: l.qty })),
     });
     if (res.ok) {
       setState({ kind: 'sent' });
@@ -157,7 +174,7 @@ function InquiryForm({ items, email, tableName, onSent, sellMessage }: FormProps
 
   return (
     <form className="inquiry" onSubmit={onSubmit}>
-      <h3>{selling ? 'What have you got?' : items.length ? 'Send me your pile' : 'Send a message'}</h3>
+      <h3>{selling ? 'What have you got?' : lines.length ? 'Send me your pile' : 'Send a message'}</h3>
       <label>
         Name
         <input name="name" required maxLength={80} autoComplete="name" />
@@ -179,13 +196,13 @@ function InquiryForm({ items, email, tableName, onSent, sellMessage }: FormProps
       )}
       <label>
         <span>
-          Message {items.length ? <span className="opt">(optional)</span> : null}
+          Message {lines.length ? <span className="opt">(optional)</span> : null}
         </span>
         <textarea
           name="message"
           rows={selling ? 4 : 3}
           maxLength={2000}
-          required={!items.length}
+          required={!lines.length}
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           placeholder={
@@ -216,8 +233,8 @@ function InquiryForm({ items, email, tableName, onSent, sellMessage }: FormProps
         <button type="submit" className="btn btn-primary" disabled={state.kind === 'sending'}>
           {state.kind === 'sending' ? 'Sending…' : 'Send'}
         </button>
-        {email && items.length > 0 && (
-          <a className="btn btn-ghost" href={mailtoHref(email, items, tableName)}>
+        {email && lines.length > 0 && (
+          <a className="btn btn-ghost" href={mailtoHref(email, lines, tableName)}>
             Or email the list
           </a>
         )}

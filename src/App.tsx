@@ -7,7 +7,8 @@ import { Table } from './components/Table.tsx';
 import { Toolbar } from './components/Toolbar.tsx';
 import { WantedSign } from './components/WantedSign.tsx';
 import type { Filters } from './lib.ts';
-import { DEFAULT_FILTERS, Flip, gsap, isFiltering, loadCatalog, matches, reducedMotion, sortItems } from './lib.ts';
+import { DEFAULT_FILTERS, Flip, gsap, isFiltering, loadCatalog, matches, maxQty, reducedMotion, sortItems } from './lib.ts';
+import type { PileLine } from './lib.ts';
 import { usePile } from './usePile.ts';
 
 export function App() {
@@ -28,8 +29,14 @@ export function App() {
       .then((c) => {
         setCatalog(c);
         document.title = c.site.name;
-        // Drop pile entries for items that are no longer on the table.
-        pile.setIds((ids) => ids.filter((id) => c.items.some((i) => i.id === id)));
+        // Drop pile entries for items that are no longer on the table, and
+        // trim counts down to however many are still available.
+        pile.setEntries((es) =>
+          es.flatMap((e) => {
+            const item = c.items.find((i) => i.id === e.id);
+            return item ? [{ id: e.id, qty: Math.min(e.qty, maxQty(item)) }] : [];
+          }),
+        );
       })
       .catch(() => setError('The table isn’t set up right now. Check back soon!'));
   }, []);
@@ -44,7 +51,10 @@ export function App() {
   const showcase = section('showcase');
   const bulk = section('bulk');
   const bulkMatches = bulk.filter(isMatch);
-  const pileItems = pile.ids.map((id) => byId.get(id)).filter((i): i is PublicItem => Boolean(i));
+  const pileLines: PileLine[] = pile.entries.flatMap((e) => {
+    const item = byId.get(e.id);
+    return item ? [{ item, qty: e.qty }] : [];
+  });
 
   // Re-sorting and filtering slide items to their new spots instead of jumping.
   const changeFilters = (next: Filters) => {
@@ -59,7 +69,7 @@ export function App() {
 
   // Adding to the pile: a copy of the card flies into the stack.
   const addToPile = (item: PublicItem, from: HTMLElement) => {
-    pile.add(item.id);
+    pile.add(item.id, maxQty(item));
     const target = pileButton.current;
     if (!target || reducedMotion()) return;
     const a = from.getBoundingClientRect();
@@ -150,7 +160,7 @@ export function App() {
             bulkMatching={bulkMatches.length}
             filtering={filtering}
             isMatch={isMatch}
-            inPile={pile.has}
+            pileQty={pile.qtyOf}
             onPick={(item, from) => setPicked({ item, from })}
             onOpenBulk={() => setBulkOpen(true)}
             tableName={site.name}
@@ -158,12 +168,12 @@ export function App() {
         )}
         {wanted.length > 0 && <WantedSign wanted={wanted} onHaveOne={haveOne} ref={wantedRef} />}
         <p className="footnote">
-          Prices are for cash. Trades welcome on anything with a <span className="mini-trade">TRADE ✓</span> sticker. No
+          Prices are for cash. Everything is open to trade too. No
           online checkout: build a pile and send it over.
         </p>
       </main>
 
-      <PileButton ref={pileButton} items={pileItems} onOpen={() => setPileOpen(true)} />
+      <PileButton ref={pileButton} lines={pileLines} onOpen={() => setPileOpen(true)} />
 
       {bulkOpen && (
         <BulkFlip
@@ -182,21 +192,21 @@ export function App() {
           key={picked.item.id}
           item={picked.item}
           from={picked.from}
-          inPile={pile.has(picked.item.id)}
+          pileQty={pile.qtyOf(picked.item.id)}
           email={site.email}
           tableName={site.name}
           onAdd={addToPile}
-          onRemove={pile.remove}
+          onSetQty={pile.setQty}
           onClose={() => setPicked(null)}
         />
       )}
 
       {pileOpen && (
         <PileDrawer
-          items={pileItems}
+          lines={pileLines}
           email={site.email}
           tableName={site.name}
-          onRemove={pile.remove}
+          onSetQty={pile.setQty}
           onClear={pile.clear}
           onClose={closeDrawer}
           sell={sell}

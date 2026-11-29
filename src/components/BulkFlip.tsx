@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { PublicItem } from '../../shared/types.ts';
-import { PriceSticker, StatusTape, TradeSticker, itemAria, tiltFor } from './ItemArt.tsx';
+import { PriceSticker, StatusTape, itemAria, tiltFor } from './ItemArt.tsx';
 import { useDialog } from './useDialog.ts';
 
 interface Props {
@@ -98,7 +98,6 @@ export function BulkFlip({ items, total, filtering, inPile, onPick, onClose, cov
                     {offset === 0 && (
                       <span className="stickers">
                         <PriceSticker price={item.price} tilt={tiltFor(item.id)} />
-                        {item.trade && item.status !== 'sold' && <TradeSticker />}
                       </span>
                     )}
                   </button>
