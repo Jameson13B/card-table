@@ -26,7 +26,7 @@
 
 site:
   name: "Neon Clubhouse TCG"            # placeholder: your table name
-  tagline: "Singles · Sealed · Trades welcome"
+  tagline: "Buying · Selling · Trading"
   email: jamesonb@hey.com            # used for the "email me" buttons
 
 defaults:
@@ -39,15 +39,17 @@ sealed:
   - id: 704144
   - id: 684452
     price: 115
-  - id: 593355
   - id: 692947
     price: 70
-  - id: 616305    
-    qty: 2
+  - id: 616305
     price: 50
+    qty: 2
+  - id: 625952
   - id: 616303
   - id: 684456
     price: 40
+  - id: 616951
+    qty: 5
   - id: 684458
   - id: 686437
   - id: 686438
@@ -59,6 +61,11 @@ showcase:
   - id: 694695
   - id: 694677
   - id: 610638
+  - id: 571590
+    name: "Mew VSTAR"
+    graded: "AGS 10"
+    price: 25
+    notes: "Make me an offer!"
   - id: 704860
   - id: 704862
   - id: 617115
@@ -68,10 +75,6 @@ showcase:
   - id: 571227
   - id: 693509
   - id: 704857
-  - id: 571590
-    graded: "AGS 10"
-    price: 25
-    notes: "Make me an offer!"
 
 # Bulk box: the cheaper hits people flip through.
 bulk:
@@ -110,13 +113,13 @@ wanted:
       note: "Select cards, let me know what you have."
   sealed:
     - name: "30th Celebrations"
-      note: "All sealed product(no single)"
+      note: "All sealed product"
     - name: "Delta Reign"
-      note: "All sealed product(no single)"
+      note: "All sealed product"
     - name: "Ascended Heroes"
       note: "Bundles, ETB, and Collection Boxes"
     - name: "Prismatic Evolutions"
-      note: "Bundles, ETB, and Collection Boxes(no singles)"
+      note: "Bundles, ETB, and Collection Boxes"
     - name: "Scarlet & Violet"
       note: "All SVI sets"
     - name: "Sword and Shield"
