@@ -428,7 +428,8 @@ img {
   margin-top: 40px;
 }
 .zone-row:only-child,
-.zone-row > .zone:only-child {
+.zone-row > .zone:only-child,
+.zone-row > .zone-boxes:only-child {
   grid-column: 1 / -1;
 }
 
@@ -806,6 +807,14 @@ img {
 }
 
 /* ── Bulk box ── */
+.zone-boxes {
+  display: grid;
+  gap: 44px;
+}
+.zone-row > .zone-boxes:only-child {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 320px));
+  justify-content: center;
+}
 .zone-bulk {
   display: flex;
   flex-direction: column;
@@ -820,6 +829,9 @@ img {
   transition:
     opacity 0.35s,
     filter 0.35s;
+}
+.zone-boxes.is-multi .bulk-box {
+  height: clamp(210px, 20vw, 260px);
 }
 .bulk-box.is-dimmed {
   opacity: 0.35;
@@ -1677,10 +1689,9 @@ img {
   .zone-row {
     grid-template-columns: 1fr;
   }
-  .zone-bulk {
-    max-width: 380px;
-    width: 100%;
-    margin: 0 auto;
+  .zone-boxes {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 380px));
+    justify-content: center;
   }
   .modal {
     grid-template-columns: 1fr;

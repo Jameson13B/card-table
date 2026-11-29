@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
-import type { PublicItem } from '../../shared/types.ts';
+import type { BoxInfo, PublicItem } from '../../shared/types.ts';
 import { PriceSticker, StatusTape, itemAria, tiltFor } from './ItemArt.tsx';
 import { useDialog } from './useDialog.ts';
 
 interface Props {
+  box: BoxInfo;
   items: PublicItem[];
   total: number;
   filtering: boolean;
@@ -15,8 +16,8 @@ interface Props {
 
 const VISIBLE = 4; // cards shown on each side of the one you're looking at
 
-/** The hits box, opened: thumb through the cards like a real box. */
-export function BulkFlip({ items, total, filtering, inPile, onPick, onClose, covered }: Props) {
+/** A box, opened: thumb through the cards like a real box. */
+export function BulkFlip({ box, items, total, filtering, inPile, onPick, onClose, covered }: Props) {
   const [current, setCurrent] = useState(0);
   const ref = useRef<HTMLDivElement>(null);
   const drag = useRef<{ x: number; moved: boolean } | null>(null);
@@ -44,15 +45,16 @@ export function BulkFlip({ items, total, filtering, inPile, onPick, onClose, cov
   };
 
   return (
-    <div className="overlay overlay-bulk" role="dialog" aria-modal="true" aria-label="Hits box" ref={ref}>
+    <div className="overlay overlay-bulk" role="dialog" aria-modal="true" aria-label={box.name} ref={ref}>
       <div className="overlay-backdrop" onClick={onClose} />
       <div className="bulk-flip">
         <header className="bulk-flip-head">
-          <h2>Hits box</h2>
+          <h2>{box.name}</h2>
           <p>
-            {filtering ? `${items.length} of ${total} cards match your filters` : `${total} cards`} · swipe, scroll or use ← →
+            {box.note && <>{box.note} · </>}
+            {filtering ? `${items.length} of ${total} cards match your filters` : `${total} ${total === 1 ? 'card' : 'cards'}`} · swipe, scroll or use ← →
           </p>
-          <button type="button" className="btn-close" onClick={onClose} aria-label="Close hits box">
+          <button type="button" className="btn-close" onClick={onClose} aria-label={`Close ${box.name}`}>
             ×
           </button>
         </header>

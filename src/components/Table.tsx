@@ -1,22 +1,21 @@
-import type { PublicItem } from '../../shared/types.ts';
+import type { BoxInfo, PublicItem } from '../../shared/types.ts';
 import { formatPrice } from '../../shared/types.ts';
 import { TableItem } from './TableItem.tsx';
 
 interface Props {
   sealed: PublicItem[];
   showcase: PublicItem[];
-  bulk: PublicItem[];
-  bulkMatching: number;
+  boxes: { box: BoxInfo; items: PublicItem[]; matching: PublicItem[] }[];
   filtering: boolean;
   isMatch: (item: PublicItem) => boolean;
   pileQty: (id: string) => number;
   onPick: (item: PublicItem, from: HTMLElement) => void;
-  onOpenBulk: () => void;
+  onOpenBox: (id: string) => void;
   tableName: string;
 }
 
 export function Table(props: Props) {
-  const { sealed, showcase, bulk, bulkMatching, filtering, isMatch, pileQty, onPick, onOpenBulk, tableName } = props;
+  const { sealed, showcase, boxes, filtering, isMatch, pileQty, onPick, onOpenBox, tableName } = props;
   // While filtering, a section with nothing matching folds down to a strip so
   // the matches aren't buried below a shelf of faded items.
   const folded = (items: PublicItem[]) => filtering && !items.some(isMatch);
@@ -56,7 +55,13 @@ export function Table(props: Props) {
             </div>
           )}
 
-          {bulk.length > 0 && <BulkBox items={bulk} matching={bulkMatching} onOpen={onOpenBulk} />}
+          {boxes.length > 0 && (
+            <div className={`zone-boxes${boxes.length > 1 ? ' is-multi' : ''}`}>
+              {boxes.map(({ box, items, matching }) => (
+                <BulkBox key={box.id} box={box} items={items} matching={matching.length} onOpen={() => onOpenBox(box.id)} />
+              ))}
+            </div>
+          )}
         </div>
       </div>
       <div className="cloth-drape" aria-hidden>
@@ -66,20 +71,29 @@ export function Table(props: Props) {
   );
 }
 
-function BulkBox({ items, matching, onOpen }: { items: PublicItem[]; matching: number; onOpen: () => void }) {
+interface BoxProps {
+  box: BoxInfo;
+  items: PublicItem[];
+  matching: number;
+  onOpen: () => void;
+}
+
+function BulkBox({ box, items, matching, onOpen }: BoxProps) {
   const prices = items.map((i) => i.price).filter((p): p is number => p != null);
   const low = prices.length ? Math.min(...prices) : null;
+  // One price for everything ("$1 box") reads as "all $1"; otherwise "from $1".
+  const flat = low != null && prices.length === items.length && prices.every((p) => p === low);
   const peeks = items.slice(0, 14);
   const filtered = matching < items.length;
 
   return (
     <div className="zone zone-bulk">
-      <h2 className="zone-label">Hits box</h2>
+      <h2 className="zone-label">{box.name}</h2>
       <button
         type="button"
         className={`bulk-box${matching === 0 ? ' is-dimmed' : ''}`}
         onClick={onOpen}
-        aria-label={`Flip through the hits box: ${filtered ? `${matching} of ` : ''}${items.length} cards`}
+        aria-label={`Flip through the ${box.name}: ${filtered ? `${matching} of ` : ''}${items.length} ${items.length === 1 ? 'card' : 'cards'}`}
       >
         <span className="bulk-cards" aria-hidden>
           {peeks.map((item, i) => (
@@ -90,9 +104,13 @@ function BulkBox({ items, matching, onOpen }: { items: PublicItem[]; matching: n
         </span>
         <span className="bulk-front">
           <span className="bulk-label">
-            <strong>HITS</strong>
-            <span>{items.length} cards</span>
-            {low != null && <span>from {formatPrice(low)}</span>}
+            <strong>{box.label}</strong>
+            <span>{items.length} {items.length === 1 ? 'card' : 'cards'}</span>
+            {low != null && !(flat && box.label === formatPrice(low)) && (
+              <span>
+                {flat ? 'all' : 'from'} {formatPrice(low)}
+              </span>
+            )}
           </span>
           <span className="bulk-cta">{filtered ? `${matching} match · flip through →` : 'Flip through →'}</span>
         </span>

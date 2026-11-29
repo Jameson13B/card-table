@@ -15,6 +15,8 @@ export interface CatalogItem {
   productId: number;
   tcgUrl: string;
   section: Section;
+  /** Which box a bulk card is in (a BoxInfo id). Empty for sealed/showcase. */
+  box: string;
   name: string;
   number: string;
   set: string;
@@ -42,6 +44,17 @@ export interface CatalogItem {
   lockPrice: boolean;
 }
 
+/** A box of cards people flip through (the `boxes:` list in inventory.yaml). */
+export interface BoxInfo {
+  id: string;
+  /** Shown above the box and on the flip-through, e.g. "Hits box", "$1 box". */
+  name: string;
+  /** The big marker word on the box's label, e.g. "HITS", "$1". */
+  label: string;
+  /** Optional line shown when the box is opened. */
+  note: string;
+}
+
 /** Something you're looking to buy (the "Buying" sign). */
 export interface WantedItem {
   id: string;
@@ -57,6 +70,7 @@ export interface WantedItem {
 export interface Catalog {
   site: SiteInfo;
   syncedAt: string;
+  boxes: BoxInfo[];
   items: CatalogItem[];
   wanted: WantedItem[];
 }
@@ -68,9 +82,13 @@ export type PublicItem = Omit<CatalogItem, 'myPrice' | 'marketPrice' | 'lockPric
 
 export interface PublicCatalog {
   site: SiteInfo;
+  boxes: BoxInfo[];
   items: PublicItem[];
   wanted: WantedItem[];
 }
+
+/** The box used for the older single `bulk:` list (and catalogs made before boxes existed). */
+export const DEFAULT_BOX: BoxInfo = { id: 'hits', name: 'Hits box', label: 'HITS', note: '' };
 
 /** cash/trade/either: they want your stuff. sell: they have something you want. */
 export type Intent = 'cash' | 'trade' | 'either' | 'sell';

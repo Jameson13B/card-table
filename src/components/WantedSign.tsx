@@ -20,7 +20,7 @@ export const WantedSign = forwardRef<HTMLElement, Props>(function WantedSign({ w
         <span className="sign-tape sign-tape-r" aria-hidden />
         <header className="wanted-head">
           <h2 id="wanted-title">Buying!</h2>
-          <p>Got any of these? I pay cash or trade.</p>
+          <p>Got any of these? We want them!</p>
         </header>
 
         <div className={`wanted-cols${groups.length === 1 ? ' is-single' : ''}`}>

@@ -511,6 +511,21 @@
     "sellers": 144,
     "fetchedAt": "2026-11-29T03:56:48.342Z"
   },
+  "704177": {
+    "productId": 704177,
+    "productName": "30th Celebration Mini Tin [Day Pikachu]",
+    "setName": "ME: 30th Celebration",
+    "setCode": "30C",
+    "number": "",
+    "rarity": "",
+    "productType": "Sealed Products",
+    "sealed": true,
+    "releaseDate": "2026-09-16",
+    "energyType": [],
+    "marketPrice": 22.77,
+    "sellers": 51,
+    "fetchedAt": "2026-11-29T05:54:55.384Z"
+  },
   "704857": {
     "productId": 704857,
     "productName": "Rampardos ex - 100/084",

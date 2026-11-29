@@ -16,7 +16,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { Catalog, InquiryRequest, Intent, PublicCatalog } from '../shared/types.ts';
-import { finalPrice, formatPrice } from '../shared/types.ts';
+import { DEFAULT_BOX, finalPrice, formatPrice } from '../shared/types.ts';
 import { fetchDetails, sleep } from './tcg.ts';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -84,10 +84,11 @@ function priceOf(item: Catalog['items'][number]): number | null {
 function publicCatalog(): PublicCatalog {
   return {
     site: catalog.site,
+    boxes: catalog.boxes?.length ? catalog.boxes : [DEFAULT_BOX],
     wanted: catalog.wanted ?? [],
     items: catalog.items.map((item) => {
       const { myPrice, marketPrice, lockPrice, ...rest } = item;
-      return { ...rest, price: priceOf(item) };
+      return { ...rest, box: rest.box || (rest.section === 'bulk' ? DEFAULT_BOX.id : ''), price: priceOf(item) };
     }),
   };
 }

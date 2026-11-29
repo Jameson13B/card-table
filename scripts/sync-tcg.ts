@@ -12,7 +12,8 @@ import { mkdir, readdir, readFile, unlink, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
-import type { Catalog, CatalogItem, Section, SiteInfo, Status, WantedItem } from '../shared/types.ts';
+import type { BoxInfo, Catalog, CatalogItem, Section, SiteInfo, Status, WantedItem } from '../shared/types.ts';
+import { DEFAULT_BOX } from '../shared/types.ts';
 import { IMAGE_URL, downloadTo, fetchDetails, productIdFromUrl, sleep, type TcgDetails } from '../server/tcg.ts';
 import { cutout } from './cutout.ts';
 
@@ -34,7 +35,9 @@ interface Inventory {
   defaults?: Record<string, unknown>;
   sealed?: RawEntry[];
   showcase?: RawEntry[];
+  /** Older single-box form; still works (becomes the "Hits box"). */
   bulk?: RawEntry[];
+  boxes?: { name?: string; label?: string; note?: string; notes?: string; price?: unknown; hide?: unknown; cards?: RawEntry[] }[];
   wanted?: { singles?: RawEntry[]; sealed?: RawEntry[] };
 }
 
@@ -71,11 +74,35 @@ async function main() {
   const cache: Record<string, TcgDetails> = existsSync(CACHE) ? JSON.parse(await readFile(CACHE, 'utf8')) : {};
   await mkdir(IMG_DIR, { recursive: true });
 
-  const entries: { section: Section; raw: Record<string, unknown>; line: string }[] = [];
-  for (const section of ['sealed', 'showcase', 'bulk'] as const) {
+  const entries: { section: Section; box: string; raw: Record<string, unknown>; line: string }[] = [];
+  const toRaw = (e: RawEntry) => (typeof e === 'string' || typeof e === 'number' ? { url: e } : (e ?? {}));
+  for (const section of ['sealed', 'showcase'] as const) {
     for (const e of inv[section] ?? []) {
-      const raw = typeof e === 'string' || typeof e === 'number' ? { url: e } : (e ?? {});
-      entries.push({ section, raw, line: str(raw.url ?? raw.id) });
+      const raw = toRaw(e);
+      entries.push({ section, box: '', raw, line: str(raw.url ?? raw.id) });
+    }
+  }
+
+  // Boxes people flip through. `bulk:` is the older one-box form.
+  const boxes: BoxInfo[] = [];
+  const boxDefs = [...(inv.bulk?.length ? [{ name: DEFAULT_BOX.name, label: DEFAULT_BOX.label, cards: inv.bulk }] : []), ...(inv.boxes ?? [])];
+  for (const [n, def] of boxDefs.entries()) {
+    if (!def || bool(def.hide, false)) continue;
+    const name = str(def.name, `Box ${n + 1}`);
+    let id = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || `box-${n + 1}`;
+    while (boxes.some((b) => b.id === id)) id += '-2';
+    const label = str(def.label) || name.replace(/\s*box$/i, '').toUpperCase() || name.toUpperCase();
+    boxes.push({ id, name, label, note: str(def.note ?? def.notes) });
+    // A box `price:` is a flat price for every card in it (no market check),
+    // unless a card sets its own price.
+    const boxPrice = num(def.price);
+    for (const e of def.cards ?? []) {
+      const raw: Record<string, unknown> = toRaw(e);
+      if (boxPrice != null && raw.price == null) {
+        raw.price = boxPrice;
+        raw.lockPrice ??= true;
+      }
+      entries.push({ section: 'bulk', box: id, raw, line: str(raw.url ?? raw.id) });
     }
   }
 
@@ -101,7 +128,7 @@ async function main() {
     return details;
   }
 
-  for (const { section, raw, line } of entries) {
+  for (const { section, box, raw, line } of entries) {
     if (bool(raw.hide, false)) continue;
     const productId = productIdFromUrl(line);
     if (!productId) {
@@ -160,6 +187,7 @@ async function main() {
       productId,
       tcgUrl: line.startsWith('http') ? line : `https://www.tcgplayer.com/product/${productId}`,
       section,
+      box,
       name: str(raw.name) || cleanName(details?.productName ?? '', number),
       number,
       set: str(raw.set, details?.setName ?? ''),
@@ -234,6 +262,7 @@ async function main() {
       email: str(inv.site?.email),
     },
     syncedAt: new Date().toISOString(),
+    boxes: boxes.filter((b) => items.some((i) => i.box === b.id)),
     items,
     wanted,
   };
@@ -260,7 +289,8 @@ async function main() {
   await writeFile(CATALOG, JSON.stringify(catalog, null, 2) + '\n');
 
   const by = (s: Section) => items.filter((i) => i.section === s).length;
-  console.log(`\nCatalog: ${items.length} items (sealed ${by('sealed')}, showcase ${by('showcase')}, bulk ${by('bulk')}) · buying ${wanted.length}`);
+  const inBoxes = catalog.boxes.map((b) => `${b.name} ${items.filter((i) => i.box === b.id).length}`).join(', ');
+  console.log(`\nCatalog: ${items.length} items (sealed ${by('sealed')}, showcase ${by('showcase')}${inBoxes ? `, ${inBoxes}` : ''}) · buying ${wanted.length}`);
   if (problems.length) {
     console.warn(`\n${problems.length} problem(s):\n  - ${problems.join('\n  - ')}`);
     if (args.has('--strict')) process.exit(1);

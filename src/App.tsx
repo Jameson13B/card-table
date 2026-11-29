@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { PublicCatalog, PublicItem, WantedItem } from '../shared/types.ts';
+import { DEFAULT_BOX } from '../shared/types.ts';
 import { BulkFlip } from './components/BulkFlip.tsx';
 import { CardModal } from './components/CardModal.tsx';
 import { PileButton, PileDrawer } from './components/Pile.tsx';
@@ -16,7 +17,7 @@ export function App() {
   const [error, setError] = useState('');
   const [filters, setFilters] = useState<Filters>(DEFAULT_FILTERS);
   const [picked, setPicked] = useState<{ item: PublicItem; from: HTMLElement } | null>(null);
-  const [bulkOpen, setBulkOpen] = useState(false);
+  const [openBox, setOpenBox] = useState<string | null>(null);
   const [pileOpen, setPileOpen] = useState(false);
   const [sell, setSell] = useState<{ message: string } | null>(null);
   const wantedRef = useRef<HTMLElement>(null);
@@ -50,7 +51,13 @@ export function App() {
   const sealed = section('sealed');
   const showcase = section('showcase');
   const bulk = section('bulk');
-  const bulkMatches = bulk.filter(isMatch);
+  const boxes = (catalog?.boxes?.length ? catalog.boxes : [DEFAULT_BOX])
+    .map((box) => {
+      const boxItems = bulk.filter((i) => (i.box || DEFAULT_BOX.id) === box.id);
+      return { box, items: boxItems, matching: boxItems.filter(isMatch) };
+    })
+    .filter((b) => b.items.length > 0);
+  const opened = boxes.find((b) => b.box.id === openBox);
   const pileLines: PileLine[] = pile.entries.flatMap((e) => {
     const item = byId.get(e.id);
     return item ? [{ item, qty: e.qty }] : [];
@@ -156,13 +163,12 @@ export function App() {
           <Table
             sealed={sealed}
             showcase={showcase}
-            bulk={bulk}
-            bulkMatching={bulkMatches.length}
+            boxes={boxes}
             filtering={filtering}
             isMatch={isMatch}
             pileQty={pile.qtyOf}
             onPick={(item, from) => setPicked({ item, from })}
-            onOpenBulk={() => setBulkOpen(true)}
+            onOpenBox={setOpenBox}
             tableName={site.name}
           />
         )}
@@ -175,14 +181,16 @@ export function App() {
 
       <PileButton ref={pileButton} lines={pileLines} onOpen={() => setPileOpen(true)} />
 
-      {bulkOpen && (
+      {opened && (
         <BulkFlip
-          items={bulkMatches}
-          total={bulk.length}
+          key={opened.box.id}
+          box={opened.box}
+          items={opened.matching}
+          total={opened.items.length}
           filtering={filtering}
           inPile={pile.has}
           onPick={(item, from) => setPicked({ item, from })}
-          onClose={() => setBulkOpen(false)}
+          onClose={() => setOpenBox(null)}
           covered={Boolean(picked)}
         />
       )}

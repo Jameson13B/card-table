@@ -17,7 +17,7 @@
 #    notes:     shown when someone picks the card up
 #    name / image: override what TCGplayer says
 #
-#  In the `bulk` list you can write just the link on its own line.
+#  In a box's `cards` list you can write just the link on its own line.
 #
 #  `wanted` is the BUYING sign. Each line is either plain text or a TCGplayer
 #  link (pulls the name and picture). Add `note:` for "NM only", "paying 80%"…
@@ -36,81 +36,112 @@ defaults:
 
 # Sealed product: stands up on the back shelf.
 sealed:
-  - id: 704144
-  - id: 684452
+  - id: 704144   # 30th Celebration Pokemon Center Elite Trainer Box
+  - id: 684452   # Chaos Rising Pokemon Center Elite Trainer Box
     price: 115
-  - id: 692947
+  - id: 692947   # Pitch Black Elite Trainer Box
     price: 70
-  - id: 616305
+  - id: 616305   # Charizard ex Special Collection
     price: 50
     qty: 2
-  - id: 625952
-  - id: 616303
-  - id: 684456
+  - id: 625952   # Cynthia's Garchomp ex Premium Collection
+  - id: 616303   # Hop's Zacian ex Box
+  - id: 684456   # Chaos Rising Booster Bundle
     price: 40
-  - id: 616951
+  - id: 616951   # Enhanced 2-Pack Blister Pack [Latios, Zekrom & Palkia]
     qty: 5
-  - id: 684458
-  - id: 686437
-  - id: 686438
+  - id: 684458   # Chaos Rising 3-Pack Blister [Charmeleon]
+  - id: 686437   # Mega Moonlit Tin [Mega Gengar ex]
+  - id: 686438   # Mega Moonlit Tin [Mega Clefable ex]
+  - id: 704177   # 30th Celebration Mini Tin - Random
+    name: "30th Celebration Mini Tin - Random"
+    qty: 12
 
 # Glass showcase: your display singles.
 showcase:
-  - id: 705528
-  - id: 705526
-  - id: 694695
-  - id: 694677
-  - id: 610638
-  - id: 571590
+  - id: 705528   # Armarouge (What's Your Favorite Stamp) 012/084
+  - id: 705526   # Primarina (What's Your Favorite Stamp) 020/084
+  - id: 694695   # Fennekin (Pokemon Center Exclusive) 080
+  - id: 694677   # Delphox (Chaos Rising Stamped) 013/086
+  - id: 610638   # Exeggutor (Master Ball Pattern) 002/131
+  - id: 571590   # Mew VSTAR 052/172
     name: "Mew VSTAR"
     graded: "AGS 10"
     price: 25
     notes: "Make me an offer!"
-  - id: 704860
-  - id: 704862
-  - id: 617115
-  - id: 696608
-  - id: 675937
-  - id: 665897
-  - id: 571227
-  - id: 693509
-  - id: 704857
+  - id: 704860   # Mega Excadrill ex 103/084
+  - id: 704862   # Crushing Hammer 105/084
+  - id: 617115   # Donquixote Doflamingo OP10-071
+  - id: 696608   # Mega Gengar ex 073
+  - id: 675937   # Mega Gengar ex 125/217
+  - id: 665897   # Mega Eelektross ex 225/193
+  - id: 571227   # Rillaboom V 304/190
+  - id: 693509   # Mega Dragalge ex 104/086
+  - id: 704857   # Rampardos ex 100/084
 
-# Bulk box: the cheaper hits people flip through.
-bulk:
-  - id: 693554
-    price: $1
-  - id: 642279
-    price: $1
-  - id: 676064
-    price: $1
-  - id: 684434
-    price: $1
-    qty: 2
-  - id: 696685
-    price: $1
-  - id: 642612
-    price: $1
-  - id: 693469
-    qty: 2
-  - id: 693498
-    qty: 2
-  - id: 693560
-  - id: 642278
-  - id: 644835
+# Boxes people flip through. Add up to a few; each shows up as its own box.
+#   name:  shown above the box ("Hits box", "$1 box", "ex box")
+#   label: the big word on the box's label (default: the name without "box")
+#   price: one flat price for every card in the box (ignores market, like
+#          lockPrice). A card can still set its own price.
+#   note:  a line shown when someone opens the box
+boxes:
+  - name: "Illustration rares"
+    label: "IR"
+    cards:
+      - id: 684434   # Drapion
+        price: $1
+        qty: 2
+      - id: 696685   # Lycanroc
+        price: $1
+      - id: 693560   # Watchog
+
+  - name: "Ultra rares"
+    label: "UR"
+    cards:
+      - id: 693554   # Tool Scrapper
+        price: $1
+      - id: 642279   # Bouffalant ex
+        price: $1
+      - id: 676064   # Stunfisk ex
+        price: $1
+      - id: 642612   # Excadrill ex
+        price: $1
+      - id: 693469   # Cobalion ex
+        qty: 2
+      - id: 693498   # Gourgeist ex
+        qty: 2
+      - id: 642278   # Hydreigon ex
+
+  - name: "Hits box"
+    cards:
+      - id: 644835   # Tornadus promo
+
+  # - name: "$1 box"
+  #   price: $1
+  #   note: "Everything in here is a buck."
+  #   cards:
+  #     - id: 123456
 
 # Buying sign: what you're looking for. Placeholder examples: replace them.
 wanted:
   singles:
-    - "Wailord - 169/159"
-    - "Xerneas - 91/86"
-    - "Mimikyu Delta Species - SWSH136"
-    - "Snorlax Promo - SVP122"
-    - "Kingdra - TG03/TG30"
-    - "Rayquaza Promo - SWSH29"
-    - "Radiant Evee - SWSH230"
+    - name: "Wailord"
+      notes: "169/159"
+    - name: "Xerneas"
+      notes: "91/86"
+    - name: "Mimikyu Delta Species"
+      notes: "SWSH136"
+    - name: "Snorlax Promo"
+      notes: "SVP122"
+    - name: "Kingdra"
+      notes: "TG03/TG30"
+    - name: "Rayquaza Promo"
+      notes: "SWSH29"
+    - name: "Radiant Evee"
+      notes: "SWSH230"
     - name: "Cracked ice holos"
-      note: "Select cards, let me know what you have."
+      note: "Select cracked ice holos."
   sealed:
     - name: "30th Celebrations"
       note: "All sealed product"

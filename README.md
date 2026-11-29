@@ -10,6 +10,8 @@ A Pokémon vendor table as a website. Sealed product stands on a shelf, singles 
 
 **Pricing:** each item shows one price, the higher of your `price` and the TCGplayer market price. The server re-checks market prices once a day, so the higher-of-the-two rule stays current between deploys. Add `lockPrice: true` to an item to always use your own price (for example, a played card).
 
+**Boxes:** the `boxes:` list holds the flip-through boxes (a hits box, a $1 box, an ex box…). Each has a `name`, an optional `label` for the cardboard, an optional `note`, and its `cards`. Give a box a `price:` to make every card in it that flat price. The older single `bulk:` list still works and becomes the "Hits box".
+
 **Buying sign:** the `wanted:` section (with `singles:` and `sealed:` lists) fills the cardboard "Buying!" sign below the table. Each entry is plain text or a TCGplayer link (which pulls in the name and picture), with an optional `note:`. Visitors tap an entry to send you a "selling to you" message in Campfire. Empty the lists to take the sign down.
 
 ## Inquiries go to Campfire
