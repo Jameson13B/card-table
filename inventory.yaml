@@ -26,7 +26,7 @@
 
 site:
   name: "Neon Clubhouse TCG"            # placeholder: your table name
-  tagline: "Buying · Selling · Trading"
+  tagline: "Buy · Sell · Trade · SLC Pickup"
   email: jamesonb@hey.com            # used for the "email me" buttons
 
 defaults:
@@ -41,21 +41,24 @@ sealed:
     price: 115
   - id: 692947   # Pitch Black Elite Trainer Box
     price: 70
+  # - id: 704149   # 30th Cel.
+  - id: 668632   # Unova Heavy Hitters
+    # qty: 2
   - id: 616305   # Charizard ex Special Collection
     price: 50
-    qty: 2
+    # qty: 2
   - id: 625952   # Cynthia's Garchomp ex Premium Collection
   - id: 616303   # Hop's Zacian ex Box
   - id: 684456   # Chaos Rising Booster Bundle
     price: 40
   - id: 616951   # Enhanced 2-Pack Blister Pack [Latios, Zekrom & Palkia]
-    qty: 6
+    qty: 4
   - id: 684458   # Chaos Rising 3-Pack Blister [Charmeleon]
   - id: 686437   # Mega Moonlit Tin [Mega Gengar ex]
   - id: 686438   # Mega Moonlit Tin [Mega Clefable ex]
   - id: 704177   # 30th Celebration Mini Tin - Random
     name: "30th Celebration Mini Tin - Random"
-    qty: 12
+    qty: 10
 
 # Glass showcase: your display singles.
 showcase:
@@ -68,6 +71,7 @@ showcase:
   - id: 550217   # Infernape (Twilight Masquarade) 173/167
   - id: 246760   # Jolteon VMAX (Evolving Skies) 051/203
   - id: 728055   # Talonflame EX (Delta Reign) 124/103
+  - id: 642264   # Durant (White Flare) 150/086
   - id: 632999   # Team Rocket's Weezing (Destined Rivals) 199/182
   - id: 676051   # Team Rocket's Dugtrio (Ascended Heroes) 239/217
   - id: 680640   # MEga Charizard Y EX (Mega Evolutions Promo) 030
@@ -80,6 +84,8 @@ showcase:
   - id: 623596   # Noibat (Journey Together) 169/159
   - id: 726573   # Zinnia's Trust (Delta Reign) 131/103
   - id: 676047   # Togekiss (Ascended Heroes) 235/217
+  - id: 684387   # Yveltal EX (Perfect Order) 105/088
+  - id: 654490   # Spearow (Mega Evolution) 151/132
   - id: 704860   # Mega Excadrill ex 103/084
   - id: 704862   # Crushing Hammer 105/084
   - id: 497639   # Skeledirge (Paldea Evolved) 233/193
@@ -98,6 +104,7 @@ boxes:
   - name: "Illustration rares"
     label: "IR"
     cards:
+      - id: 704849   # Thievul
       - id: 684434   # Drapion
         price: $1
         qty: 2
