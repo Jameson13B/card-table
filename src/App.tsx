@@ -12,6 +12,16 @@ import { DEFAULT_FILTERS, Flip, gsap, isFiltering, loadCatalog, matches, maxQty,
 import type { PileLine } from './lib.ts';
 import { usePile } from './usePile.ts';
 
+// /table shows the showcase and bulk boxes, /sealed just the sealed shelf.
+// Anything else shows everything. The buying sign shows on every view.
+type View = 'all' | 'table' | 'sealed';
+const VIEW: View = (() => {
+  const p = window.location.pathname.replace(/\/+$/, '').toLowerCase();
+  return p === '/table' ? 'table' : p === '/sealed' ? 'sealed' : 'all';
+})();
+const inView = (i: PublicItem) =>
+  VIEW === 'all' || (VIEW === 'sealed' ? i.section === 'sealed' : i.section !== 'sealed');
+
 export function App() {
   const [catalog, setCatalog] = useState<PublicCatalog | null>(null);
   const [error, setError] = useState('');
@@ -42,7 +52,8 @@ export function App() {
       .catch(() => setError('The table isn’t set up right now. Check back soon!'));
   }, []);
 
-  const items = catalog?.items ?? [];
+  const allItems = catalog?.items;
+  const items = useMemo(() => (allItems ?? []).filter(inView), [allItems]);
   const byId = useMemo(() => new Map(items.map((i) => [i.id, i])), [items]);
   const isMatch = useCallback((i: PublicItem) => matches(i, filters), [filters]);
   const filtering = isFiltering(filters);
