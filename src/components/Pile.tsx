@@ -1,3 +1,4 @@
+import { track } from '../analytics.ts';
 import { forwardRef, useRef, useState } from 'react';
 import type { Intent } from '../../shared/types.ts';
 import { formatPrice } from '../../shared/types.ts';
@@ -165,6 +166,11 @@ function InquiryForm({ lines, email, tableName, onSent, sellMessage }: FormProps
       items: lines.map((l) => ({ id: l.item.id, qty: l.qty })),
     });
     if (res.ok) {
+      track('inquiry_sent', {
+        intent,
+        items: lines.reduce((n, l) => n + l.qty, 0),
+        value: lines.reduce((n, l) => n + (l.item.price ?? 0) * l.qty, 0),
+      });
       setState({ kind: 'sent' });
       onSent();
     } else {

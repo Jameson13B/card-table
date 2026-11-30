@@ -11,6 +11,9 @@ import type { Filters } from './lib.ts';
 import { DEFAULT_FILTERS, Flip, gsap, isFiltering, loadCatalog, matches, maxQty, reducedMotion, sortItems } from './lib.ts';
 import type { PileLine } from './lib.ts';
 import { usePile } from './usePile.ts';
+import { track } from './analytics.ts';
+
+const itemProps = (i: PublicItem) => ({ id: i.id, name: i.name, section: i.section, price: i.price });
 
 // /table shows the showcase and bulk boxes, /sealed just the sealed shelf.
 // Anything else shows everything. The buying sign shows on every view.
@@ -88,6 +91,7 @@ export function App() {
   // Adding to the pile: a copy of the card flies into the stack.
   const addToPile = (item: PublicItem, from: HTMLElement) => {
     pile.add(item.id, maxQty(item));
+    track('added_to_pile', itemProps(item));
     const target = pileButton.current;
     if (!target || reducedMotion()) return;
     const a = from.getBoundingClientRect();
@@ -121,9 +125,23 @@ export function App() {
   };
 
   const haveOne = (w: WantedItem | null) => {
+    track('have_one_clicked', { wanted: w?.name ?? null });
     setSell({ message: w ? `Hi! I have: ${w.name}${w.detail ? ` (${w.detail})` : ''}\n\n` : '' });
     setPileOpen(true);
   };
+  const pick = (item: PublicItem, from: HTMLElement) => {
+    track('card_viewed', itemProps(item));
+    setPicked({ item, from });
+  };
+  const openBoxById = (id: string) => {
+    track('box_opened', { box: id });
+    setOpenBox(id);
+  };
+  const openPile = (source: string) => {
+    track('pile_opened', { source, items: pile.entries.length });
+    setPileOpen(true);
+  };
+
   const closeDrawer = () => {
     setPileOpen(false);
     setSell(null);
@@ -154,12 +172,15 @@ export function App() {
             <button
               type="button"
               className="btn btn-ghost btn-buying"
-              onClick={() => wantedRef.current?.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'start' })}
+              onClick={() => {
+                track('buying_clicked');
+                wantedRef.current?.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'start' });
+              }}
             >
               We’re buying
             </button>
           )}
-          <button type="button" className="btn btn-ghost" onClick={() => setPileOpen(true)}>
+          <button type="button" className="btn btn-ghost" onClick={() => openPile('contact')}>
             Contact
           </button>
         </div>
@@ -178,8 +199,8 @@ export function App() {
             filtering={filtering}
             isMatch={isMatch}
             pileQty={pile.qtyOf}
-            onPick={(item, from) => setPicked({ item, from })}
-            onOpenBox={setOpenBox}
+            onPick={pick}
+            onOpenBox={openBoxById}
             tableName={site.name}
           />
         )}
@@ -190,7 +211,7 @@ export function App() {
         </p>
       </main>
 
-      <PileButton ref={pileButton} lines={pileLines} onOpen={() => setPileOpen(true)} />
+      <PileButton ref={pileButton} lines={pileLines} onOpen={() => openPile('pile_button')} />
 
       {opened && (
         <BulkFlip
@@ -200,7 +221,7 @@ export function App() {
           total={opened.items.length}
           filtering={filtering}
           inPile={pile.has}
-          onPick={(item, from) => setPicked({ item, from })}
+          onPick={pick}
           onClose={() => setOpenBox(null)}
           covered={Boolean(picked)}
         />
