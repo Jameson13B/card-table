@@ -8,12 +8,18 @@ interface Props {
   onPick: (item: PublicItem, from: HTMLElement) => void;
 }
 
-/** Where the copy `depth` places back sits: nudged up-right, a touch darker. */
+/**
+ * Where the copy `depth` places back sits: nudged up-right. Offsets use left/top
+ * rather than translate, and darkening lives in CSS (depth-N classes) instead of
+ * a filter on this wrapper: iOS Safari drew filtered, transformed copies as
+ * detached tiles far from their item.
+ */
 function stackStyle(depth: number, sealed: boolean): React.CSSProperties {
   const [dx, dy, rot] = sealed ? [12, 8, 0] : [9, 7, 2];
   return {
-    transform: `translate(${depth * dx}px, ${-depth * dy}px) rotate(${depth * rot}deg)`,
-    filter: `brightness(${1 - depth * 0.2})`,
+    left: `${depth * dx}px`,
+    top: `${-depth * dy}px`,
+    ...(rot ? { transform: `rotate(${depth * rot}deg)` } : {}),
   };
 }
 
@@ -35,7 +41,7 @@ export function TableItem({ item, dimmed, pileQty, onPick }: Props) {
         <ItemArt item={item} />
         {/* Farthest copy first so each nearer one paints over it. */}
         {Array.from({ length: behind }, (_, i) => behind - i).map((depth) => (
-          <span key={depth} className="stack-copy" style={stackStyle(depth, item.sealed)} aria-hidden>
+          <span key={depth} className={`stack-copy depth-${depth}`} style={stackStyle(depth, item.sealed)} aria-hidden>
             <ItemArt item={item} eager />
           </span>
         ))}

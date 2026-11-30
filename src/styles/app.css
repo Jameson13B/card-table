@@ -644,6 +644,33 @@ img {
   object-fit: contain;
   object-position: bottom;
 }
+/* Darken copies on the image itself (one filter, like the top copy), never on the wrapper */
+.stack-copy.depth-1 > .art-sealed {
+  filter: brightness(0.8) drop-shadow(0 10px 8px rgba(0, 0, 0, 0.55));
+}
+.stack-copy.depth-2 > .art-sealed {
+  filter: brightness(0.6) drop-shadow(0 10px 8px rgba(0, 0, 0, 0.55));
+}
+/* Toploaders and slabs are rectangles, so a dark overlay does the job without a filter */
+.stack-copy > .art-toploader::after,
+.stack-copy > .art-slab::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.stack-copy > .art-slab {
+  position: relative;
+}
+.stack-copy.depth-1 > .art-toploader::after,
+.stack-copy.depth-1 > .art-slab::after {
+  background: rgba(0, 0, 0, 0.2);
+}
+.stack-copy.depth-2 > .art-toploader::after,
+.stack-copy.depth-2 > .art-slab::after {
+  background: rgba(0, 0, 0, 0.4);
+}
 
 /* Singles and slabs: the price sticker is stuck on the toploader/slab itself */
 .kind-single .stickers,
