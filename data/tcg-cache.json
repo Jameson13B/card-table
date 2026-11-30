@@ -1,4 +1,89 @@
 {
+  "241701": {
+    "productId": 241701,
+    "productName": "Ice Rider Calyrex VMAX",
+    "setName": "SWSH06: Chilling Reign",
+    "setCode": "SWSH06",
+    "number": "046/198",
+    "rarity": "Ultra Rare",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2021-06-18",
+    "energyType": [
+      "Water"
+    ],
+    "marketPrice": 1.28,
+    "sellers": 426,
+    "fetchedAt": "2026-11-30T04:36:53.195Z"
+  },
+  "246760": {
+    "productId": 246760,
+    "productName": "Jolteon VMAX",
+    "setName": "SWSH07: Evolving Skies",
+    "setCode": "SWSH07",
+    "number": "051/203",
+    "rarity": "Ultra Rare",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2021-08-27",
+    "energyType": [
+      "Lightning"
+    ],
+    "marketPrice": 10,
+    "sellers": 238,
+    "fetchedAt": "2026-11-30T04:17:34.504Z"
+  },
+  "490063": {
+    "productId": 490063,
+    "productName": "Armarouge - 203/198",
+    "setName": "SV01: Scarlet & Violet Base Set",
+    "setCode": "SVI",
+    "number": "203/198",
+    "rarity": "Illustration Rare",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2023-03-31",
+    "energyType": [
+      "Fire"
+    ],
+    "marketPrice": 11.63,
+    "sellers": 228,
+    "fetchedAt": "2026-11-30T04:17:38.677Z"
+  },
+  "497639": {
+    "productId": 497639,
+    "productName": "Skeledirge ex - 233/193",
+    "setName": "SV02: Paldea Evolved",
+    "setCode": "PAL",
+    "number": "233/193",
+    "rarity": "Ultra Rare",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2023-06-09",
+    "energyType": [
+      "Fire"
+    ],
+    "marketPrice": 2.63,
+    "sellers": 199,
+    "fetchedAt": "2026-11-30T04:36:51.840Z"
+  },
+  "550217": {
+    "productId": 550217,
+    "productName": "Infernape - 173/167",
+    "setName": "SV06: Twilight Masquerade",
+    "setCode": "TWM",
+    "number": "173/167",
+    "rarity": "Illustration Rare",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2024-05-24",
+    "energyType": [
+      "Fire"
+    ],
+    "marketPrice": 10.9,
+    "sellers": 291,
+    "fetchedAt": "2026-11-30T04:17:40.134Z"
+  },
   "571227": {
     "productId": 571227,
     "productName": "Rillaboom V - 304/190",
@@ -12,7 +97,7 @@
     "energyType": [],
     "marketPrice": 1.77,
     "sellers": 34,
-    "fetchedAt": "2026-11-29T03:57:13.266Z"
+    "fetchedAt": "2026-11-30T04:12:32.597Z"
   },
   "571590": {
     "productId": 571590,
@@ -25,9 +110,9 @@
     "sealed": false,
     "releaseDate": "2022-12-02",
     "energyType": [],
-    "marketPrice": 1.47,
-    "sellers": 77,
-    "fetchedAt": "2026-11-29T03:57:16.580Z"
+    "marketPrice": 1.5,
+    "sellers": 74,
+    "fetchedAt": "2026-11-30T04:12:24.905Z"
   },
   "610638": {
     "productId": 610638,
@@ -42,9 +127,9 @@
     "energyType": [
       "Grass"
     ],
-    "marketPrice": 10.02,
-    "sellers": 88,
-    "fetchedAt": "2026-11-29T03:57:05.573Z"
+    "marketPrice": 9.92,
+    "sellers": 86,
+    "fetchedAt": "2026-11-30T04:12:23.794Z"
   },
   "616303": {
     "productId": 616303,
@@ -57,9 +142,9 @@
     "sealed": true,
     "releaseDate": "",
     "energyType": [],
-    "marketPrice": 29.26,
-    "sellers": 70,
-    "fetchedAt": "2026-11-29T03:56:52.773Z"
+    "marketPrice": 29.44,
+    "sellers": 71,
+    "fetchedAt": "2026-11-30T04:12:12.780Z"
   },
   "616305": {
     "productId": 616305,
@@ -72,9 +157,9 @@
     "sealed": true,
     "releaseDate": "",
     "energyType": [],
-    "marketPrice": 40.93,
+    "marketPrice": 40.946,
     "sellers": 165,
-    "fetchedAt": "2026-11-29T03:56:51.667Z"
+    "fetchedAt": "2026-11-30T04:12:10.594Z"
   },
   "616951": {
     "productId": 616951,
@@ -87,9 +172,9 @@
     "sealed": true,
     "releaseDate": "",
     "energyType": [],
-    "marketPrice": 17.61,
-    "sellers": 48,
-    "fetchedAt": "2026-11-29T03:56:54.992Z"
+    "marketPrice": 17.59,
+    "sellers": 47,
+    "fetchedAt": "2026-11-30T04:12:14.982Z"
   },
   "617115": {
     "productId": 617115,
@@ -102,9 +187,26 @@
     "sealed": false,
     "releaseDate": "2025-03-21",
     "energyType": [],
-    "marketPrice": 1.858,
+    "marketPrice": 1.93,
     "sellers": 133,
-    "fetchedAt": "2026-11-29T03:57:08.869Z"
+    "fetchedAt": "2026-11-30T04:12:28.205Z"
+  },
+  "623596": {
+    "productId": 623596,
+    "productName": "Noibat - 169/159",
+    "setName": "SV09: Journey Together",
+    "setCode": "JTG",
+    "number": "169/159",
+    "rarity": "Illustration Rare",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2025-03-28",
+    "energyType": [
+      "Colorless"
+    ],
+    "marketPrice": 4.5024,
+    "sellers": 623,
+    "fetchedAt": "2026-11-30T04:36:46.382Z"
   },
   "625952": {
     "productId": 625952,
@@ -117,9 +219,26 @@
     "sealed": true,
     "releaseDate": "",
     "energyType": [],
-    "marketPrice": 65.4,
-    "sellers": 82,
-    "fetchedAt": "2026-11-29T03:59:05.816Z"
+    "marketPrice": 63.09,
+    "sellers": 85,
+    "fetchedAt": "2026-11-30T04:12:11.689Z"
+  },
+  "632999": {
+    "productId": 632999,
+    "productName": "Team Rocket's Weezing - 199/182",
+    "setName": "SV10: Destined Rivals",
+    "setCode": "DRI",
+    "number": "199/182",
+    "rarity": "Illustration Rare",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2025-05-30",
+    "energyType": [
+      "Darkness"
+    ],
+    "marketPrice": 5.7752,
+    "sellers": 428,
+    "fetchedAt": "2026-11-30T04:17:36.018Z"
   },
   "642278": {
     "productId": 642278,
@@ -134,9 +253,9 @@
     "energyType": [
       "Darkness"
     ],
-    "marketPrice": 0.93,
-    "sellers": 526,
-    "fetchedAt": "2026-11-29T03:57:27.605Z"
+    "marketPrice": 0.94,
+    "sellers": 517,
+    "fetchedAt": "2026-11-30T04:12:45.801Z"
   },
   "642279": {
     "productId": 642279,
@@ -152,8 +271,8 @@
       "Colorless"
     ],
     "marketPrice": 0.75,
-    "sellers": 599,
-    "fetchedAt": "2026-11-29T03:57:18.763Z"
+    "sellers": 582,
+    "fetchedAt": "2026-11-30T04:12:40.305Z"
   },
   "642612": {
     "productId": 642612,
@@ -168,9 +287,9 @@
     "energyType": [
       "Fighting"
     ],
-    "marketPrice": 0.8,
-    "sellers": 605,
-    "fetchedAt": "2026-11-29T03:57:23.176Z"
+    "marketPrice": 0.79,
+    "sellers": 591,
+    "fetchedAt": "2026-11-30T04:12:42.511Z"
   },
   "644835": {
     "productId": 644835,
@@ -185,9 +304,9 @@
     "energyType": [
       "Colorless"
     ],
-    "marketPrice": 1.01,
-    "sellers": 650,
-    "fetchedAt": "2026-11-29T03:57:28.704Z"
+    "marketPrice": 0.93,
+    "sellers": 659,
+    "fetchedAt": "2026-11-30T04:12:46.898Z"
   },
   "665897": {
     "productId": 665897,
@@ -200,9 +319,9 @@
     "sealed": false,
     "releaseDate": "2025-11-28",
     "energyType": [],
-    "marketPrice": 1.36,
-    "sellers": 158,
-    "fetchedAt": "2026-11-29T03:57:12.173Z"
+    "marketPrice": 1.37,
+    "sellers": 157,
+    "fetchedAt": "2026-11-30T04:12:31.499Z"
   },
   "675937": {
     "productId": 675937,
@@ -217,9 +336,43 @@
     "energyType": [
       "Darkness"
     ],
-    "marketPrice": 2.04,
-    "sellers": 580,
-    "fetchedAt": "2026-11-29T03:57:11.075Z"
+    "marketPrice": 2.0048,
+    "sellers": 582,
+    "fetchedAt": "2026-11-30T04:12:30.394Z"
+  },
+  "676047": {
+    "productId": 676047,
+    "productName": "Togekiss - 235/217",
+    "setName": "ME: Ascended Heroes",
+    "setCode": "ASC",
+    "number": "235/217",
+    "rarity": "Illustration Rare",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2026-01-30",
+    "energyType": [
+      "Psychic"
+    ],
+    "marketPrice": 3.5552,
+    "sellers": 440,
+    "fetchedAt": "2026-11-30T04:36:49.237Z"
+  },
+  "676051": {
+    "productId": 676051,
+    "productName": "Team Rocket's Dugtrio - 239/217",
+    "setName": "ME: Ascended Heroes",
+    "setCode": "ASC",
+    "number": "239/217",
+    "rarity": "Illustration Rare",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2026-01-30",
+    "energyType": [
+      "Fighting"
+    ],
+    "marketPrice": 4.41,
+    "sellers": 360,
+    "fetchedAt": "2026-11-30T04:17:37.443Z"
   },
   "676064": {
     "productId": 676064,
@@ -234,9 +387,26 @@
     "energyType": [
       "Fighting"
     ],
-    "marketPrice": 0.71,
-    "sellers": 890,
-    "fetchedAt": "2026-11-29T03:57:19.865Z"
+    "marketPrice": 0.77,
+    "sellers": 887,
+    "fetchedAt": "2026-11-30T04:12:41.407Z"
+  },
+  "680640": {
+    "productId": 680640,
+    "productName": "Mega Charizard Y ex - 030",
+    "setName": "ME: Mega Evolution Promo",
+    "setCode": "MEP",
+    "number": "030",
+    "rarity": "Promo",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2025-09-26",
+    "energyType": [
+      "Fire"
+    ],
+    "marketPrice": 5.3268,
+    "sellers": 362,
+    "fetchedAt": "2026-11-30T04:17:41.384Z"
   },
   "684434": {
     "productId": 684434,
@@ -251,9 +421,9 @@
     "energyType": [
       "Darkness"
     ],
-    "marketPrice": 1.17,
-    "sellers": 1038,
-    "fetchedAt": "2026-11-29T03:57:20.982Z"
+    "marketPrice": 1.1512,
+    "sellers": 1051,
+    "fetchedAt": "2026-11-30T04:12:35.883Z"
   },
   "684452": {
     "productId": 684452,
@@ -266,9 +436,9 @@
     "sealed": true,
     "releaseDate": "2026-05-22",
     "energyType": [],
-    "marketPrice": 114.26,
-    "sellers": 174,
-    "fetchedAt": "2026-11-29T03:56:49.441Z"
+    "marketPrice": 113.97,
+    "sellers": 178,
+    "fetchedAt": "2026-11-30T04:12:08.395Z"
   },
   "684456": {
     "productId": 684456,
@@ -281,9 +451,9 @@
     "sealed": true,
     "releaseDate": "2026-05-22",
     "energyType": [],
-    "marketPrice": 36.73,
-    "sellers": 291,
-    "fetchedAt": "2026-11-29T03:56:53.887Z"
+    "marketPrice": 35.97,
+    "sellers": 281,
+    "fetchedAt": "2026-11-30T04:12:13.884Z"
   },
   "684458": {
     "productId": 684458,
@@ -296,9 +466,9 @@
     "sealed": true,
     "releaseDate": "2026-05-22",
     "energyType": [],
-    "marketPrice": 21.14,
+    "marketPrice": 20.99,
     "sellers": 94,
-    "fetchedAt": "2026-11-29T03:56:57.834Z"
+    "fetchedAt": "2026-11-30T04:12:16.081Z"
   },
   "686437": {
     "productId": 686437,
@@ -311,9 +481,9 @@
     "sealed": true,
     "releaseDate": "",
     "energyType": [],
-    "marketPrice": 30.47,
-    "sellers": 105,
-    "fetchedAt": "2026-11-29T03:56:58.929Z"
+    "marketPrice": 31.55,
+    "sellers": 102,
+    "fetchedAt": "2026-11-30T04:12:17.175Z"
   },
   "686438": {
     "productId": 686438,
@@ -326,9 +496,9 @@
     "sealed": true,
     "releaseDate": "",
     "energyType": [],
-    "marketPrice": 28.62,
-    "sellers": 95,
-    "fetchedAt": "2026-11-29T03:57:00.052Z"
+    "marketPrice": 28.2,
+    "sellers": 92,
+    "fetchedAt": "2026-11-30T04:12:18.281Z"
   },
   "692947": {
     "productId": 692947,
@@ -341,9 +511,9 @@
     "sealed": true,
     "releaseDate": "2026-07-17",
     "energyType": [],
-    "marketPrice": 68.47,
-    "sellers": 236,
-    "fetchedAt": "2026-11-29T03:56:50.544Z"
+    "marketPrice": 69.528,
+    "sellers": 232,
+    "fetchedAt": "2026-11-30T04:12:09.493Z"
   },
   "693469": {
     "productId": 693469,
@@ -358,9 +528,9 @@
     "energyType": [
       "Metal"
     ],
-    "marketPrice": 1.28,
-    "sellers": 803,
-    "fetchedAt": "2026-11-29T03:57:24.270Z"
+    "marketPrice": 1.22,
+    "sellers": 786,
+    "fetchedAt": "2026-11-30T04:12:43.608Z"
   },
   "693498": {
     "productId": 693498,
@@ -375,9 +545,9 @@
     "energyType": [
       "Psychic"
     ],
-    "marketPrice": 1.04,
-    "sellers": 915,
-    "fetchedAt": "2026-11-29T03:57:25.410Z"
+    "marketPrice": 1.01,
+    "sellers": 908,
+    "fetchedAt": "2026-11-30T04:12:44.704Z"
   },
   "693509": {
     "productId": 693509,
@@ -392,9 +562,9 @@
     "energyType": [
       "Dragon"
     ],
-    "marketPrice": 1.9,
-    "sellers": 754,
-    "fetchedAt": "2026-11-29T03:57:14.363Z"
+    "marketPrice": 1.6668,
+    "sellers": 745,
+    "fetchedAt": "2026-11-30T04:12:33.687Z"
   },
   "693554": {
     "productId": 693554,
@@ -407,9 +577,9 @@
     "sealed": false,
     "releaseDate": "2026-05-22",
     "energyType": [],
-    "marketPrice": 0.97,
-    "sellers": 820,
-    "fetchedAt": "2026-11-29T03:57:17.672Z"
+    "marketPrice": 0.99,
+    "sellers": 803,
+    "fetchedAt": "2026-11-30T04:12:39.210Z"
   },
   "693560": {
     "productId": 693560,
@@ -424,9 +594,9 @@
     "energyType": [
       "Colorless"
     ],
-    "marketPrice": 1.19,
-    "sellers": 1091,
-    "fetchedAt": "2026-11-29T03:57:26.499Z"
+    "marketPrice": 1.132,
+    "sellers": 1086,
+    "fetchedAt": "2026-11-30T04:12:38.082Z"
   },
   "694677": {
     "productId": 694677,
@@ -441,9 +611,9 @@
     "energyType": [
       "Fire"
     ],
-    "marketPrice": 11.31,
-    "sellers": 69,
-    "fetchedAt": "2026-11-29T03:57:04.477Z"
+    "marketPrice": 11.09,
+    "sellers": 72,
+    "fetchedAt": "2026-11-30T04:12:22.695Z"
   },
   "694695": {
     "productId": 694695,
@@ -458,9 +628,9 @@
     "energyType": [
       "Fire"
     ],
-    "marketPrice": 20.61,
-    "sellers": 179,
-    "fetchedAt": "2026-11-29T03:57:03.368Z"
+    "marketPrice": 20.54,
+    "sellers": 174,
+    "fetchedAt": "2026-11-30T04:12:21.593Z"
   },
   "696608": {
     "productId": 696608,
@@ -475,9 +645,9 @@
     "energyType": [
       "Darkness"
     ],
-    "marketPrice": 2.53,
-    "sellers": 512,
-    "fetchedAt": "2026-11-29T03:57:09.969Z"
+    "marketPrice": 2.5748,
+    "sellers": 497,
+    "fetchedAt": "2026-11-30T04:12:29.302Z"
   },
   "696685": {
     "productId": 696685,
@@ -492,9 +662,9 @@
     "energyType": [
       "Fighting"
     ],
-    "marketPrice": 0.95,
-    "sellers": 935,
-    "fetchedAt": "2026-11-29T03:57:22.080Z"
+    "marketPrice": 1.048,
+    "sellers": 925,
+    "fetchedAt": "2026-11-30T04:12:36.976Z"
   },
   "704144": {
     "productId": 704144,
@@ -507,9 +677,9 @@
     "sealed": true,
     "releaseDate": "2026-09-16",
     "energyType": [],
-    "marketPrice": 252.49,
-    "sellers": 144,
-    "fetchedAt": "2026-11-29T03:56:48.342Z"
+    "marketPrice": 256.9,
+    "sellers": 137,
+    "fetchedAt": "2026-11-30T04:12:07.292Z"
   },
   "704177": {
     "productId": 704177,
@@ -526,6 +696,23 @@
     "sellers": 51,
     "fetchedAt": "2026-11-29T05:54:55.384Z"
   },
+  "704843": {
+    "productId": 704843,
+    "productName": "Armarouge - 086/084",
+    "setName": "ME05: Pitch Black",
+    "setCode": "PBL",
+    "number": "086/084",
+    "rarity": "Illustration Rare",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2026-07-17",
+    "energyType": [
+      "Fire"
+    ],
+    "marketPrice": 1.83,
+    "sellers": 843,
+    "fetchedAt": "2026-11-30T04:36:50.604Z"
+  },
   "704857": {
     "productId": 704857,
     "productName": "Rampardos ex - 100/084",
@@ -539,9 +726,9 @@
     "energyType": [
       "Fighting"
     ],
-    "marketPrice": 2.07,
-    "sellers": 506,
-    "fetchedAt": "2026-11-29T03:57:15.471Z"
+    "marketPrice": 2.09,
+    "sellers": 488,
+    "fetchedAt": "2026-11-30T04:12:34.782Z"
   },
   "704860": {
     "productId": 704860,
@@ -556,9 +743,9 @@
     "energyType": [
       "Metal"
     ],
-    "marketPrice": 3.08,
-    "sellers": 518,
-    "fetchedAt": "2026-11-29T03:57:06.677Z"
+    "marketPrice": 3.26,
+    "sellers": 498,
+    "fetchedAt": "2026-11-30T04:12:25.998Z"
   },
   "704862": {
     "productId": 704862,
@@ -571,9 +758,9 @@
     "sealed": false,
     "releaseDate": "2026-07-17",
     "energyType": [],
-    "marketPrice": 3.06,
-    "sellers": 451,
-    "fetchedAt": "2026-11-29T03:57:07.774Z"
+    "marketPrice": 3.324,
+    "sellers": 438,
+    "fetchedAt": "2026-11-30T04:12:27.089Z"
   },
   "705526": {
     "productId": 705526,
@@ -588,9 +775,9 @@
     "energyType": [
       "Water"
     ],
-    "marketPrice": 45.64,
-    "sellers": 19,
-    "fetchedAt": "2026-11-29T03:57:02.259Z"
+    "marketPrice": 48.24,
+    "sellers": 12,
+    "fetchedAt": "2026-11-30T04:12:20.487Z"
   },
   "705528": {
     "productId": 705528,
@@ -605,8 +792,55 @@
     "energyType": [
       "Fire"
     ],
-    "marketPrice": 82.03,
-    "sellers": 6,
-    "fetchedAt": "2026-11-29T03:57:01.161Z"
+    "marketPrice": 83.41,
+    "sellers": 3,
+    "fetchedAt": "2026-11-30T04:12:19.392Z"
+  },
+  "726570": {
+    "productId": 726570,
+    "productName": "Custom Vest - 127/103",
+    "setName": "ME06: Delta Reign",
+    "setCode": "DLR",
+    "number": "127/103",
+    "rarity": "Ultra Rare",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2026-11-06",
+    "energyType": [],
+    "marketPrice": 1.19,
+    "sellers": 220,
+    "fetchedAt": "2026-11-30T04:36:54.546Z"
+  },
+  "726573": {
+    "productId": 726573,
+    "productName": "Zinnia's Trust - 131/103",
+    "setName": "ME06: Delta Reign",
+    "setCode": "DLR",
+    "number": "131/103",
+    "rarity": "Ultra Rare",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2026-11-06",
+    "energyType": [],
+    "marketPrice": 4.33,
+    "sellers": 191,
+    "fetchedAt": "2026-11-30T04:36:47.870Z"
+  },
+  "728055": {
+    "productId": 728055,
+    "productName": "Talonflame ex - 124/103",
+    "setName": "ME06: Delta Reign",
+    "setCode": "DLR",
+    "number": "124/103",
+    "rarity": "Ultra Rare",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2026-11-06",
+    "energyType": [
+      "Colorless"
+    ],
+    "marketPrice": 9.96,
+    "sellers": 127,
+    "fetchedAt": "2026-11-30T04:45:38.414Z"
   }
 }

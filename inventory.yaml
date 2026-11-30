@@ -49,7 +49,7 @@ sealed:
   - id: 684456   # Chaos Rising Booster Bundle
     price: 40
   - id: 616951   # Enhanced 2-Pack Blister Pack [Latios, Zekrom & Palkia]
-    qty: 5
+    qty: 6
   - id: 684458   # Chaos Rising 3-Pack Blister [Charmeleon]
   - id: 686437   # Mega Moonlit Tin [Mega Gengar ex]
   - id: 686438   # Mega Moonlit Tin [Mega Clefable ex]
@@ -63,21 +63,30 @@ showcase:
   - id: 705526   # Primarina (What's Your Favorite Stamp) 020/084
   - id: 694695   # Fennekin (Pokemon Center Exclusive) 080
   - id: 694677   # Delphox (Chaos Rising Stamped) 013/086
+    qty: 2
+  - id: 490063   # Armarouge (Scarlet Violet Base) 203/198
+  - id: 550217   # Infernape (Twilight Masquarade) 173/167
+  - id: 246760   # Jolteon VMAX (Evolving Skies) 051/203
+  - id: 728055   # Talonflame EX (Delta Reign) 124/103
+  - id: 632999   # Team Rocket's Weezing (Destined Rivals) 199/182
+  - id: 676051   # Team Rocket's Dugtrio (Ascended Heroes) 239/217
+  - id: 680640   # MEga Charizard Y EX (Mega Evolutions Promo) 030
   - id: 610638   # Exeggutor (Master Ball Pattern) 002/131
   - id: 571590   # Mew VSTAR 052/172
     name: "Mew VSTAR"
     graded: "AGS 10"
     price: 25
     notes: "Make me an offer!"
+  - id: 623596   # Noibat (Journey Together) 169/159
+  - id: 726573   # Zinnia's Trust (Delta Reign) 131/103
+  - id: 676047   # Togekiss (Ascended Heroes) 235/217
   - id: 704860   # Mega Excadrill ex 103/084
   - id: 704862   # Crushing Hammer 105/084
-  - id: 617115   # Donquixote Doflamingo OP10-071
+  - id: 497639   # Skeledirge (Paldea Evolved) 233/193
   - id: 696608   # Mega Gengar ex 073
   - id: 675937   # Mega Gengar ex 125/217
-  - id: 665897   # Mega Eelektross ex 225/193
-  - id: 571227   # Rillaboom V 304/190
-  - id: 693509   # Mega Dragalge ex 104/086
-  - id: 704857   # Rampardos ex 100/084
+  - id: 704843   # Armarouge (Pitch Black) 086/084
+  - id: 617115   # Donquixote Doflamingo OP10-071
 
 # Boxes people flip through. Add up to a few; each shows up as its own box.
 #   name:  shown above the box ("Hits box", "$1 box", "ex box")
@@ -99,6 +108,9 @@ boxes:
   - name: "Ultra rares"
     label: "UR"
     cards:
+      - id: 241701   # Ice Rider Calyrex VMAX 046/198
+      - id: 693509   # Mega Dragalge ex 104/086
+      - id: 704857   # Rampardos ex 100/084
       - id: 693554   # Tool Scrapper
         price: $1
       - id: 642279   # Bouffalant ex
@@ -116,6 +128,9 @@ boxes:
   - name: "Hits box"
     cards:
       - id: 644835   # Tornadus promo
+      - id: 726570   # Custom Vest 127/103
+      - id: 665897   # Mega Eelektross ex 225/193
+      - id: 571227   # Rillaboom V 304/190
 
   # - name: "$1 box"
   #   price: $1
