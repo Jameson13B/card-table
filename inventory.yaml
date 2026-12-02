@@ -36,6 +36,10 @@ defaults:
 
 # Sealed product: stands up on the back shelf.
 sealed:
+  - id: 704191   # 30th Celebrations UPC - Night
+    qty: 2
+    price: 295
+    notes: "These are for collectors only. Limit 1."
   - id: 704144   # 30th Celebration Pokemon Center Elite Trainer Box
   - id: 684452   # Chaos Rising Pokemon Center Elite Trainer Box
     price: 115
