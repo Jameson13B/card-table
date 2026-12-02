@@ -13,9 +13,17 @@ export async function cutout(src: string, dest: string, maxSize: number): Promis
   const isBg = (i: number) => data[i * 3] >= WHITE && data[i * 3 + 1] >= WHITE && data[i * 3 + 2] >= WHITE;
 
   const alpha = Buffer.alloc(w * h, 255);
+
+  // Some listings are flat, full-bleed scans of the box front with no studio
+  // background at all. Flood-filling those eats any white art touching the
+  // edge (e.g. the 30th Celebration UPC), so only cut out when the corners
+  // are background; otherwise keep the image fully opaque.
+  const corners = [0, w - 1, (h - 1) * w, h * w - 1].filter(isBg).length;
+  const studioShot = corners >= 3;
+
   const stack: number[] = [];
   const push = (i: number) => {
-    if (alpha[i] === 255 && isBg(i)) {
+    if (studioShot && alpha[i] === 255 && isBg(i)) {
       alpha[i] = 0;
       stack.push(i);
     }
@@ -44,5 +52,5 @@ export async function cutout(src: string, dest: string, maxSize: number): Promis
     .joinChannel(mask, { raw: { width: w, height: h, channels: 1 } })
     .png()
     .toBuffer()
-    .then((buf) => sharp(buf).trim({ threshold: 1 }).resize(maxSize, maxSize, { fit: 'inside', withoutEnlargement: true }).webp({ quality: 86, alphaQuality: 90 }).toFile(dest));
+    .then((buf) => (studioShot ? sharp(buf).trim({ threshold: 1 }) : sharp(buf)).resize(maxSize, maxSize, { fit: 'inside', withoutEnlargement: true }).webp({ quality: 86, alphaQuality: 90 }).toFile(dest));
 }
