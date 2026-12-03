@@ -4,7 +4,7 @@
     "tagline": "Buy · Sell · Trade · SLC Pickup",
     "email": "jamesonb@hey.com"
   },
-  "syncedAt": "2026-12-03T20:20:59.956Z",
+  "syncedAt": "2026-12-03T20:22:53.509Z",
   "boxes": [
     {
       "id": "illustration-rares",
@@ -161,8 +161,8 @@
       "trade": true,
       "qty": 2,
       "status": "available",
-      "notes": "1 item at listed price. 1 at market.",
-      "myPrice": null,
+      "notes": "1 at listed price. 1 at market.",
+      "myPrice": 295,
       "marketPrice": 309.956,
       "lockPrice": true
     },
@@ -187,7 +187,7 @@
       "condition": "Sealed",
       "graded": "",
       "trade": true,
-      "qty": 1,
+      "qty": 2,
       "status": "available",
       "notes": "",
       "myPrice": null,
