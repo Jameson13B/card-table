@@ -36,23 +36,27 @@ defaults:
 
 # Sealed product: stands up on the back shelf.
 sealed:
-  - id: 704191   # 30th Celebrations UPC - Night
-    qty: 2
-    price: 295
-    notes: "These are for collectors only. Limit 1."
   - id: 704144   # 30th Celebration Pokemon Center Elite Trainer Box
   - id: 684452   # Chaos Rising Pokemon Center Elite Trainer Box
     price: 115
+  - id: 712102   # Delta Reign Elite Trainer Box
+    price: 73
   - id: 692947   # Pitch Black Elite Trainer Box
     price: 70
-  # - id: 704149   # 30th Cel.
+  - id: 704191   # 30th Celebrations UPC - Night
+    qty: 2
+    price: 295
+    lockPrice: true
+    notes: "1 at listed price. 1 at market."
   - id: 668632   # Unova Heavy Hitters
-    # qty: 2
+    qty: 2
   - id: 616305   # Charizard ex Special Collection
     price: 50
-    # qty: 2
   - id: 625952   # Cynthia's Garchomp ex Premium Collection
   - id: 616303   # Hop's Zacian ex Box
+  - id: 712097   # Delta Reign Booster Bundle
+    qty: 2
+    price: 40
   - id: 684456   # Chaos Rising Booster Bundle
     price: 40
   - id: 616951   # Enhanced 2-Pack Blister Pack [Latios, Zekrom & Palkia]
