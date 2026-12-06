@@ -43,14 +43,20 @@ sealed:
     price: 73
   - id: 692947   # Pitch Black Elite Trainer Box
     price: 70
+  - id: 684450   # Chaos Rising Elite Trainer Box
+    qty: 2
   - id: 704191   # 30th Celebrations UPC - Night
     qty: 2
     price: 295
     lockPrice: true
     notes: "1 at listed price. 1 at market."
-  - id: 668632   # Unova Heavy Hitters
+  - id: 704169   # 30th Celebrations Binder Collection
+  - id: 704155   # 30th Celebrations Sylveon ex Box
     qty: 2
+  - id: 704168   # 30th Celebrations Sylveon ex Box
+  - id: 668632   # Unova Heavy Hitters
   - id: 616305   # Charizard ex Special Collection
+    qty: 2
     price: 50
   - id: 625952   # Cynthia's Garchomp ex Premium Collection
   - id: 616303   # Hop's Zacian ex Box

@@ -3,7 +3,7 @@
     "productId": 241701,
     "productName": "Ice Rider Calyrex VMAX",
     "setName": "SWSH06: Chilling Reign",
-    "setCode": "SWSH06",
+    "setCode": "CRE",
     "number": "046/198",
     "rarity": "Ultra Rare",
     "productType": "Cards",
@@ -12,15 +12,15 @@
     "energyType": [
       "Water"
     ],
-    "marketPrice": 1.21,
-    "sellers": 418,
-    "fetchedAt": "2026-12-03T20:13:37.302Z"
+    "marketPrice": 1.29,
+    "sellers": 403,
+    "fetchedAt": "2026-12-06T05:41:53.303Z"
   },
   "246760": {
     "productId": 246760,
     "productName": "Jolteon VMAX",
     "setName": "SWSH07: Evolving Skies",
-    "setCode": "SWSH07",
+    "setCode": "EVS",
     "number": "051/203",
     "rarity": "Ultra Rare",
     "productType": "Cards",
@@ -29,9 +29,9 @@
     "energyType": [
       "Lightning"
     ],
-    "marketPrice": 10.33,
-    "sellers": 230,
-    "fetchedAt": "2026-12-03T20:13:10.596Z"
+    "marketPrice": 10.59,
+    "sellers": 222,
+    "fetchedAt": "2026-12-06T05:41:26.803Z"
   },
   "490063": {
     "productId": 490063,
@@ -46,9 +46,9 @@
     "energyType": [
       "Fire"
     ],
-    "marketPrice": 11.83,
-    "sellers": 226,
-    "fetchedAt": "2026-12-03T20:13:08.394Z"
+    "marketPrice": 12.06,
+    "sellers": 222,
+    "fetchedAt": "2026-12-06T05:41:24.563Z"
   },
   "497639": {
     "productId": 497639,
@@ -63,9 +63,9 @@
     "energyType": [
       "Fire"
     ],
-    "marketPrice": 2.81,
-    "sellers": 178,
-    "fetchedAt": "2026-12-03T20:13:27.150Z"
+    "marketPrice": 2.75,
+    "sellers": 185,
+    "fetchedAt": "2026-12-06T05:41:43.383Z"
   },
   "550217": {
     "productId": 550217,
@@ -80,9 +80,9 @@
     "energyType": [
       "Fire"
     ],
-    "marketPrice": 12.52,
-    "sellers": 279,
-    "fetchedAt": "2026-12-03T20:13:09.492Z"
+    "marketPrice": 12.33,
+    "sellers": 275,
+    "fetchedAt": "2026-12-06T05:41:25.696Z"
   },
   "571227": {
     "productId": 571227,
@@ -97,7 +97,7 @@
     "energyType": [],
     "marketPrice": 1.75,
     "sellers": 34,
-    "fetchedAt": "2026-12-03T20:13:51.765Z"
+    "fetchedAt": "2026-12-06T05:42:07.605Z"
   },
   "571590": {
     "productId": 571590,
@@ -110,9 +110,9 @@
     "sealed": false,
     "releaseDate": "2022-12-02",
     "energyType": [],
-    "marketPrice": 1.5,
-    "sellers": 76,
-    "fetchedAt": "2026-12-03T20:13:18.309Z"
+    "marketPrice": 1.46,
+    "sellers": 77,
+    "fetchedAt": "2026-12-06T05:41:34.535Z"
   },
   "610638": {
     "productId": 610638,
@@ -127,9 +127,9 @@
     "energyType": [
       "Grass"
     ],
-    "marketPrice": 10.01,
+    "marketPrice": 10.07,
     "sellers": 80,
-    "fetchedAt": "2026-12-03T20:13:17.210Z"
+    "fetchedAt": "2026-12-06T05:41:33.427Z"
   },
   "616303": {
     "productId": 616303,
@@ -142,9 +142,9 @@
     "sealed": true,
     "releaseDate": "",
     "energyType": [],
-    "marketPrice": 30.3,
-    "sellers": 72,
-    "fetchedAt": "2026-12-03T20:12:53.959Z"
+    "marketPrice": 31.47,
+    "sellers": 67,
+    "fetchedAt": "2026-12-06T05:41:11.244Z"
   },
   "616305": {
     "productId": 616305,
@@ -157,9 +157,9 @@
     "sealed": true,
     "releaseDate": "",
     "energyType": [],
-    "marketPrice": 37.41,
-    "sellers": 170,
-    "fetchedAt": "2026-12-03T20:12:51.756Z"
+    "marketPrice": 39.0172,
+    "sellers": 178,
+    "fetchedAt": "2026-12-06T05:41:09.023Z"
   },
   "616951": {
     "productId": 616951,
@@ -172,9 +172,9 @@
     "sealed": true,
     "releaseDate": "",
     "energyType": [],
-    "marketPrice": 19.8,
-    "sellers": 32,
-    "fetchedAt": "2026-12-03T20:12:58.445Z"
+    "marketPrice": 19.94,
+    "sellers": 33,
+    "fetchedAt": "2026-12-06T05:41:14.551Z"
   },
   "617115": {
     "productId": 617115,
@@ -187,9 +187,9 @@
     "sealed": false,
     "releaseDate": "2025-03-21",
     "energyType": [],
-    "marketPrice": 1.97,
-    "sellers": 125,
-    "fetchedAt": "2026-12-03T20:13:31.666Z"
+    "marketPrice": 2.14,
+    "sellers": 132,
+    "fetchedAt": "2026-12-06T05:41:47.796Z"
   },
   "623596": {
     "productId": 623596,
@@ -204,9 +204,9 @@
     "energyType": [
       "Colorless"
     ],
-    "marketPrice": 5.06,
-    "sellers": 640,
-    "fetchedAt": "2026-12-03T20:13:19.408Z"
+    "marketPrice": 4.86,
+    "sellers": 612,
+    "fetchedAt": "2026-12-06T05:41:35.638Z"
   },
   "625952": {
     "productId": 625952,
@@ -219,9 +219,9 @@
     "sealed": true,
     "releaseDate": "",
     "energyType": [],
-    "marketPrice": 60.81,
-    "sellers": 89,
-    "fetchedAt": "2026-12-03T20:12:52.862Z"
+    "marketPrice": 59.17,
+    "sellers": 92,
+    "fetchedAt": "2026-12-06T05:41:10.126Z"
   },
   "632999": {
     "productId": 632999,
@@ -236,9 +236,9 @@
     "energyType": [
       "Darkness"
     ],
-    "marketPrice": 5,
-    "sellers": 417,
-    "fetchedAt": "2026-12-03T20:13:13.900Z"
+    "marketPrice": 4.97,
+    "sellers": 415,
+    "fetchedAt": "2026-12-06T05:41:30.109Z"
   },
   "642264": {
     "productId": 642264,
@@ -253,9 +253,9 @@
     "energyType": [
       "Metal"
     ],
-    "marketPrice": 6.76,
-    "sellers": 152,
-    "fetchedAt": "2026-12-03T20:13:12.797Z"
+    "marketPrice": 6.84,
+    "sellers": 147,
+    "fetchedAt": "2026-12-06T05:41:29.001Z"
   },
   "642278": {
     "productId": 642278,
@@ -270,9 +270,9 @@
     "energyType": [
       "Darkness"
     ],
-    "marketPrice": 1.06,
-    "sellers": 514,
-    "fetchedAt": "2026-12-03T20:13:47.355Z"
+    "marketPrice": 1.08,
+    "sellers": 511,
+    "fetchedAt": "2026-12-06T05:42:03.197Z"
   },
   "642279": {
     "productId": 642279,
@@ -287,9 +287,9 @@
     "energyType": [
       "Colorless"
     ],
-    "marketPrice": 0.83,
-    "sellers": 558,
-    "fetchedAt": "2026-12-03T20:13:41.752Z"
+    "marketPrice": 0.86,
+    "sellers": 566,
+    "fetchedAt": "2026-12-06T05:41:57.698Z"
   },
   "642612": {
     "productId": 642612,
@@ -304,9 +304,9 @@
     "energyType": [
       "Fighting"
     ],
-    "marketPrice": 0.75,
-    "sellers": 559,
-    "fetchedAt": "2026-12-03T20:13:44.046Z"
+    "marketPrice": 0.82,
+    "sellers": 566,
+    "fetchedAt": "2026-12-06T05:41:59.895Z"
   },
   "644835": {
     "productId": 644835,
@@ -321,9 +321,9 @@
     "energyType": [
       "Colorless"
     ],
-    "marketPrice": 1.02,
-    "sellers": 653,
-    "fetchedAt": "2026-12-03T20:13:48.454Z"
+    "marketPrice": 0.95,
+    "sellers": 655,
+    "fetchedAt": "2026-12-06T05:42:04.292Z"
   },
   "654490": {
     "productId": 654490,
@@ -338,9 +338,9 @@
     "energyType": [
       "Colorless"
     ],
-    "marketPrice": 3.99,
-    "sellers": 566,
-    "fetchedAt": "2026-12-03T20:13:23.842Z"
+    "marketPrice": 4.136,
+    "sellers": 573,
+    "fetchedAt": "2026-12-06T05:41:40.041Z"
   },
   "665897": {
     "productId": 665897,
@@ -353,9 +353,9 @@
     "sealed": false,
     "releaseDate": "2025-11-28",
     "energyType": [],
-    "marketPrice": 1.4,
+    "marketPrice": 1.42,
     "sellers": 151,
-    "fetchedAt": "2026-12-03T20:13:50.662Z"
+    "fetchedAt": "2026-12-06T05:42:06.488Z"
   },
   "668632": {
     "productId": 668632,
@@ -368,9 +368,9 @@
     "sealed": true,
     "releaseDate": "2025-07-18",
     "energyType": [],
-    "marketPrice": 120.86,
-    "sellers": 77,
-    "fetchedAt": "2026-12-03T20:12:50.572Z"
+    "marketPrice": 110.51,
+    "sellers": 101,
+    "fetchedAt": "2026-12-06T05:41:07.926Z"
   },
   "675937": {
     "productId": 675937,
@@ -385,9 +385,9 @@
     "energyType": [
       "Darkness"
     ],
-    "marketPrice": 2.01,
-    "sellers": 517,
-    "fetchedAt": "2026-12-03T20:13:29.363Z"
+    "marketPrice": 2.11,
+    "sellers": 539,
+    "fetchedAt": "2026-12-06T05:41:45.586Z"
   },
   "676047": {
     "productId": 676047,
@@ -402,9 +402,9 @@
     "energyType": [
       "Psychic"
     ],
-    "marketPrice": 3.39,
-    "sellers": 421,
-    "fetchedAt": "2026-12-03T20:13:21.616Z"
+    "marketPrice": 3.58,
+    "sellers": 410,
+    "fetchedAt": "2026-12-06T05:41:37.837Z"
   },
   "676051": {
     "productId": 676051,
@@ -419,9 +419,9 @@
     "energyType": [
       "Fighting"
     ],
-    "marketPrice": 4.33,
-    "sellers": 327,
-    "fetchedAt": "2026-12-03T20:13:14.998Z"
+    "marketPrice": 4.88,
+    "sellers": 310,
+    "fetchedAt": "2026-12-06T05:41:31.217Z"
   },
   "676064": {
     "productId": 676064,
@@ -436,9 +436,9 @@
     "energyType": [
       "Fighting"
     ],
-    "marketPrice": 0.73,
-    "sellers": 861,
-    "fetchedAt": "2026-12-03T20:13:42.950Z"
+    "marketPrice": 0.65,
+    "sellers": 859,
+    "fetchedAt": "2026-12-06T05:41:58.799Z"
   },
   "680640": {
     "productId": 680640,
@@ -453,9 +453,9 @@
     "energyType": [
       "Fire"
     ],
-    "marketPrice": 5.61,
-    "sellers": 318,
-    "fetchedAt": "2026-12-03T20:13:16.086Z"
+    "marketPrice": 5.63,
+    "sellers": 317,
+    "fetchedAt": "2026-12-06T05:41:32.331Z"
   },
   "684387": {
     "productId": 684387,
@@ -470,9 +470,9 @@
     "energyType": [
       "Darkness"
     ],
-    "marketPrice": 4.07,
-    "sellers": 555,
-    "fetchedAt": "2026-12-03T20:13:22.727Z"
+    "marketPrice": 4.18,
+    "sellers": 554,
+    "fetchedAt": "2026-12-06T05:41:38.939Z"
   },
   "684434": {
     "productId": 684434,
@@ -487,9 +487,24 @@
     "energyType": [
       "Darkness"
     ],
-    "marketPrice": 1.17,
-    "sellers": 1050,
-    "fetchedAt": "2026-12-03T20:13:34.004Z"
+    "marketPrice": 1.18,
+    "sellers": 1065,
+    "fetchedAt": "2026-12-06T05:41:50.003Z"
+  },
+  "684450": {
+    "productId": 684450,
+    "productName": "Chaos Rising Elite Trainer Box",
+    "setName": "ME04: Chaos Rising",
+    "setCode": "CRI",
+    "number": "",
+    "rarity": "",
+    "productType": "Sealed Products",
+    "sealed": true,
+    "releaseDate": "2026-05-22",
+    "energyType": [],
+    "marketPrice": 70.13,
+    "sellers": 333,
+    "fetchedAt": "2026-12-06T05:41:05.721Z"
   },
   "684452": {
     "productId": 684452,
@@ -502,9 +517,9 @@
     "sealed": true,
     "releaseDate": "2026-05-22",
     "energyType": [],
-    "marketPrice": 115,
-    "sellers": 177,
-    "fetchedAt": "2026-12-03T20:12:45.524Z"
+    "marketPrice": 115.73,
+    "sellers": 173,
+    "fetchedAt": "2026-12-06T05:41:02.403Z"
   },
   "684456": {
     "productId": 684456,
@@ -517,9 +532,9 @@
     "sealed": true,
     "releaseDate": "2026-05-22",
     "energyType": [],
-    "marketPrice": 37.68,
-    "sellers": 280,
-    "fetchedAt": "2026-12-03T20:12:57.340Z"
+    "marketPrice": 37.42,
+    "sellers": 279,
+    "fetchedAt": "2026-12-06T05:41:13.451Z"
   },
   "684458": {
     "productId": 684458,
@@ -532,9 +547,9 @@
     "sealed": true,
     "releaseDate": "2026-05-22",
     "energyType": [],
-    "marketPrice": 19.87,
-    "sellers": 97,
-    "fetchedAt": "2026-12-03T20:12:59.558Z"
+    "marketPrice": 19.86,
+    "sellers": 94,
+    "fetchedAt": "2026-12-06T05:41:15.661Z"
   },
   "686437": {
     "productId": 686437,
@@ -547,9 +562,9 @@
     "sealed": true,
     "releaseDate": "",
     "energyType": [],
-    "marketPrice": 32.51,
-    "sellers": 105,
-    "fetchedAt": "2026-12-03T20:13:00.657Z"
+    "marketPrice": 32.62,
+    "sellers": 100,
+    "fetchedAt": "2026-12-06T05:41:16.759Z"
   },
   "686438": {
     "productId": 686438,
@@ -562,9 +577,9 @@
     "sealed": true,
     "releaseDate": "",
     "energyType": [],
-    "marketPrice": 28.42,
-    "sellers": 95,
-    "fetchedAt": "2026-12-03T20:13:01.782Z"
+    "marketPrice": 28.59,
+    "sellers": 94,
+    "fetchedAt": "2026-12-06T05:41:17.879Z"
   },
   "692947": {
     "productId": 692947,
@@ -577,9 +592,9 @@
     "sealed": true,
     "releaseDate": "2026-07-17",
     "energyType": [],
-    "marketPrice": 71.9,
-    "sellers": 238,
-    "fetchedAt": "2026-12-03T20:12:49.475Z"
+    "marketPrice": 74.75,
+    "sellers": 218,
+    "fetchedAt": "2026-12-06T05:41:04.623Z"
   },
   "693469": {
     "productId": 693469,
@@ -594,9 +609,9 @@
     "energyType": [
       "Metal"
     ],
-    "marketPrice": 1.23,
-    "sellers": 763,
-    "fetchedAt": "2026-12-03T20:13:45.149Z"
+    "marketPrice": 1.32,
+    "sellers": 779,
+    "fetchedAt": "2026-12-06T05:42:00.996Z"
   },
   "693498": {
     "productId": 693498,
@@ -611,9 +626,9 @@
     "energyType": [
       "Psychic"
     ],
-    "marketPrice": 1.02,
-    "sellers": 904,
-    "fetchedAt": "2026-12-03T20:13:46.256Z"
+    "marketPrice": 1.07,
+    "sellers": 914,
+    "fetchedAt": "2026-12-06T05:42:02.094Z"
   },
   "693509": {
     "productId": 693509,
@@ -628,9 +643,9 @@
     "energyType": [
       "Dragon"
     ],
-    "marketPrice": 1.6708,
-    "sellers": 729,
-    "fetchedAt": "2026-12-03T20:13:38.422Z"
+    "marketPrice": 2.18,
+    "sellers": 716,
+    "fetchedAt": "2026-12-06T05:41:54.403Z"
   },
   "693554": {
     "productId": 693554,
@@ -643,9 +658,9 @@
     "sealed": false,
     "releaseDate": "2026-05-22",
     "energyType": [],
-    "marketPrice": 0.96,
-    "sellers": 805,
-    "fetchedAt": "2026-12-03T20:13:40.650Z"
+    "marketPrice": 0.92,
+    "sellers": 809,
+    "fetchedAt": "2026-12-06T05:41:56.606Z"
   },
   "693560": {
     "productId": 693560,
@@ -660,9 +675,9 @@
     "energyType": [
       "Colorless"
     ],
-    "marketPrice": 1.13,
-    "sellers": 1079,
-    "fetchedAt": "2026-12-03T20:13:36.201Z"
+    "marketPrice": 1.14,
+    "sellers": 1091,
+    "fetchedAt": "2026-12-06T05:41:52.205Z"
   },
   "694677": {
     "productId": 694677,
@@ -677,9 +692,9 @@
     "energyType": [
       "Fire"
     ],
-    "marketPrice": 10.99,
-    "sellers": 71,
-    "fetchedAt": "2026-12-03T20:13:07.293Z"
+    "marketPrice": 10.87,
+    "sellers": 73,
+    "fetchedAt": "2026-12-06T05:41:23.421Z"
   },
   "694695": {
     "productId": 694695,
@@ -694,9 +709,9 @@
     "energyType": [
       "Fire"
     ],
-    "marketPrice": 20.34,
-    "sellers": 180,
-    "fetchedAt": "2026-12-03T20:13:06.191Z"
+    "marketPrice": 19.76,
+    "sellers": 175,
+    "fetchedAt": "2026-12-06T05:41:22.309Z"
   },
   "696608": {
     "productId": 696608,
@@ -711,9 +726,9 @@
     "energyType": [
       "Darkness"
     ],
-    "marketPrice": 2.69,
-    "sellers": 456,
-    "fetchedAt": "2026-12-03T20:13:28.249Z"
+    "marketPrice": 2.89,
+    "sellers": 457,
+    "fetchedAt": "2026-12-06T05:41:44.478Z"
   },
   "696685": {
     "productId": 696685,
@@ -728,9 +743,9 @@
     "energyType": [
       "Fighting"
     ],
-    "marketPrice": 1.1692,
-    "sellers": 903,
-    "fetchedAt": "2026-12-03T20:13:35.105Z"
+    "marketPrice": 0.9452,
+    "sellers": 994,
+    "fetchedAt": "2026-12-06T05:41:51.110Z"
   },
   "704144": {
     "productId": 704144,
@@ -743,9 +758,54 @@
     "sealed": true,
     "releaseDate": "2026-09-16",
     "energyType": [],
-    "marketPrice": 261.4,
+    "marketPrice": 257.43,
     "sellers": 128,
-    "fetchedAt": "2026-12-03T20:12:44.430Z"
+    "fetchedAt": "2026-12-06T05:41:01.300Z"
+  },
+  "704155": {
+    "productId": 704155,
+    "productName": "30th Celebration Sylveon ex Box",
+    "setName": "ME: 30th Celebration",
+    "setCode": "30C",
+    "number": "",
+    "rarity": "",
+    "productType": "Sealed Products",
+    "sealed": true,
+    "releaseDate": "2026-09-16",
+    "energyType": [],
+    "marketPrice": 48.45,
+    "sellers": 130,
+    "fetchedAt": "2026-12-06T05:44:52.811Z"
+  },
+  "704168": {
+    "productId": 704168,
+    "productName": "30th Celebration Greninja ex Box",
+    "setName": "ME: 30th Celebration",
+    "setCode": "30C",
+    "number": "",
+    "rarity": "",
+    "productType": "Sealed Products",
+    "sealed": true,
+    "releaseDate": "2026-09-16",
+    "energyType": [],
+    "marketPrice": 47.5,
+    "sellers": 120,
+    "fetchedAt": "2026-12-06T05:44:55.227Z"
+  },
+  "704169": {
+    "productId": 704169,
+    "productName": "30th Celebration Binder Collection",
+    "setName": "ME: 30th Celebration",
+    "setCode": "30C",
+    "number": "",
+    "rarity": "",
+    "productType": "Sealed Products",
+    "sealed": true,
+    "releaseDate": "2026-09-16",
+    "energyType": [],
+    "marketPrice": 58.1968,
+    "sellers": 121,
+    "fetchedAt": "2026-12-06T05:44:50.347Z"
   },
   "704177": {
     "productId": 704177,
@@ -758,9 +818,9 @@
     "sealed": true,
     "releaseDate": "2026-09-16",
     "energyType": [],
-    "marketPrice": 23.85,
-    "sellers": 53,
-    "fetchedAt": "2026-12-03T20:13:02.879Z"
+    "marketPrice": 23.88,
+    "sellers": 50,
+    "fetchedAt": "2026-12-06T05:41:18.983Z"
   },
   "704191": {
     "productId": 704191,
@@ -773,9 +833,9 @@
     "sealed": true,
     "releaseDate": "2026-09-16",
     "energyType": [],
-    "marketPrice": 309.956,
-    "sellers": 139,
-    "fetchedAt": "2026-12-03T20:12:43.335Z"
+    "marketPrice": 307.59,
+    "sellers": 152,
+    "fetchedAt": "2026-12-06T05:41:06.827Z"
   },
   "704843": {
     "productId": 704843,
@@ -790,9 +850,9 @@
     "energyType": [
       "Fire"
     ],
-    "marketPrice": 1.81,
-    "sellers": 832,
-    "fetchedAt": "2026-12-03T20:13:30.460Z"
+    "marketPrice": 2.034,
+    "sellers": 842,
+    "fetchedAt": "2026-12-06T05:41:46.683Z"
   },
   "704849": {
     "productId": 704849,
@@ -807,9 +867,9 @@
     "energyType": [
       "Darkness"
     ],
-    "marketPrice": 1.2016,
-    "sellers": 887,
-    "fetchedAt": "2026-12-03T20:13:32.859Z"
+    "marketPrice": 1.05,
+    "sellers": 909,
+    "fetchedAt": "2026-12-06T05:41:48.899Z"
   },
   "704857": {
     "productId": 704857,
@@ -824,9 +884,9 @@
     "energyType": [
       "Fighting"
     ],
-    "marketPrice": 2.09,
-    "sellers": 496,
-    "fetchedAt": "2026-12-03T20:13:39.543Z"
+    "marketPrice": 2.0528,
+    "sellers": 505,
+    "fetchedAt": "2026-12-06T05:41:55.505Z"
   },
   "704860": {
     "productId": 704860,
@@ -841,9 +901,9 @@
     "energyType": [
       "Metal"
     ],
-    "marketPrice": 3.6224,
-    "sellers": 474,
-    "fetchedAt": "2026-12-03T20:13:24.947Z"
+    "marketPrice": 4.03,
+    "sellers": 478,
+    "fetchedAt": "2026-12-06T05:41:41.150Z"
   },
   "704862": {
     "productId": 704862,
@@ -856,9 +916,9 @@
     "sealed": false,
     "releaseDate": "2026-07-17",
     "energyType": [],
-    "marketPrice": 3.91,
-    "sellers": 436,
-    "fetchedAt": "2026-12-03T20:13:26.048Z"
+    "marketPrice": 3.65,
+    "sellers": 433,
+    "fetchedAt": "2026-12-06T05:41:42.284Z"
   },
   "705526": {
     "productId": 705526,
@@ -873,9 +933,9 @@
     "energyType": [
       "Water"
     ],
-    "marketPrice": 48.11,
-    "sellers": 14,
-    "fetchedAt": "2026-12-03T20:13:05.080Z"
+    "marketPrice": 47.09,
+    "sellers": 15,
+    "fetchedAt": "2026-12-06T05:41:21.211Z"
   },
   "705528": {
     "productId": 705528,
@@ -890,9 +950,9 @@
     "energyType": [
       "Fire"
     ],
-    "marketPrice": 88.66,
-    "sellers": 5,
-    "fetchedAt": "2026-12-03T20:13:03.984Z"
+    "marketPrice": 98.52,
+    "sellers": 1,
+    "fetchedAt": "2026-12-06T05:41:20.110Z"
   },
   "712097": {
     "productId": 712097,
@@ -905,9 +965,9 @@
     "sealed": true,
     "releaseDate": "2026-11-06",
     "energyType": [],
-    "marketPrice": 42.5104,
-    "sellers": 186,
-    "fetchedAt": "2026-12-03T20:12:55.050Z"
+    "marketPrice": 39.22,
+    "sellers": 185,
+    "fetchedAt": "2026-12-06T05:41:12.349Z"
   },
   "712102": {
     "productId": 712102,
@@ -920,9 +980,9 @@
     "sealed": true,
     "releaseDate": "2026-11-06",
     "energyType": [],
-    "marketPrice": 76.6976,
-    "sellers": 209,
-    "fetchedAt": "2026-12-03T20:12:46.678Z"
+    "marketPrice": 76.9528,
+    "sellers": 206,
+    "fetchedAt": "2026-12-06T05:41:03.510Z"
   },
   "726570": {
     "productId": 726570,
@@ -935,9 +995,9 @@
     "sealed": false,
     "releaseDate": "2026-11-06",
     "energyType": [],
-    "marketPrice": 1.22,
-    "sellers": 214,
-    "fetchedAt": "2026-12-03T20:13:49.554Z"
+    "marketPrice": 1.078,
+    "sellers": 231,
+    "fetchedAt": "2026-12-06T05:42:05.388Z"
   },
   "726573": {
     "productId": 726573,
@@ -950,9 +1010,9 @@
     "sealed": false,
     "releaseDate": "2026-11-06",
     "energyType": [],
-    "marketPrice": 4.2124,
-    "sellers": 224,
-    "fetchedAt": "2026-12-03T20:13:20.513Z"
+    "marketPrice": 4.4728,
+    "sellers": 252,
+    "fetchedAt": "2026-12-06T05:41:36.728Z"
   },
   "728055": {
     "productId": 728055,
@@ -967,8 +1027,8 @@
     "energyType": [
       "Colorless"
     ],
-    "marketPrice": 9.68,
-    "sellers": 161,
-    "fetchedAt": "2026-12-03T20:13:11.702Z"
+    "marketPrice": 8.74,
+    "sellers": 192,
+    "fetchedAt": "2026-12-06T05:41:27.909Z"
   }
 }
