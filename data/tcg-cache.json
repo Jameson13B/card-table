@@ -240,6 +240,23 @@
     "sellers": 415,
     "fetchedAt": "2026-12-06T05:41:30.109Z"
   },
+  "642245": {
+    "productId": 642245,
+    "productName": "Archeops - 132/086",
+    "setName": "SV: White Flare",
+    "setCode": "WHT",
+    "number": "132/086",
+    "rarity": "Illustration Rare",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2025-07-18",
+    "energyType": [
+      "Fighting"
+    ],
+    "marketPrice": 9.32,
+    "sellers": 149,
+    "fetchedAt": "2026-12-06T21:47:02.274Z"
+  },
   "642264": {
     "productId": 642264,
     "productName": "Durant - 150/086",
@@ -290,6 +307,40 @@
     "marketPrice": 0.86,
     "sellers": 566,
     "fetchedAt": "2026-12-06T05:41:57.698Z"
+  },
+  "642544": {
+    "productId": 642544,
+    "productName": "Foongus - 095/086",
+    "setName": "SV: Black Bolt",
+    "setCode": "BLK",
+    "number": "095/086",
+    "rarity": "Illustration Rare",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2025-07-18",
+    "energyType": [
+      "Grass"
+    ],
+    "marketPrice": 14.51,
+    "sellers": 134,
+    "fetchedAt": "2026-12-06T21:47:00.854Z"
+  },
+  "642564": {
+    "productId": 642564,
+    "productName": "Cryogonal - 111/086",
+    "setName": "SV: Black Bolt",
+    "setCode": "BLK",
+    "number": "111/086",
+    "rarity": "Illustration Rare",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2025-07-18",
+    "energyType": [
+      "Water"
+    ],
+    "marketPrice": 6.36,
+    "sellers": 133,
+    "fetchedAt": "2026-12-06T21:47:03.814Z"
   },
   "642612": {
     "productId": 642612,

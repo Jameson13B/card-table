@@ -4,7 +4,7 @@
     "tagline": "Buy · Sell · Trade · SLC Pickup",
     "email": "jamesonb@hey.com"
   },
-  "syncedAt": "2026-12-06T21:25:34.458Z",
+  "syncedAt": "2026-12-06T23:25:27.507Z",
   "boxes": [
     {
       "id": "illustration-rares",
@@ -44,8 +44,13 @@
       "energyType": [],
       "image": "/img/products/704144.webp",
       "imageSmall": "/img/products/704144_sm.webp",
+      "imageSize": {
+        "w": 420,
+        "h": 393
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -72,8 +77,13 @@
       "energyType": [],
       "image": "/img/products/684452.webp",
       "imageSmall": "/img/products/684452_sm.webp",
+      "imageSize": {
+        "w": 420,
+        "h": 396
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -100,8 +110,13 @@
       "energyType": [],
       "image": "/img/products/712102.webp",
       "imageSmall": "/img/products/712102_sm.webp",
+      "imageSize": {
+        "w": 420,
+        "h": 400
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -128,8 +143,13 @@
       "energyType": [],
       "image": "/img/products/692947.webp",
       "imageSmall": "/img/products/692947_sm.webp",
+      "imageSize": {
+        "w": 420,
+        "h": 400
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -156,8 +176,13 @@
       "energyType": [],
       "image": "/img/products/684450.webp",
       "imageSmall": "/img/products/684450_sm.webp",
+      "imageSize": {
+        "w": 420,
+        "h": 396
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 2,
       "status": "available",
@@ -184,8 +209,13 @@
       "energyType": [],
       "image": "/img/products/704191.webp",
       "imageSmall": "/img/products/704191_sm.webp",
+      "imageSize": {
+        "w": 420,
+        "h": 246
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 2,
       "status": "available",
@@ -212,8 +242,13 @@
       "energyType": [],
       "image": "/img/products/704169.webp",
       "imageSmall": "/img/products/704169_sm.webp",
+      "imageSize": {
+        "w": 306,
+        "h": 420
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -240,8 +275,13 @@
       "energyType": [],
       "image": "/img/products/704155.webp",
       "imageSmall": "/img/products/704155_sm.webp",
+      "imageSize": {
+        "w": 420,
+        "h": 374
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 2,
       "status": "available",
@@ -268,8 +308,13 @@
       "energyType": [],
       "image": "/img/products/704168.webp",
       "imageSmall": "/img/products/704168_sm.webp",
+      "imageSize": {
+        "w": 420,
+        "h": 374
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -296,8 +341,13 @@
       "energyType": [],
       "image": "/img/products/668632.webp",
       "imageSmall": "/img/products/668632_sm.webp",
+      "imageSize": {
+        "w": 420,
+        "h": 223
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -324,8 +374,13 @@
       "energyType": [],
       "image": "/img/products/616305.webp",
       "imageSmall": "/img/products/616305_sm.webp",
+      "imageSize": {
+        "w": 420,
+        "h": 324
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 2,
       "status": "available",
@@ -352,8 +407,13 @@
       "energyType": [],
       "image": "/img/products/625952.webp",
       "imageSmall": "/img/products/625952_sm.webp",
+      "imageSize": {
+        "w": 420,
+        "h": 307
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -380,8 +440,13 @@
       "energyType": [],
       "image": "/img/products/616303.webp",
       "imageSmall": "/img/products/616303_sm.webp",
+      "imageSize": {
+        "w": 420,
+        "h": 374
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -408,8 +473,13 @@
       "energyType": [],
       "image": "/img/products/712097.webp",
       "imageSmall": "/img/products/712097_sm.webp",
+      "imageSize": {
+        "w": 286,
+        "h": 420
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 2,
       "status": "available",
@@ -436,8 +506,13 @@
       "energyType": [],
       "image": "/img/products/684456.webp",
       "imageSmall": "/img/products/684456_sm.webp",
+      "imageSize": {
+        "w": 286,
+        "h": 420
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -464,8 +539,13 @@
       "energyType": [],
       "image": "/img/products/616951.webp",
       "imageSmall": "/img/products/616951_sm.webp",
+      "imageSize": {
+        "w": 420,
+        "h": 388
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 4,
       "status": "available",
@@ -492,8 +572,13 @@
       "energyType": [],
       "image": "/img/products/684458.webp",
       "imageSmall": "/img/products/684458_sm.webp",
+      "imageSize": {
+        "w": 420,
+        "h": 386
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -520,8 +605,13 @@
       "energyType": [],
       "image": "/img/products/686437.webp",
       "imageSmall": "/img/products/686437_sm.webp",
+      "imageSize": {
+        "w": 320,
+        "h": 420
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -548,8 +638,13 @@
       "energyType": [],
       "image": "/img/products/686438.webp",
       "imageSmall": "/img/products/686438_sm.webp",
+      "imageSize": {
+        "w": 320,
+        "h": 420
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -576,14 +671,199 @@
       "energyType": [],
       "image": "/img/products/704177.webp",
       "imageSmall": "/img/products/704177_sm.webp",
+      "imageSize": {
+        "w": 270,
+        "h": 420
+      },
       "condition": "Sealed",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 10,
       "status": "available",
       "notes": "",
       "myPrice": null,
       "marketPrice": 23.88,
+      "lockPrice": false
+    },
+    {
+      "id": "694695",
+      "productId": 694695,
+      "tcgUrl": "https://www.tcgplayer.com/product/694695",
+      "section": "showcase",
+      "box": "",
+      "name": "Fennekin (Pokemon Center Exclusive)",
+      "number": "080",
+      "set": "ME: Mega Evolution Promo",
+      "setCode": "MEP",
+      "rarity": "Promo",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-09-26",
+      "sellers": 175,
+      "energyType": [
+        "Fire"
+      ],
+      "image": "/img/products/694695.jpg",
+      "imageSmall": "/img/products/694695_sm.jpg",
+      "imageSize": {
+        "w": 286,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": {
+        "x": 77,
+        "y": 82.5,
+        "w": 42,
+        "h": 10
+      },
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 19.76,
+      "lockPrice": false
+    },
+    {
+      "id": "642544",
+      "productId": 642544,
+      "tcgUrl": "https://www.tcgplayer.com/product/642544",
+      "section": "showcase",
+      "box": "",
+      "name": "Foongus",
+      "number": "095/086",
+      "set": "SV: Black Bolt",
+      "setCode": "BLK",
+      "rarity": "Illustration Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-07-18",
+      "sellers": 134,
+      "energyType": [
+        "Grass"
+      ],
+      "image": "/img/products/642544.jpg",
+      "imageSmall": "/img/products/642544_sm.jpg",
+      "imageSize": {
+        "w": 288,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 14.51,
+      "lockPrice": false
+    },
+    {
+      "id": "246760",
+      "productId": 246760,
+      "tcgUrl": "https://www.tcgplayer.com/product/246760",
+      "section": "showcase",
+      "box": "",
+      "name": "Jolteon VMAX",
+      "number": "051/203",
+      "set": "SWSH07: Evolving Skies",
+      "setCode": "EVS",
+      "rarity": "Ultra Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2021-08-27",
+      "sellers": 222,
+      "energyType": [
+        "Lightning"
+      ],
+      "image": "/img/products/246760.jpg",
+      "imageSmall": "/img/products/246760_sm.jpg",
+      "imageSize": {
+        "w": 288,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 10.59,
+      "lockPrice": false
+    },
+    {
+      "id": "642245",
+      "productId": 642245,
+      "tcgUrl": "https://www.tcgplayer.com/product/642245",
+      "section": "showcase",
+      "box": "",
+      "name": "Archeops",
+      "number": "132/086",
+      "set": "SV: White Flare",
+      "setCode": "WHT",
+      "rarity": "Illustration Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-07-18",
+      "sellers": 149,
+      "energyType": [
+        "Fighting"
+      ],
+      "image": "/img/products/642245.jpg",
+      "imageSmall": "/img/products/642245_sm.jpg",
+      "imageSize": {
+        "w": 288,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 9.32,
+      "lockPrice": false
+    },
+    {
+      "id": "632999",
+      "productId": 632999,
+      "tcgUrl": "https://www.tcgplayer.com/product/632999",
+      "section": "showcase",
+      "box": "",
+      "name": "Team Rocket's Weezing",
+      "number": "199/182",
+      "set": "SV10: Destined Rivals",
+      "setCode": "DRI",
+      "rarity": "Illustration Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-05-30",
+      "sellers": 415,
+      "energyType": [
+        "Darkness"
+      ],
+      "image": "/img/products/632999.jpg",
+      "imageSmall": "/img/products/632999_sm.jpg",
+      "imageSize": {
+        "w": 288,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 4.97,
       "lockPrice": false
     },
     {
@@ -606,8 +886,18 @@
       ],
       "image": "/img/products/705528.jpg",
       "imageSmall": "/img/products/705528_sm.jpg",
+      "imageSize": {
+        "w": 285,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": {
+        "x": 82,
+        "y": 46,
+        "w": 42,
+        "h": 21
+      },
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -636,44 +926,24 @@
       ],
       "image": "/img/products/705526.jpg",
       "imageSmall": "/img/products/705526_sm.jpg",
+      "imageSize": {
+        "w": 284,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": {
+        "x": 82,
+        "y": 46,
+        "w": 42,
+        "h": 21
+      },
       "trade": true,
       "qty": 1,
       "status": "available",
       "notes": "",
       "myPrice": null,
       "marketPrice": 47.09,
-      "lockPrice": false
-    },
-    {
-      "id": "694695",
-      "productId": 694695,
-      "tcgUrl": "https://www.tcgplayer.com/product/694695",
-      "section": "showcase",
-      "box": "",
-      "name": "Fennekin (Pokemon Center Exclusive)",
-      "number": "080",
-      "set": "ME: Mega Evolution Promo",
-      "setCode": "MEP",
-      "rarity": "Promo",
-      "productType": "Cards",
-      "sealed": false,
-      "releaseDate": "2025-09-26",
-      "sellers": 175,
-      "energyType": [
-        "Fire"
-      ],
-      "image": "/img/products/694695.jpg",
-      "imageSmall": "/img/products/694695_sm.jpg",
-      "condition": "NM",
-      "graded": "",
-      "trade": true,
-      "qty": 1,
-      "status": "available",
-      "notes": "",
-      "myPrice": null,
-      "marketPrice": 19.76,
       "lockPrice": false
     },
     {
@@ -696,8 +966,18 @@
       ],
       "image": "/img/products/694677.jpg",
       "imageSmall": "/img/products/694677_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": {
+        "x": 82,
+        "y": 46,
+        "w": 42,
+        "h": 21
+      },
       "trade": true,
       "qty": 2,
       "status": "available",
@@ -726,8 +1006,13 @@
       ],
       "image": "/img/products/490063.jpg",
       "imageSmall": "/img/products/490063_sm.jpg",
+      "imageSize": {
+        "w": 285,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -756,44 +1041,19 @@
       ],
       "image": "/img/products/550217.jpg",
       "imageSmall": "/img/products/550217_sm.jpg",
+      "imageSize": {
+        "w": 288,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
       "notes": "",
       "myPrice": null,
       "marketPrice": 12.33,
-      "lockPrice": false
-    },
-    {
-      "id": "246760",
-      "productId": 246760,
-      "tcgUrl": "https://www.tcgplayer.com/product/246760",
-      "section": "showcase",
-      "box": "",
-      "name": "Jolteon VMAX",
-      "number": "051/203",
-      "set": "SWSH07: Evolving Skies",
-      "setCode": "EVS",
-      "rarity": "Ultra Rare",
-      "productType": "Cards",
-      "sealed": false,
-      "releaseDate": "2021-08-27",
-      "sellers": 222,
-      "energyType": [
-        "Lightning"
-      ],
-      "image": "/img/products/246760.jpg",
-      "imageSmall": "/img/products/246760_sm.jpg",
-      "condition": "NM",
-      "graded": "",
-      "trade": true,
-      "qty": 1,
-      "status": "available",
-      "notes": "",
-      "myPrice": null,
-      "marketPrice": 10.59,
       "lockPrice": false
     },
     {
@@ -816,8 +1076,13 @@
       ],
       "image": "/img/products/728055.jpg",
       "imageSmall": "/img/products/728055_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -846,8 +1111,13 @@
       ],
       "image": "/img/products/642264.jpg",
       "imageSmall": "/img/products/642264_sm.jpg",
+      "imageSize": {
+        "w": 288,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -857,33 +1127,38 @@
       "lockPrice": false
     },
     {
-      "id": "632999",
-      "productId": 632999,
-      "tcgUrl": "https://www.tcgplayer.com/product/632999",
+      "id": "642564",
+      "productId": 642564,
+      "tcgUrl": "https://www.tcgplayer.com/product/642564",
       "section": "showcase",
       "box": "",
-      "name": "Team Rocket's Weezing",
-      "number": "199/182",
-      "set": "SV10: Destined Rivals",
-      "setCode": "DRI",
+      "name": "Cryogonal",
+      "number": "111/086",
+      "set": "SV: Black Bolt",
+      "setCode": "BLK",
       "rarity": "Illustration Rare",
       "productType": "Cards",
       "sealed": false,
-      "releaseDate": "2025-05-30",
-      "sellers": 415,
+      "releaseDate": "2025-07-18",
+      "sellers": 133,
       "energyType": [
-        "Darkness"
+        "Water"
       ],
-      "image": "/img/products/632999.jpg",
-      "imageSmall": "/img/products/632999_sm.jpg",
+      "image": "/img/products/642564.jpg",
+      "imageSmall": "/img/products/642564_sm.jpg",
+      "imageSize": {
+        "w": 288,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 4.97,
+      "marketPrice": 6.36,
       "lockPrice": false
     },
     {
@@ -906,8 +1181,13 @@
       ],
       "image": "/img/products/676051.jpg",
       "imageSmall": "/img/products/676051_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -936,8 +1216,13 @@
       ],
       "image": "/img/products/680640.jpg",
       "imageSmall": "/img/products/680640_sm.jpg",
+      "imageSize": {
+        "w": 286,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -966,8 +1251,13 @@
       ],
       "image": "/img/products/610638.jpg",
       "imageSmall": "/img/products/610638_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -994,8 +1284,13 @@
       "energyType": [],
       "image": "/img/products/571590.jpg",
       "imageSmall": "/img/products/571590_sm.jpg",
+      "imageSize": {
+        "w": 286,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "AGS 10",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1024,8 +1319,13 @@
       ],
       "image": "/img/products/623596.jpg",
       "imageSmall": "/img/products/623596_sm.jpg",
+      "imageSize": {
+        "w": 286,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1052,8 +1352,13 @@
       "energyType": [],
       "image": "/img/products/726573.jpg",
       "imageSmall": "/img/products/726573_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1082,8 +1387,13 @@
       ],
       "image": "/img/products/676047.jpg",
       "imageSmall": "/img/products/676047_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1112,8 +1422,13 @@
       ],
       "image": "/img/products/684387.jpg",
       "imageSmall": "/img/products/684387_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1142,8 +1457,13 @@
       ],
       "image": "/img/products/654490.jpg",
       "imageSmall": "/img/products/654490_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1172,8 +1492,13 @@
       ],
       "image": "/img/products/704860.jpg",
       "imageSmall": "/img/products/704860_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1200,8 +1525,13 @@
       "energyType": [],
       "image": "/img/products/704862.jpg",
       "imageSmall": "/img/products/704862_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1230,8 +1560,13 @@
       ],
       "image": "/img/products/497639.jpg",
       "imageSmall": "/img/products/497639_sm.jpg",
+      "imageSize": {
+        "w": 288,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1260,8 +1595,13 @@
       ],
       "image": "/img/products/696608.jpg",
       "imageSmall": "/img/products/696608_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1290,8 +1630,13 @@
       ],
       "image": "/img/products/675937.jpg",
       "imageSmall": "/img/products/675937_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1320,8 +1665,13 @@
       ],
       "image": "/img/products/704843.jpg",
       "imageSmall": "/img/products/704843_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1348,8 +1698,13 @@
       "energyType": [],
       "image": "/img/products/617115.jpg",
       "imageSmall": "/img/products/617115_sm.jpg",
+      "imageSize": {
+        "w": 286,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1378,8 +1733,13 @@
       ],
       "image": "/img/products/704849.jpg",
       "imageSmall": "/img/products/704849_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1408,8 +1768,13 @@
       ],
       "image": "/img/products/684434.jpg",
       "imageSmall": "/img/products/684434_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 2,
       "status": "available",
@@ -1438,8 +1803,13 @@
       ],
       "image": "/img/products/696685.jpg",
       "imageSmall": "/img/products/696685_sm.jpg",
+      "imageSize": {
+        "w": 286,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1468,8 +1838,13 @@
       ],
       "image": "/img/products/693560.jpg",
       "imageSmall": "/img/products/693560_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1498,8 +1873,13 @@
       ],
       "image": "/img/products/241701.jpg",
       "imageSmall": "/img/products/241701_sm.jpg",
+      "imageSize": {
+        "w": 288,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1528,8 +1908,13 @@
       ],
       "image": "/img/products/693509.jpg",
       "imageSmall": "/img/products/693509_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1558,8 +1943,13 @@
       ],
       "image": "/img/products/704857.jpg",
       "imageSmall": "/img/products/704857_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1586,8 +1976,13 @@
       "energyType": [],
       "image": "/img/products/693554.jpg",
       "imageSmall": "/img/products/693554_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1616,8 +2011,13 @@
       ],
       "image": "/img/products/642279.jpg",
       "imageSmall": "/img/products/642279_sm.jpg",
+      "imageSize": {
+        "w": 288,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1646,8 +2046,13 @@
       ],
       "image": "/img/products/676064.jpg",
       "imageSmall": "/img/products/676064_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1676,8 +2081,13 @@
       ],
       "image": "/img/products/642612.jpg",
       "imageSmall": "/img/products/642612_sm.jpg",
+      "imageSize": {
+        "w": 288,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1706,8 +2116,13 @@
       ],
       "image": "/img/products/693469.jpg",
       "imageSmall": "/img/products/693469_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 2,
       "status": "available",
@@ -1736,8 +2151,13 @@
       ],
       "image": "/img/products/693498.jpg",
       "imageSmall": "/img/products/693498_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 2,
       "status": "available",
@@ -1766,8 +2186,13 @@
       ],
       "image": "/img/products/642278.jpg",
       "imageSmall": "/img/products/642278_sm.jpg",
+      "imageSize": {
+        "w": 288,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1796,8 +2221,13 @@
       ],
       "image": "/img/products/644835.jpg",
       "imageSmall": "/img/products/644835_sm.jpg",
+      "imageSize": {
+        "w": 288,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1824,8 +2254,13 @@
       "energyType": [],
       "image": "/img/products/726570.jpg",
       "imageSmall": "/img/products/726570_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1852,8 +2287,13 @@
       "energyType": [],
       "image": "/img/products/665897.jpg",
       "imageSmall": "/img/products/665897_sm.jpg",
+      "imageSize": {
+        "w": 285,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",
@@ -1880,8 +2320,13 @@
       "energyType": [],
       "image": "/img/products/571227.jpg",
       "imageSmall": "/img/products/571227_sm.jpg",
+      "imageSize": {
+        "w": 286,
+        "h": 400
+      },
       "condition": "NM",
       "graded": "",
+      "stamp": null,
       "trade": true,
       "qty": 1,
       "status": "available",

@@ -15,6 +15,11 @@
 #    status:    available | pending | sold   (pending/sold get a sticker)
 #    hide:      true → keep it in the file but take it off the table
 #    notes:     shown when someone picks the card up
+#    stamp:     circles the promo stamp. Found automatically when the TCGplayer
+#               name says Stamp/Stamped/Prerelease/Staff/Pokemon Center.
+#               false → no circle · true → circle it anyway
+#               art → lower-right of the artwork · bottom → above weakness line
+#               { x: 80, y: 45, w: 40, h: 20 } → exact spot, % of the card
 #    name / image: override what TCGplayer says
 #
 #  In a box's `cards` list you can write just the link on its own line.
@@ -76,17 +81,20 @@ sealed:
 
 # Glass showcase: your display singles.
 showcase:
+  - id: 694695   # Fennekin (Pokemon Center Exclusive) 080
+  - id: 642544   # Foongus (Black Bolt) 095/086
+  - id: 246760   # Jolteon VMAX (Evolving Skies) 051/203
+  - id: 642245   # Archeops (White Flare) 132/086
+  - id: 632999   # Team Rocket's Weezing (Destined Rivals) 199/182
   - id: 705528   # Armarouge (What's Your Favorite Stamp) 012/084
   - id: 705526   # Primarina (What's Your Favorite Stamp) 020/084
-  - id: 694695   # Fennekin (Pokemon Center Exclusive) 080
   - id: 694677   # Delphox (Chaos Rising Stamped) 013/086
     qty: 2
   - id: 490063   # Armarouge (Scarlet Violet Base) 203/198
   - id: 550217   # Infernape (Twilight Masquarade) 173/167
-  - id: 246760   # Jolteon VMAX (Evolving Skies) 051/203
   - id: 728055   # Talonflame EX (Delta Reign) 124/103
   - id: 642264   # Durant (White Flare) 150/086
-  - id: 632999   # Team Rocket's Weezing (Destined Rivals) 199/182
+  - id: 642564   # Cryogonal (Black Bolt) 111/086
   - id: 676051   # Team Rocket's Dugtrio (Ascended Heroes) 239/217
   - id: 680640   # MEga Charizard Y EX (Mega Evolutions Promo) 030
   - id: 610638   # Exeggutor (Master Ball Pattern) 002/131
