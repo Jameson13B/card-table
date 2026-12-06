@@ -2,3 +2,5 @@ node_modules
 dist
 .storage
 *.tsbuildinfo
+.impeccable
+.hallmark

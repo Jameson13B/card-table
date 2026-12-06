@@ -2,6 +2,9 @@ import type { BoxInfo, PublicItem } from '../../shared/types.ts';
 import { formatPrice } from '../../shared/types.ts';
 import { TableItem } from './TableItem.tsx';
 
+/** Sealed items on the first shelf row(s), seen on arrival: their pictures load first. */
+const FIRST_SCREEN = 4;
+
 interface Props {
   sealed: PublicItem[];
   showcase: PublicItem[];
@@ -19,9 +22,16 @@ export function Table(props: Props) {
   // While filtering, a section with nothing matching folds down to a strip so
   // the matches aren't buried below a shelf of faded items.
   const folded = (items: PublicItem[]) => filtering && !items.some(isMatch);
-  const renderItems = (items: PublicItem[]) =>
-    items.map((item) => (
-      <TableItem key={item.id} item={item} dimmed={!isMatch(item)} pileQty={pileQty(item.id)} onPick={onPick} />
+  const renderItems = (items: PublicItem[], priority = 0) =>
+    items.map((item, i) => (
+      <TableItem
+        key={item.id}
+        item={item}
+        dimmed={!isMatch(item)}
+        pileQty={pileQty(item.id)}
+        onPick={onPick}
+        priority={i < priority}
+      />
     ));
 
   return (
@@ -34,7 +44,7 @@ export function Table(props: Props) {
               <p className="zone-folded">No sealed product matches</p>
             ) : (
               <div className="riser">
-                <div className="tier">{renderItems(sealed)}</div>
+                <div className="tier">{renderItems(sealed, FIRST_SCREEN)}</div>
               </div>
             )}
           </div>

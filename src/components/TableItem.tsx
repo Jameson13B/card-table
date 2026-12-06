@@ -6,6 +6,8 @@ interface Props {
   dimmed: boolean;
   pileQty: number;
   onPick: (item: PublicItem, from: HTMLElement) => void;
+  /** Visible on arrival: load the picture now, ahead of the rest. */
+  priority?: boolean;
 }
 
 /**
@@ -24,7 +26,7 @@ function stackStyle(depth: number, sealed: boolean): React.CSSProperties {
 }
 
 /** One thing on the table you can pick up: used by the shelf and the showcase. */
-export function TableItem({ item, dimmed, pileQty, onPick }: Props) {
+export function TableItem({ item, dimmed, pileQty, onPick, priority = false }: Props) {
   const kind = item.sealed ? 'sealed' : item.graded ? 'slab' : 'single';
   // Extra copies peek out behind the top one (capped so big stacks don't sprawl).
   const behind = Math.min(Math.max(item.qty - 1, 0), 2);
@@ -38,7 +40,7 @@ export function TableItem({ item, dimmed, pileQty, onPick }: Props) {
       onClick={(e) => onPick(item, e.currentTarget.querySelector('img') ?? e.currentTarget)}
     >
       <span className="lift">
-        <ItemArt item={item} />
+        <ItemArt item={item} priority={priority} />
         {/* Farthest copy first so each nearer one paints over it. */}
         {Array.from({ length: behind }, (_, i) => behind - i).map((depth) => (
           <span key={depth} className={`stack-copy depth-${depth}`} style={stackStyle(depth, item.sealed)} aria-hidden>

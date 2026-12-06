@@ -30,8 +30,12 @@ export interface CatalogItem {
   energyType: string[];
   image: string;
   imageSmall: string;
+  /** Pixel size of the image files (large and small share an aspect), so the page can reserve space before they load. */
+  imageSize: { w: number; h: number } | null;
   condition: string;
   graded: string;
+  /** Where a promo/event stamp sits on the card, so we can circle it. Null when there's none. */
+  stamp: StampSpot | null;
   trade: boolean;
   qty: number;
   status: Status;
@@ -42,6 +46,17 @@ export interface CatalogItem {
   marketPrice: number | null;
   /** If true, always use myPrice and ignore the market. */
   lockPrice: boolean;
+}
+
+/**
+ * A marker circle drawn around a stamp. Percent of the card image:
+ * x/y is the centre, w/h the circle's size.
+ */
+export interface StampSpot {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
 }
 
 /** A box of cards people flip through (the `boxes:` list in inventory.yaml). */

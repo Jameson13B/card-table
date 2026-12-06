@@ -11,8 +11,9 @@ import { existsSync } from 'node:fs';
 import { mkdir, readdir, readFile, unlink, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import sharp from 'sharp';
 import { parse } from 'yaml';
-import type { BoxInfo, Catalog, CatalogItem, Section, SiteInfo, Status, WantedItem } from '../shared/types.ts';
+import type { BoxInfo, Catalog, CatalogItem, Section, SiteInfo, StampSpot, Status, WantedItem } from '../shared/types.ts';
 import { DEFAULT_BOX } from '../shared/types.ts';
 import { IMAGE_URL, downloadTo, fetchDetails, productIdFromUrl, sleep, type TcgDetails } from '../server/tcg.ts';
 import { cutout } from './cutout.ts';
@@ -66,6 +67,51 @@ function cleanName(productName: string, number: string): string {
   let name = productName;
   if (number) name = name.replace(` - ${number}`, '');
   return name.replace(/ - [A-Z]{0,4}\d+[a-z]?(\/[A-Z]{0,4}\d+)?(?=$| \()/, '').trim();
+}
+
+/**
+ * Where stamps usually sit (percent of the card image):
+ *   art:    lower-right corner of the artwork (set logo, prerelease, "What's Your Favorite?", staff…)
+ *   bottom: right side, just above the weakness line (Pokémon Center promos)
+ */
+const STAMP_PRESETS: Record<string, StampSpot> = {
+  art: { x: 82, y: 46, w: 42, h: 21 },
+  bottom: { x: 77, y: 82.5, w: 42, h: 10 },
+};
+const STAMP_WORDS = /\bstamp(ed)?\b|\bprerelease\b|\bstaff\b|pok[eé]mon center/i;
+
+/**
+ * `stamp:` in inventory.yaml wins: false / true / a preset name / { x, y, w, h }
+ * (any missing number comes from the preset). Otherwise singles whose TCGplayer
+ * name mentions a stamp get one automatically.
+ */
+function stampFor(raw: unknown, productName: string, sealed: boolean): { spot: StampSpot | null; problem?: string } {
+  const guess = /pok[eé]mon center/i.test(productName) ? 'bottom' : 'art';
+  if (raw == null || raw === '') {
+    return { spot: !sealed && STAMP_WORDS.test(productName) ? STAMP_PRESETS[guess] : null };
+  }
+  if (typeof raw === 'object') {
+    const o = raw as Record<string, unknown>;
+    const base = STAMP_PRESETS[str(o.at, guess)] ?? STAMP_PRESETS[guess];
+    const pick = (k: keyof StampSpot) => (o[k] == null || o[k] === '' || !Number.isFinite(Number(o[k])) ? base[k] : Number(o[k]));
+    return { spot: { x: pick('x'), y: pick('y'), w: pick('w'), h: pick('h') } };
+  }
+  const word = str(raw).toLowerCase();
+  if (STAMP_PRESETS[word]) return { spot: STAMP_PRESETS[word] };
+  if (/^(true|yes|y|1)$/.test(word)) return { spot: STAMP_PRESETS[guess] };
+  if (/^(false|no|n|0)$/.test(word)) return { spot: null };
+  return { spot: null, problem: `unknown stamp: ${word} (use true, false, ${Object.keys(STAMP_PRESETS).join(', ')} or { x, y, w, h })` };
+}
+
+/** Width and height of a local /img/... file, or null for remote or missing images. */
+async function imageSize(publicPath: string): Promise<{ w: number; h: number } | null> {
+  if (!publicPath.startsWith('/img/')) return null;
+  try {
+    const { width, height } = await sharp(join(ROOT, 'public', publicPath)).metadata();
+    return width && height ? { w: width, h: height } : null;
+  } catch {
+    return null;
+  }
 }
 
 async function main() {
@@ -181,6 +227,8 @@ async function main() {
     seen.set(productId, count);
     const number = str(raw.number, details?.number ?? '');
     const status = str(raw.status, 'available').toLowerCase() as Status;
+    const stamp = stampFor(raw.stamp, details?.productName ?? str(raw.name), sealed);
+    if (stamp.problem) problems.push(`[${section}] ${productId}: ${stamp.problem}`);
 
     items.push({
       id: count === 1 ? String(productId) : `${productId}-${count}`,
@@ -200,8 +248,10 @@ async function main() {
       energyType: details?.energyType ?? [],
       image: str(raw.image) || `/img/products/${productId}.${ext}`,
       imageSmall: str(raw.image) || `/img/products/${productId}_sm.${ext}`,
+      imageSize: await imageSize(str(raw.image) || `/img/products/${productId}_sm.${ext}`),
       condition: sealed ? 'Sealed' : str(raw.condition, str(defaults.condition, 'NM')),
       graded: str(raw.graded),
+      stamp: stamp.spot,
       trade: bool(raw.trade, bool(defaults.trade, true)),
       qty: Math.max(1, Math.floor(num(raw.qty) ?? num(defaults.qty) ?? 1)),
       status: STATUSES.includes(status) ? status : 'available',

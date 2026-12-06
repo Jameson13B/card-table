@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { BoxInfo, PublicItem } from '../../shared/types.ts';
-import { PriceSticker, StatusTape, itemAria, tiltFor } from './ItemArt.tsx';
+import { CardImg, PriceSticker, StatusTape, itemAria, tiltFor } from './ItemArt.tsx';
 import { useDialog } from './useDialog.ts';
 
 interface Props {
@@ -95,7 +95,7 @@ export function BulkFlip({ box, items, total, filtering, inPile, onPick, onClose
                       else setCurrent(i);
                     }}
                   >
-                    <img src={item.imageSmall} alt="" draggable={false} />
+                    <CardImg item={item} src={item.imageSmall} loading="eager" />
                     <StatusTape status={item.status} />
                     {offset === 0 && (
                       <span className="stickers">

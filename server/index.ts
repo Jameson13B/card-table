@@ -11,6 +11,7 @@ import { serve } from '@hono/node-server';
 import { serveStatic } from '@hono/node-server/serve-static';
 import { getConnInfo } from '@hono/node-server/conninfo';
 import { Hono } from 'hono';
+import { compress } from 'hono/compress';
 import { existsSync } from 'node:fs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join, relative } from 'node:path';
@@ -155,7 +156,7 @@ const app = new Hono();
 
 app.get('/up', (c) => c.text('OK'));
 
-app.get('/api/catalog', (c) => {
+app.get('/api/catalog', compress(), (c) => {
   c.header('Cache-Control', 'public, max-age=60');
   return c.json(publicCatalog());
 });
@@ -215,7 +216,8 @@ if (existsSync(DIST)) {
     await next();
     c.header('Cache-Control', 'public, max-age=31536000, immutable');
   });
-  app.use('/*', serveStatic({ root }));
+  // Vite writes .br/.gz copies of text assets at build time (see vite.config.ts).
+  app.use('/*', serveStatic({ root, precompressed: true }));
   // Missing files (images, scripts…) are a real 404, not the page.
   app.get('*', async (c, next) => {
     const path = c.req.path;

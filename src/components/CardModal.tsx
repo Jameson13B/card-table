@@ -125,9 +125,12 @@ export function CardModal({ item, from, pileQty, email, tableName, onAdd, onSetQ
           <button type="button" className="btn-close" onClick={onClose} aria-label="Put it back">
             ×
           </button>
-          <p className="eyebrow">{item.sealed ? item.productType || 'Sealed product' : item.graded ? 'Graded card' : 'Single'}</p>
           <h2 id="modal-title">{item.name}</h2>
-          <p className="modal-sub">{subtitle(item)}</p>
+          <p className="modal-sub">
+            {[item.sealed ? item.productType || 'Sealed product' : item.graded ? 'Graded card' : 'Single', subtitle(item)]
+              .filter(Boolean)
+              .join(' · ')}
+          </p>
 
           <div className="modal-price">
             <span className="big-price">{formatPrice(item.price)}</span>

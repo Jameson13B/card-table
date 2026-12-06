@@ -1,13 +1,35 @@
+import { useMemo } from 'react';
 import type { PublicItem } from '../../shared/types.ts';
 import { formatPrice } from '../../shared/types.ts';
 
 /** How an item physically sits on the table: sealed box, graded slab or toploader. */
-export function ItemArt({ item, large = false, eager = false }: { item: PublicItem; large?: boolean; eager?: boolean }) {
+export function ItemArt({
+  item,
+  large = false,
+  eager = false,
+  priority = false,
+}: {
+  item: PublicItem;
+  large?: boolean;
+  eager?: boolean;
+  /** On screen at first paint: skip lazy loading and jump the image queue. */
+  priority?: boolean;
+}) {
   const src = large ? item.image : item.imageSmall;
   // Stacked copies sit mostly hidden, and iOS may never lazy-load them.
-  const loading = eager ? 'eager' : 'lazy';
+  const loading = eager || priority ? 'eager' : 'lazy';
   if (item.sealed) {
-    return <img className="art-sealed" src={src} alt="" loading={loading} draggable={false} />;
+    return (
+      <img
+        className="art-sealed"
+        src={src}
+        alt=""
+        loading={loading}
+        fetchPriority={priority ? 'high' : undefined}
+        draggable={false}
+        {...dims(item)}
+      />
+    );
   }
   if (item.graded) {
     const [company, ...grade] = item.graded.split(/\s+/);
@@ -19,15 +41,66 @@ export function ItemArt({ item, large = false, eager = false }: { item: PublicIt
           <span className="slab-grade">{grade.join(' ')}</span>
         </div>
         <div className="slab-well">
-          <img src={src} alt="" loading={loading} draggable={false} />
+          <CardImg item={item} src={src} loading={loading} />
         </div>
       </div>
     );
   }
   return (
     <div className="art-toploader">
-      <img src={src} alt="" loading={loading} draggable={false} />
+      <CardImg item={item} src={src} loading={loading} />
     </div>
+  );
+}
+
+/** A card picture, with a glass ring around its stamp if it has one. */
+export function CardImg({ item, src, loading = 'lazy' }: { item: PublicItem; src: string; loading?: 'lazy' | 'eager' }) {
+  return (
+    <span className="card-img">
+      <img src={src} alt="" loading={loading} draggable={false} {...dims(item)} />
+      {item.stamp && <StampGlassRing spot={item.stamp} seed={item.id} />}
+    </span>
+  );
+}
+
+/** Intrinsic size attributes, so the browser reserves the image's box before it loads. */
+export function dims(item: PublicItem): { width?: number; height?: number } {
+  return item.imageSize ? { width: item.imageSize.w, height: item.imageSize.h } : {};
+}
+
+/** A hand-drawn loop rendered as a clear glass tube: dark rim, light core, thin shine. */
+function StampGlassRing({ spot, seed }: { spot: NonNullable<PublicItem['stamp']>; seed: string }) {
+  const d = useMemo(() => {
+    const s = tiltFor(seed, 1);
+    const start = Math.PI * (0.95 + s * 0.15);
+    const sweep = Math.PI * 2.18;
+    const pts: string[] = [];
+    for (let i = 0; i <= 64; i++) {
+      const p = i / 64;
+      const t = start + sweep * p;
+      const r = 0.94 + 0.035 * Math.sin(3 * t + s * 4) + 0.08 * p;
+      pts.push(`${(50 + 50 * r * Math.cos(t)).toFixed(2)},${(50 + 50 * r * Math.sin(t)).toFixed(2)}`);
+    }
+    return `M${pts.join('L')}`;
+  }, [seed]);
+  return (
+    <svg
+      className="stamp-glass"
+      viewBox="0 0 100 100"
+      preserveAspectRatio="none"
+      aria-hidden
+      style={{
+        left: `${spot.x - spot.w / 2}%`,
+        top: `${spot.y - spot.h / 2}%`,
+        width: `${spot.w}%`,
+        height: `${spot.h}%`,
+        transform: `rotate(${tiltFor(seed, 4)}deg)`,
+      }}
+    >
+      <path className="glass-rim" d={d} vectorEffect="non-scaling-stroke" />
+      <path className="glass-core" d={d} vectorEffect="non-scaling-stroke" />
+      <path className="glass-shine" d={d} vectorEffect="non-scaling-stroke" />
+    </svg>
   );
 }
 
