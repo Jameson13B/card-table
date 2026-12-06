@@ -112,10 +112,16 @@ export function finalPrice(myPrice: number | null, marketPrice: number | null, l
   return roundPrice(Math.max(...candidates));
 }
 
-/** Round up to the next 50¢, like a sticker at a show ($1.17 → $1.50, $4.62 → $5). */
+/**
+ * Whole dollars only: 33¢ or less rounds down, 34¢+ rounds up
+ * ($4.33 → $4, $4.34 → $5). Never rounds a priced card down to $0.
+ */
 function roundPrice(p: number): number {
-  // Trim float noise first so an exact $3.50 doesn't creep up to $4.
-  return Math.ceil(Math.round(p * 200) / 100) / 2;
+  // Work in integer cents so float noise can't push $4.33 over the line.
+  const cents = Math.round(p * 100);
+  const dollars = Math.floor(cents / 100);
+  const rounded = cents % 100 <= 33 ? dollars : dollars + 1;
+  return Math.max(1, rounded);
 }
 
 export function formatPrice(p: number | null): string {
