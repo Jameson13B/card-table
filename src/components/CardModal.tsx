@@ -98,7 +98,8 @@ export function CardModal({ item, from, pileQty, email, tableName, onAdd, onSetQ
   const facts: [string, string][] = [
     ['Set', [item.set, item.setCode && `(${item.setCode})`].filter(Boolean).join(' ')],
     ['Number', item.number],
-    ['Rarity', item.rarity],
+    // Sealed product has no rarity at all; a card without one says so.
+    ['Rarity', item.sealed ? '' : !item.rarity || item.rarity === 'None' ? 'NA' : item.rarity],
     [item.graded ? 'Grade' : 'Condition', item.graded || item.condition],
     ['Released', item.releaseDate],
     ['Quantity', item.qty > 1 ? `${item.qty} available` : ''],
