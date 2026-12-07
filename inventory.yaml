@@ -179,8 +179,9 @@ boxes:
       - id: 668957 # Zekrom ex (Black Bolt Stamped) (Miscellaneous Cards & Products) 034/086
         stamp: art-left
       - id: 668958 # Reshiram ex (White Flare Stamped) (Miscellaneous Cards & Products) 020/086
+      - id: 664136 # Reshiram (Stellar Crown Stamped) (Miscellaneous Cards & Products) 022/142
 
-  - name: Pokè and Masterballs
+  - name: Pokè/Masterballs + More
     cards:
       - id: 642721 # Alomomola (Poke Ball Pattern) (SV: Black Bolt) 024/086
         lockPrice: true
@@ -197,7 +198,10 @@ boxes:
       - id: 610544 # Dipplin (Poke Ball Pattern) (SV: Prismatic Evolutions) 010/131
       - id: 610608 # Black Belt's Training (Poke Ball Pattern) (SV: Prismatic Evolutions) 097/131
       - id: 694693 # Charmeleon (Cosmos Holo) (ME: Mega Evolution Promo) 079
+        qty: 2
       - id: 686342 # Chikorita (Cosmos Holo) (ME: Mega Evolution Promo) 069
+        qty: 2
+      - id: 634348 # Koraidon ex (SV: Scarlet & Violet Promo Cards) 197
     price: 0.5
     label: 3 for $2
   # - name: "$1 box"
