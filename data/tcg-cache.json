@@ -419,6 +419,23 @@
     "sellers": 413,
     "fetchedAt": "2026-12-07T06:25:06.205Z"
   },
+  "634348": {
+    "productId": 634348,
+    "productName": "Koraidon ex - 197",
+    "setName": "SV: Scarlet & Violet Promo Cards",
+    "setCode": "SVP",
+    "number": "197",
+    "rarity": "Promo",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "2023-03-31",
+    "energyType": [
+      "Fighting"
+    ],
+    "marketPrice": 0.56,
+    "sellers": 423,
+    "fetchedAt": "2026-12-07T06:34:53.867Z"
+  },
   "642245": {
     "productId": 642245,
     "productName": "Archeops - 132/086",
@@ -707,6 +724,23 @@
     "marketPrice": 3.92,
     "sellers": 582,
     "fetchedAt": "2026-12-07T06:25:24.368Z"
+  },
+  "664136": {
+    "productId": 664136,
+    "productName": "Reshiram (Stellar Crown Stamped)",
+    "setName": "Miscellaneous Cards & Products",
+    "setCode": "MCAP",
+    "number": "022/142",
+    "rarity": "Uncommon",
+    "productType": "Cards",
+    "sealed": false,
+    "releaseDate": "",
+    "energyType": [
+      "Fire"
+    ],
+    "marketPrice": 0.77,
+    "sellers": 130,
+    "fetchedAt": "2026-12-07T06:34:51.804Z"
   },
   "665897": {
     "productId": 665897,
