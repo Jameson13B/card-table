@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import type { PublicItem } from '../../shared/types.ts';
-import { formatPrice } from '../../shared/types.ts';
+import { formatPrice, PLACEHOLDER } from '../../shared/types.ts';
 
 /** How an item physically sits on the table: sealed box, graded slab or toploader. */
 export function ItemArt({
@@ -27,6 +27,7 @@ export function ItemArt({
         loading={loading}
         fetchPriority={priority ? 'high' : undefined}
         draggable={false}
+        onError={imgFallback(true)}
         {...dims(item)}
       />
     );
@@ -57,10 +58,19 @@ export function ItemArt({
 export function CardImg({ item, src, loading = 'lazy' }: { item: PublicItem; src: string; loading?: 'lazy' | 'eager' }) {
   return (
     <span className="card-img">
-      <img src={src} alt="" loading={loading} draggable={false} {...dims(item)} />
+      <img src={src} alt="" loading={loading} draggable={false} onError={imgFallback(false)} {...dims(item)} />
       {item.stamp && <StampGlassRing spot={item.stamp} seed={item.id} />}
     </span>
   );
+}
+
+/** onError for item pictures: swap in the "image coming soon" placeholder (once). */
+export function imgFallback(sealed: boolean) {
+  return (e: React.SyntheticEvent<HTMLImageElement>) => {
+    const img = e.currentTarget;
+    const ph = sealed ? PLACEHOLDER.sealed : PLACEHOLDER.card;
+    if (!img.src.endsWith(ph)) img.src = ph;
+  };
 }
 
 /** Intrinsic size attributes, so the browser reserves the image's box before it loads. */

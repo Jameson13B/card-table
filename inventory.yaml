@@ -18,7 +18,8 @@
 #    stamp:     circles the promo stamp. Found automatically when the TCGplayer
 #               name says Stamp/Stamped/Prerelease/Staff/Pokemon Center.
 #               false → no circle · true → circle it anyway
-#               art → lower-right of the artwork · bottom → above weakness line
+#               art → lower-right of the artwork · art-left → lower-left of it
+#               bottom → above weakness line
 #               { x: 80, y: 45, w: 40, h: 20 } → exact spot, % of the card
 #    name / image: override what TCGplayer says
 #
@@ -32,7 +33,7 @@
 site:
   name: "Neon Clubhouse TCG"            # placeholder: your table name
   tagline: "Buy · Sell · Trade · SLC Pickup"
-  email: jamesonb@hey.com            # used for the "email me" buttons
+  email: tcg@atomic10.studio # used for the "email me" buttons
 
 defaults:
   condition: NM
@@ -133,17 +134,23 @@ boxes:
       - id: 696685   # Lycanroc
         price: $1
       - id: 693560   # Watchog
+      - id: 727587 # Electivire (ME06: Delta Reign) 108/103
+      - id: 726561 # Pincurchin (ME06: Delta Reign) 109/103
+      - id: 726562 # Enamorus (ME06: Delta Reign) 110/103
+      - id: 716225 # Scraggy (ME: 30th Celebration) 140/128
 
   - name: "Ultra rares"
     label: "UR"
     cards:
       - id: 241701   # Ice Rider Calyrex VMAX 046/198
+        price: 2
       - id: 693509   # Mega Dragalge ex 104/086
       - id: 704857   # Rampardos ex 100/084
       - id: 693554   # Tool Scrapper
         price: $1
       - id: 642279   # Bouffalant ex
         price: $1
+        qty: 2
       - id: 676064   # Stunfisk ex
         price: $1
       - id: 642612   # Excadrill ex
@@ -153,6 +160,9 @@ boxes:
       - id: 693498   # Gourgeist ex
         qty: 2
       - id: 642278   # Hydreigon ex
+      - id: 727588 # Mega Golisopod ex (ME06: Delta Reign) 118/103
+      - id: 642609 # Kyurem ex (SV: Black Bolt) 157/086
+        price: 2
 
   - name: "Hits box"
     cards:
@@ -160,7 +170,36 @@ boxes:
       - id: 726570   # Custom Vest 127/103
       - id: 665897   # Mega Eelektross ex 225/193
       - id: 571227   # Rillaboom V 304/190
+      - id: 696607 # Mega Clefable ex (ME: Mega Evolution Promo) 072
+      - id: 704765 # Mega Delphox ex (ME05: Pitch Black) 008/084
+      - id: 560369 # Dangerous Laser (SV: Shrouded Fable) 058/064
+      - id: 610474 # Prime Catcher (SV: Prismatic Evolutions) 119/131
+      - id: 610472 # Maximum Belt (SV: Prismatic Evolutions) 117/131
+      - id: 642711 # Chandelure (Poke Ball Pattern) (SV: White Flare) 018/086
+      - id: 668957 # Zekrom ex (Black Bolt Stamped) (Miscellaneous Cards & Products) 034/086
+        stamp: art-left
+      - id: 668958 # Reshiram ex (White Flare Stamped) (Miscellaneous Cards & Products) 020/086
 
+  - name: Pokè and Masterballs
+    cards:
+      - id: 642721 # Alomomola (Poke Ball Pattern) (SV: Black Bolt) 024/086
+        lockPrice: true
+        price: 0.5
+      - id: 642698 # Pansage (Poke Ball Pattern) (SV: Black Bolt) 004/086
+        price: 0.5
+        lockPrice: true
+      - id: 642372 # Pignite (Poke Ball Pattern) (SV: White Flare) 012/086
+        price: 0.5
+        lockPrice: true
+      - id: 642395 # Cofagrigus (Poke Ball Pattern) (SV: White Flare) 040/086
+      - id: 642735 # Reuniclus (Poke Ball Pattern) (SV: Black Bolt) 039/086
+      - id: 642708 # Darmanitan (Poke Ball Pattern) (SV: Black Bolt) 014/086
+      - id: 610544 # Dipplin (Poke Ball Pattern) (SV: Prismatic Evolutions) 010/131
+      - id: 610608 # Black Belt's Training (Poke Ball Pattern) (SV: Prismatic Evolutions) 097/131
+      - id: 694693 # Charmeleon (Cosmos Holo) (ME: Mega Evolution Promo) 079
+      - id: 686342 # Chikorita (Cosmos Holo) (ME: Mega Evolution Promo) 069
+    price: 0.5
+    label: 3 for $2
   # - name: "$1 box"
   #   price: $1
   #   note: "Everything in here is a buck."
@@ -170,20 +209,13 @@ boxes:
 # Buying sign: what you're looking for. Placeholder examples: replace them.
 wanted:
   singles:
-    - name: "Wailord"
-      notes: "169/159"
-    - name: "Xerneas"
-      notes: "91/86"
-    - name: "Mimikyu Delta Species"
-      notes: "SWSH136"
-    - name: "Snorlax Promo"
-      notes: "SVP122"
-    - name: "Kingdra"
-      notes: "TG03/TG30"
-    - name: "Rayquaza Promo"
-      notes: "SWSH29"
-    - name: "Radiant Evee"
-      notes: "SWSH230"
+    - id: 623589 # Wailord 162/159
+    - id: 693564 # Xerneas 091/086
+    - id: 251092 # Mimikyu (Delta Species) SWSH136
+    - id: 554297 # Snorlax 122
+    - id: 272474 # Kingdra TG03/TG30
+    - id: 214240 # Rayquaza SWSH029
+    - id: 270724 # Radiant Eevee SWSH230
     - name: "Cracked ice holos"
       note: "Select cracked ice holos."
   sealed:

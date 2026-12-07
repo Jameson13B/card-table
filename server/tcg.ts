@@ -1,6 +1,7 @@
 // TCGplayer's public (undocumented) marketplace endpoints. No key needed, but
 // they can change without notice, so every caller keeps cached data on failure.
 
+const SEARCH_URL = 'https://mp-search-api.tcgplayer.com/v1/search/request';
 const DETAILS_URL = (id: number) => `https://mp-search-api.tcgplayer.com/v2/product/${id}/details`;
 export const IMAGE_URL = (id: number, size: 'large' | 'small') =>
   `https://tcgplayer-cdn.tcgplayer.com/product/${id}_in_${size === 'large' ? '1000x1000' : '400x400'}.jpg`;
@@ -61,3 +62,59 @@ export async function downloadTo(url: string, dest: string): Promise<void> {
 }
 
 export const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+export interface TcgSearchHit {
+  productId: number;
+  productName: string;
+  setName: string;
+  number: string;
+  rarity: string;
+  sealed: boolean;
+  marketPrice: number | null;
+}
+
+/**
+ * TCGplayer's site search (Pokémon only), best sellers first. `type` narrows to
+ * sealed product or single cards; if that finds nothing, every product type is searched.
+ */
+export async function searchProducts(q: string, type: 'sealed' | 'cards' | 'all' = 'all', size = 12): Promise<TcgSearchHit[]> {
+  const typeName = type === 'sealed' ? ['Sealed Products'] : type === 'cards' ? ['Cards'] : undefined;
+  const body = {
+    algorithm: 'sales_dismax',
+    from: 0,
+    size,
+    filters: { term: { productLineName: ['pokemon'], ...(typeName && { productTypeName: typeName }) }, range: {}, match: {} },
+    context: { cart: {}, shippingCountry: 'US', userProfile: {} },
+    settings: { useFuzzySearch: true, didYouMean: {} },
+    sort: {},
+  };
+  const res = await fetch(`${SEARCH_URL}?q=${encodeURIComponent(q)}&isList=false`, {
+    method: 'POST',
+    headers: { ...HEADERS, 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+    signal: AbortSignal.timeout(15000),
+  });
+  if (!res.ok) throw new Error(`TCGplayer search: HTTP ${res.status}`);
+  const hits = (((await res.json()) as any)?.results?.[0]?.results ?? []) as Record<string, any>[];
+  if (!hits.length && type !== 'all') return searchProducts(q, 'all', size);
+  return hits.map((h) => {
+    const number = String(h.customAttributes?.number ?? '');
+    const rarity = String(h.rarityName ?? '');
+    return {
+      productId: Math.round(Number(h.productId)),
+      productName: String(h.productName ?? ''),
+      setName: String(h.setName ?? ''),
+      number,
+      rarity,
+      sealed: type === 'sealed' || (!number && !rarity),
+      marketPrice: typeof h.marketPrice === 'number' && h.marketPrice > 0 ? h.marketPrice : null,
+    };
+  });
+}
+
+/** "Sylveon ex - 041/131" → "Sylveon ex" (the number is shown separately). Same rule as the sync. */
+export function cleanName(productName: string, number: string): string {
+  let name = productName;
+  if (number) name = name.replace(` - ${number}`, '');
+  return name.replace(/ - [A-Z]{0,4}\d+[a-z]?(\/[A-Z]{0,4}\d+)?(?=$| \()/, '').trim();
+}

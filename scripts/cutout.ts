@@ -46,6 +46,12 @@ export async function cutout(src: string, dest: string, maxSize: number): Promis
     if (i < w * (h - 1)) push(i + w);
   }
 
+  // Boxes with white art and no outline let the fill leak into the product
+  // itself (the 30th Celebration Binder Collection lost bites out of its
+  // edges). Boxes are convex, so put back anything cleared inside the
+  // outline of what's left.
+  if (studioShot) fillHull(alpha, w, h);
+
   // JPEG ringing leaves a speckled band of off-white pixels just outside the
   // product's edge that reads as a white halo on the dark table. Grow the
   // background a few rings into light, neutral pixels, then shave one more
@@ -83,4 +89,95 @@ function grow(alpha: Buffer, w: number, h: number, ok: (i: number) => boolean): 
     if (edge && ok(i)) hit.push(i);
   }
   for (const i of hit) alpha[i] = 0;
+}
+
+/**
+ * Makes every cleared pixel inside the convex hull of the product opaque again.
+ * Specks too small to be part of the product don't count toward the hull.
+ * Returns how many pixels were restored.
+ */
+function fillHull(alpha: Buffer, w: number, h: number): number {
+  // Label 4-connected opaque regions and keep the big ones.
+  const label = new Int32Array(w * h).fill(-1);
+  const sizes: number[] = [];
+  const stack: number[] = [];
+  for (let start = 0; start < w * h; start++) {
+    if (alpha[start] === 0 || label[start] !== -1) continue;
+    const id = sizes.length;
+    let size = 0;
+    label[start] = id;
+    stack.push(start);
+    while (stack.length) {
+      const i = stack.pop()!;
+      size++;
+      const x = i % w;
+      for (const j of [x > 0 ? i - 1 : -1, x < w - 1 ? i + 1 : -1, i - w, i + w]) {
+        if (j >= 0 && j < w * h && alpha[j] !== 0 && label[j] === -1) {
+          label[j] = id;
+          stack.push(j);
+        }
+      }
+    }
+    sizes.push(size);
+  }
+  const minSize = Math.max(...sizes, 0) * 0.02;
+
+  // The leftmost and rightmost kept pixel of each row are enough to find the hull.
+  const pts: [number, number][] = [];
+  for (let y = 0; y < h; y++) {
+    let lo = -1;
+    let hi = -1;
+    for (let x = 0; x < w; x++) {
+      const i = y * w + x;
+      if (alpha[i] !== 0 && sizes[label[i]] >= minSize) {
+        if (lo < 0) lo = x;
+        hi = x;
+      }
+    }
+    if (lo >= 0) pts.push([lo, y], [hi, y]);
+  }
+  const hull = convexHull(pts);
+  if (hull.length < 3) return 0;
+
+  // Fill each row between where it crosses the hull's edges.
+  let restored = 0;
+  for (let y = 0; y < h; y++) {
+    let lo = Infinity;
+    let hi = -Infinity;
+    for (let k = 0; k < hull.length; k++) {
+      const [x1, y1] = hull[k];
+      const [x2, y2] = hull[(k + 1) % hull.length];
+      if ((y < Math.min(y1, y2)) || (y > Math.max(y1, y2))) continue;
+      const xs = y1 === y2 ? [x1, x2] : [x1 + ((y - y1) * (x2 - x1)) / (y2 - y1)];
+      for (const x of xs) {
+        lo = Math.min(lo, x);
+        hi = Math.max(hi, x);
+      }
+    }
+    for (let x = Math.ceil(lo); x <= Math.floor(hi); x++) {
+      const i = y * w + x;
+      if (alpha[i] === 0) {
+        alpha[i] = 255;
+        restored++;
+      }
+    }
+  }
+  return restored;
+}
+
+/** Andrew's monotone chain. */
+function convexHull(points: [number, number][]): [number, number][] {
+  const p = [...points].sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const cross = (o: number[], a: number[], b: number[]) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]);
+  const lower: [number, number][] = [];
+  for (const q of p) {
+    while (lower.length >= 2 && cross(lower[lower.length - 2], lower[lower.length - 1], q) <= 0) lower.pop();
+    lower.push(q);
+  }
+  const upper: [number, number][] = [];
+  for (const q of p.reverse()) {
+    while (upper.length >= 2 && cross(upper[upper.length - 2], upper[upper.length - 1], q) <= 0) upper.pop();
+    upper.push(q);
+  }
+  return [...lower.slice(0, -1), ...upper.slice(0, -1)];
 }

@@ -6,6 +6,7 @@ import { conditionLabel, mailtoHref, maxQty, pileCount, pileTotal, sellMailtoHre
 import type { PileLine } from '../lib.ts';
 import { QtyStepper } from './QtyStepper.tsx';
 import { useDialog } from './useDialog.ts';
+import { imgFallback } from './ItemArt.tsx';
 
 /** The little stack of picked-out cards sitting at the corner of the table. */
 export const PileButton = forwardRef<HTMLButtonElement, { lines: PileLine[]; onOpen: () => void }>(function PileButton(
@@ -19,7 +20,7 @@ export const PileButton = forwardRef<HTMLButtonElement, { lines: PileLine[]; onO
       <span className="pile-stack" aria-hidden>
         {top.length === 0 && <span className="pile-ghost" />}
         {top.map((item, i) => (
-          <img key={item.id} src={item.imageSmall} alt="" style={{ '--i': i - top.length + 1 } as React.CSSProperties} />
+          <img key={item.id} src={item.imageSmall} alt="" onError={imgFallback(item.sealed)} style={{ '--i': i - top.length + 1 } as React.CSSProperties} />
         ))}
       </span>
       <span className="pile-text">
@@ -83,7 +84,7 @@ export function PileDrawer({ lines, email, tableName, onSetQty, onClear, onClose
             <ul className="pile-list">
               {lines.map(({ item, qty }) => (
                 <li key={item.id}>
-                  <img src={item.imageSmall} alt="" className={item.sealed ? 'is-sealed' : ''} />
+                  <img src={item.imageSmall} alt="" className={item.sealed ? 'is-sealed' : ''} onError={imgFallback(item.sealed)} />
                   <span className="pile-info">
                     <strong>{item.name}</strong>
                     <span>{[subtitle(item), conditionLabel(item)].filter(Boolean).join(' · ')}</span>

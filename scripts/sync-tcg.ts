@@ -14,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import { parse } from 'yaml';
 import type { BoxInfo, Catalog, CatalogItem, Section, SiteInfo, StampSpot, Status, WantedItem } from '../shared/types.ts';
-import { DEFAULT_BOX } from '../shared/types.ts';
+import { DEFAULT_BOX, PLACEHOLDER } from '../shared/types.ts';
 import { IMAGE_URL, downloadTo, fetchDetails, productIdFromUrl, sleep, type TcgDetails } from '../server/tcg.ts';
 import { cutout } from './cutout.ts';
 
@@ -76,6 +76,8 @@ function cleanName(productName: string, number: string): string {
  */
 const STAMP_PRESETS: Record<string, StampSpot> = {
   art: { x: 82, y: 46, w: 42, h: 21 },
+  /** Same, for cards whose stamp sits on the left of the artwork (e.g. Black Bolt stamped promos). */
+  'art-left': { x: 18, y: 40, w: 40, h: 19 },
   bottom: { x: 77, y: 82.5, w: 42, h: 10 },
 };
 const STAMP_WORDS = /\bstamp(ed)?\b|\bprerelease\b|\bstaff\b|pok[eé]mon center/i;
@@ -223,6 +225,11 @@ async function main() {
       }
     }
 
+    // No picture from TCGplayer (some new or odd products have none): show a placeholder.
+    const missing = !raw.image && !existsSync(large) && !existsSync(small);
+    if (missing) problems.push(`[${section}] ${productId}: no image yet; showing "image coming soon"`);
+    const placeholder = sealed ? PLACEHOLDER.sealed : PLACEHOLDER.card;
+
     const count = (seen.get(productId) ?? 0) + 1;
     seen.set(productId, count);
     const number = str(raw.number, details?.number ?? '');
@@ -246,9 +253,9 @@ async function main() {
       releaseDate: details?.releaseDate ?? '',
       sellers: details?.sellers ?? null,
       energyType: details?.energyType ?? [],
-      image: str(raw.image) || `/img/products/${productId}.${ext}`,
-      imageSmall: str(raw.image) || `/img/products/${productId}_sm.${ext}`,
-      imageSize: await imageSize(str(raw.image) || `/img/products/${productId}_sm.${ext}`),
+      image: str(raw.image) || (missing ? placeholder : `/img/products/${productId}.${ext}`),
+      imageSmall: str(raw.image) || (missing ? placeholder : `/img/products/${productId}_sm.${ext}`),
+      imageSize: await imageSize(str(raw.image) || (missing ? placeholder : `/img/products/${productId}_sm.${ext}`)),
       condition: sealed ? 'Sealed' : str(raw.condition, str(defaults.condition, 'NM')),
       graded: str(raw.graded),
       stamp: stamp.spot,
@@ -321,7 +328,7 @@ async function main() {
   const used = new Set(items.map((i) => String(i.productId)));
   for (const kind of ['singles', 'sealed'] as const)
     for (const e of inv.wanted?.[kind] ?? []) {
-      const id = productIdFromUrl(typeof e === 'string' ? e : str(e?.url));
+      const id = productIdFromUrl(typeof e === 'string' || typeof e === 'number' ? String(e) : str(e?.url ?? e?.id));
       if (id) used.add(String(id));
     }
   let pruned = 0;

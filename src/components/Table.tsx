@@ -1,6 +1,7 @@
 import type { BoxInfo, PublicItem } from '../../shared/types.ts';
 import { formatPrice } from '../../shared/types.ts';
 import { TableItem } from './TableItem.tsx';
+import { imgFallback } from './ItemArt.tsx';
 
 /** Sealed items on the first shelf row(s), seen on arrival: their pictures load first. */
 const FIRST_SCREEN = 4;
@@ -108,7 +109,7 @@ function BulkBox({ box, items, matching, onOpen }: BoxProps) {
         <span className="bulk-cards" aria-hidden>
           {peeks.map((item, i) => (
             <span key={item.id} className="bulk-peek" style={{ '--i': i, '--n': peeks.length } as React.CSSProperties}>
-              <img src={item.imageSmall} alt="" loading="lazy" draggable={false} />
+              <img src={item.imageSmall} alt="" loading="lazy" draggable={false} onError={imgFallback(item.sealed)} />
             </span>
           ))}
         </span>

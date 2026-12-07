@@ -102,6 +102,9 @@ export interface PublicCatalog {
   wanted: WantedItem[];
 }
 
+/** "Image coming soon" pictures (public/img/), used when TCGplayer has no image or one fails to load. */
+export const PLACEHOLDER = { card: '/img/coming-soon-card.svg', sealed: '/img/coming-soon-sealed.svg' } as const;
+
 /** The box used for the older single `bulk:` list (and catalogs made before boxes existed). */
 export const DEFAULT_BOX: BoxInfo = { id: 'hits', name: 'Hits box', label: 'HITS', note: '' };
 

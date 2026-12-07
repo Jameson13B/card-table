@@ -8,6 +8,8 @@ A Pokémon vendor table as a website. Sealed product stands on a shelf, singles 
 2. Run `npm run sync`. This pulls the name, set, number, rarity, image and market price from TCGplayer, and cuts the white background out of sealed-product photos.
 3. Run `npm run deploy` (builds, pushes and updates tcg.atomic10.studio).
 
+**Or use the admin page:** with `npm run dev` running, open `/admin` on the dev server (e.g. http://localhost:5173/admin, or the Pi's LAN/Tailscale address from your phone). It edits `inventory.yaml` for you (comments and layout are kept): add items by typing a name (it searches TCGplayer) or pasting a link, change price/qty/status/condition/notes, move items between the shelf, showcase and boxes, edit boxes, the Buying sign and site settings. The **Sync**, **Deploy** and **Commit** buttons run `npm run sync`, `./deploy.sh` and a git commit of the inventory, data and images, with the output shown on the page. The admin only exists in dev: it isn't in the build or the Docker image. Anyone who can reach the dev server's port can use it, so keep `npm run dev` on a trusted network.
+
 **Pricing:** each item shows one price, the higher of your `price` and the TCGplayer market price. The server re-checks market prices once a day, so the higher-of-the-two rule stays current between deploys. Add `lockPrice: true` to an item to always use your own price (for example, a played card).
 
 **Boxes:** the `boxes:` list holds the flip-through boxes (a hits box, a $1 box, an ex box…). Each has a `name`, an optional `label` for the cardboard, an optional `note`, and its `cards`. Give a box a `price:` to make every card in it that flat price. The older single `bulk:` list still works and becomes the "Hits box".
@@ -36,6 +38,7 @@ npm run dev           # Vite on :5173, API on :8787
 | --- | --- |
 | `inventory.yaml` | your stock (the only file you normally edit) |
 | `scripts/sync-tcg.ts` | TCGplayer fetch, image download, sealed cutouts → `data/catalog.json` |
+| `server/admin.ts`, `src/admin/` | local admin page (`/admin` in dev) |
 | `server/index.ts` | Hono: static site, `/up`, `/api/catalog`, `/api/inquiry`, daily price refresh |
 | `shared/types.ts` | types + the `finalPrice` rule |
 | `src/` | React frontend (GSAP for the pick-up, fly-to-pile and re-sort animations) |

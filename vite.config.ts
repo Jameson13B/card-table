@@ -31,11 +31,25 @@ function precompress(): Plugin {
   };
 }
 
-// In dev, the Hono API runs on :8787 (see `npm run dev`) and Vite proxies to it.
+/** Dev only: /admin opens the inventory admin page (admin.html). Builds never include it. */
+function adminRoute(): Plugin {
+  return {
+    name: 'admin-route',
+    apply: 'serve',
+    configureServer(server) {
+      server.middlewares.use((req, _res, next) => {
+        if (req.url && /^\/admin\/?(\?.*)?$/.test(req.url)) req.url = '/admin.html';
+        next();
+      });
+    },
+  };
+}
+
+// In dev, the Hono API runs on :8787 and the admin API on :8788 (see `npm run dev`); Vite proxies to both.
 export default defineConfig({
-  plugins: [react(), precompress()],
+  plugins: [react(), precompress(), adminRoute()],
   server: {
     host: true,
-    proxy: { '/api': 'http://localhost:8787' },
+    proxy: { '/api': 'http://localhost:8787', '/admin-api': 'http://127.0.0.1:8788' },
   },
 });

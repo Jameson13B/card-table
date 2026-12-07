@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "sync": "node scripts/sync-tcg.ts",
-    "dev": "concurrently -k -n api,web -c yellow,cyan \"PORT=8787 STORAGE_DIR=.storage node --watch-path=server --watch-path=shared --watch-path=data server/index.ts\" \"vite\"",
+    "dev": "concurrently -k -n api,admin,web -c yellow,magenta,cyan \"PORT=8787 STORAGE_DIR=.storage node --watch-path=server --watch-path=shared --watch-path=data server/index.ts\" \"node --watch-path=server/admin.ts --watch-path=shared server/admin.ts\" \"vite\"",
     "build": "tsc -b && vite build",
     "start": "node server/index.ts",
     "typecheck": "tsc -b",

@@ -2,9 +2,9 @@
   "site": {
     "name": "Neon Clubhouse TCG",
     "tagline": "Buy · Sell · Trade · SLC Pickup",
-    "email": "jamesonb@hey.com"
+    "email": "tcg@atomic10.studio"
   },
-  "syncedAt": "2026-12-07T04:12:23.309Z",
+  "syncedAt": "2026-12-07T06:25:54.192Z",
   "boxes": [
     {
       "id": "illustration-rares",
@@ -23,6 +23,12 @@
       "name": "Hits box",
       "label": "HITS",
       "note": ""
+    },
+    {
+      "id": "pok-and-masterballs",
+      "name": "Pokè and Masterballs",
+      "label": "3 for $2",
+      "note": ""
     }
   ],
   "items": [
@@ -40,13 +46,13 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "2026-09-16",
-      "sellers": 128,
+      "sellers": 131,
       "energyType": [],
       "image": "/img/products/704144.webp",
       "imageSmall": "/img/products/704144_sm.webp",
       "imageSize": {
         "w": 420,
-        "h": 398
+        "h": 397
       },
       "condition": "Sealed",
       "graded": "",
@@ -56,7 +62,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 257.43,
+      "marketPrice": 261.36,
       "lockPrice": false
     },
     {
@@ -73,7 +79,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "2026-05-22",
-      "sellers": 173,
+      "sellers": 171,
       "energyType": [],
       "image": "/img/products/684452.webp",
       "imageSmall": "/img/products/684452_sm.webp",
@@ -89,7 +95,7 @@
       "status": "available",
       "notes": "",
       "myPrice": 115,
-      "marketPrice": 115.73,
+      "marketPrice": 115.78,
       "lockPrice": false
     },
     {
@@ -106,7 +112,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "2026-11-06",
-      "sellers": 206,
+      "sellers": 190,
       "energyType": [],
       "image": "/img/products/712102.webp",
       "imageSmall": "/img/products/712102_sm.webp",
@@ -122,7 +128,7 @@
       "status": "available",
       "notes": "",
       "myPrice": 73,
-      "marketPrice": 76.9528,
+      "marketPrice": 83.7788,
       "lockPrice": false
     },
     {
@@ -139,7 +145,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "2026-07-17",
-      "sellers": 218,
+      "sellers": 220,
       "energyType": [],
       "image": "/img/products/692947.webp",
       "imageSmall": "/img/products/692947_sm.webp",
@@ -155,7 +161,7 @@
       "status": "available",
       "notes": "",
       "myPrice": 70,
-      "marketPrice": 74.75,
+      "marketPrice": 77.82,
       "lockPrice": false
     },
     {
@@ -172,7 +178,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "2026-05-22",
-      "sellers": 333,
+      "sellers": 336,
       "energyType": [],
       "image": "/img/products/684450.webp",
       "imageSmall": "/img/products/684450_sm.webp",
@@ -188,7 +194,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 70.13,
+      "marketPrice": 70.62,
       "lockPrice": false
     },
     {
@@ -205,7 +211,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "2026-09-16",
-      "sellers": 152,
+      "sellers": 129,
       "energyType": [],
       "image": "/img/products/704191.webp",
       "imageSmall": "/img/products/704191_sm.webp",
@@ -221,7 +227,7 @@
       "status": "available",
       "notes": "1 at listed price. 1 at market.",
       "myPrice": 295,
-      "marketPrice": 307.59,
+      "marketPrice": 315.5008,
       "lockPrice": true
     },
     {
@@ -238,7 +244,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "2026-09-16",
-      "sellers": 121,
+      "sellers": 125,
       "energyType": [],
       "image": "/img/products/704169.webp",
       "imageSmall": "/img/products/704169_sm.webp",
@@ -254,7 +260,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 58.1968,
+      "marketPrice": 57.38,
       "lockPrice": false
     },
     {
@@ -271,7 +277,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "2026-09-16",
-      "sellers": 130,
+      "sellers": 129,
       "energyType": [],
       "image": "/img/products/704155.webp",
       "imageSmall": "/img/products/704155_sm.webp",
@@ -287,7 +293,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 48.45,
+      "marketPrice": 48.15,
       "lockPrice": false
     },
     {
@@ -304,7 +310,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "2026-09-16",
-      "sellers": 120,
+      "sellers": 122,
       "energyType": [],
       "image": "/img/products/704168.webp",
       "imageSmall": "/img/products/704168_sm.webp",
@@ -320,7 +326,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 47.5,
+      "marketPrice": 47.93,
       "lockPrice": false
     },
     {
@@ -337,7 +343,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "2025-07-18",
-      "sellers": 101,
+      "sellers": 95,
       "energyType": [],
       "image": "/img/products/668632.webp",
       "imageSmall": "/img/products/668632_sm.webp",
@@ -353,7 +359,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 110.51,
+      "marketPrice": 112.91,
       "lockPrice": false
     },
     {
@@ -370,7 +376,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "",
-      "sellers": 178,
+      "sellers": 174,
       "energyType": [],
       "image": "/img/products/616305.webp",
       "imageSmall": "/img/products/616305_sm.webp",
@@ -386,7 +392,7 @@
       "status": "available",
       "notes": "",
       "myPrice": 50,
-      "marketPrice": 39.0172,
+      "marketPrice": 38.42,
       "lockPrice": false
     },
     {
@@ -403,7 +409,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "",
-      "sellers": 92,
+      "sellers": 93,
       "energyType": [],
       "image": "/img/products/625952.webp",
       "imageSmall": "/img/products/625952_sm.webp",
@@ -436,7 +442,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "",
-      "sellers": 67,
+      "sellers": 69,
       "energyType": [],
       "image": "/img/products/616303.webp",
       "imageSmall": "/img/products/616303_sm.webp",
@@ -469,7 +475,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "2026-11-06",
-      "sellers": 185,
+      "sellers": 181,
       "energyType": [],
       "image": "/img/products/712097.webp",
       "imageSmall": "/img/products/712097_sm.webp",
@@ -485,7 +491,7 @@
       "status": "available",
       "notes": "",
       "myPrice": 40,
-      "marketPrice": 39.22,
+      "marketPrice": 41.61,
       "lockPrice": false
     },
     {
@@ -518,7 +524,7 @@
       "status": "available",
       "notes": "",
       "myPrice": 40,
-      "marketPrice": 37.42,
+      "marketPrice": 36.09,
       "lockPrice": false
     },
     {
@@ -535,7 +541,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "",
-      "sellers": 33,
+      "sellers": 36,
       "energyType": [],
       "image": "/img/products/616951.webp",
       "imageSmall": "/img/products/616951_sm.webp",
@@ -568,7 +574,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "2026-05-22",
-      "sellers": 94,
+      "sellers": 97,
       "energyType": [],
       "image": "/img/products/684458.webp",
       "imageSmall": "/img/products/684458_sm.webp",
@@ -601,7 +607,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "",
-      "sellers": 100,
+      "sellers": 98,
       "energyType": [],
       "image": "/img/products/686437.webp",
       "imageSmall": "/img/products/686437_sm.webp",
@@ -617,7 +623,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 32.62,
+      "marketPrice": 32.81,
       "lockPrice": false
     },
     {
@@ -634,7 +640,7 @@
       "productType": "Sealed Products",
       "sealed": true,
       "releaseDate": "",
-      "sellers": 94,
+      "sellers": 93,
       "energyType": [],
       "image": "/img/products/686438.webp",
       "imageSmall": "/img/products/686438_sm.webp",
@@ -650,7 +656,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 28.59,
+      "marketPrice": 28.32,
       "lockPrice": false
     },
     {
@@ -683,7 +689,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 23.88,
+      "marketPrice": 24.01,
       "lockPrice": false
     },
     {
@@ -700,7 +706,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2025-09-26",
-      "sellers": 175,
+      "sellers": 183,
       "energyType": [
         "Fire"
       ],
@@ -723,7 +729,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 19.76,
+      "marketPrice": 19.72,
       "lockPrice": false
     },
     {
@@ -775,7 +781,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2021-08-27",
-      "sellers": 222,
+      "sellers": 233,
       "energyType": [
         "Lightning"
       ],
@@ -845,7 +851,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2025-05-30",
-      "sellers": 415,
+      "sellers": 413,
       "energyType": [
         "Darkness"
       ],
@@ -863,7 +869,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 4.97,
+      "marketPrice": 5.23,
       "lockPrice": false
     },
     {
@@ -880,7 +886,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "",
-      "sellers": 1,
+      "sellers": 3,
       "energyType": [
         "Fire"
       ],
@@ -903,7 +909,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 98.52,
+      "marketPrice": 102.51,
       "lockPrice": false
     },
     {
@@ -920,7 +926,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "",
-      "sellers": 15,
+      "sellers": 7,
       "energyType": [
         "Water"
       ],
@@ -943,7 +949,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 47.09,
+      "marketPrice": 48.78,
       "lockPrice": false
     },
     {
@@ -960,7 +966,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "",
-      "sellers": 73,
+      "sellers": 70,
       "energyType": [
         "Fire"
       ],
@@ -983,7 +989,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 10.87,
+      "marketPrice": 10.78,
       "lockPrice": false
     },
     {
@@ -1000,7 +1006,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2023-03-31",
-      "sellers": 222,
+      "sellers": 225,
       "energyType": [
         "Fire"
       ],
@@ -1018,7 +1024,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 12.06,
+      "marketPrice": 12.08,
       "lockPrice": false
     },
     {
@@ -1035,7 +1041,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2024-05-24",
-      "sellers": 275,
+      "sellers": 280,
       "energyType": [
         "Fire"
       ],
@@ -1053,7 +1059,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 12.33,
+      "marketPrice": 11.83,
       "lockPrice": false
     },
     {
@@ -1070,7 +1076,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-11-06",
-      "sellers": 192,
+      "sellers": 206,
       "energyType": [
         "Colorless"
       ],
@@ -1088,7 +1094,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 8.74,
+      "marketPrice": 8.73,
       "lockPrice": false
     },
     {
@@ -1105,7 +1111,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2025-07-18",
-      "sellers": 147,
+      "sellers": 146,
       "energyType": [
         "Metal"
       ],
@@ -1123,7 +1129,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 6.84,
+      "marketPrice": 6.92,
       "lockPrice": false
     },
     {
@@ -1175,7 +1181,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-01-30",
-      "sellers": 310,
+      "sellers": 318,
       "energyType": [
         "Fighting"
       ],
@@ -1193,7 +1199,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 4.88,
+      "marketPrice": 5.06,
       "lockPrice": false
     },
     {
@@ -1210,7 +1216,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2025-09-26",
-      "sellers": 317,
+      "sellers": 314,
       "energyType": [
         "Fire"
       ],
@@ -1228,7 +1234,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 5.63,
+      "marketPrice": 5.44,
       "lockPrice": false
     },
     {
@@ -1280,7 +1286,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2022-12-02",
-      "sellers": 77,
+      "sellers": 79,
       "energyType": [],
       "image": "/img/products/571590.jpg",
       "imageSmall": "/img/products/571590_sm.jpg",
@@ -1296,7 +1302,7 @@
       "status": "available",
       "notes": "Make me an offer!",
       "myPrice": 25,
-      "marketPrice": 1.46,
+      "marketPrice": 1.44,
       "lockPrice": false
     },
     {
@@ -1313,7 +1319,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2025-03-28",
-      "sellers": 612,
+      "sellers": 632,
       "energyType": [
         "Colorless"
       ],
@@ -1331,7 +1337,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 4.86,
+      "marketPrice": 4.98,
       "lockPrice": false
     },
     {
@@ -1348,7 +1354,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-11-06",
-      "sellers": 252,
+      "sellers": 247,
       "energyType": [],
       "image": "/img/products/726573.jpg",
       "imageSmall": "/img/products/726573_sm.jpg",
@@ -1364,7 +1370,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 4.4728,
+      "marketPrice": 3.99,
       "lockPrice": false
     },
     {
@@ -1381,7 +1387,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-01-30",
-      "sellers": 410,
+      "sellers": 414,
       "energyType": [
         "Psychic"
       ],
@@ -1399,7 +1405,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 3.58,
+      "marketPrice": 3.43,
       "lockPrice": false
     },
     {
@@ -1416,7 +1422,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-03-27",
-      "sellers": 554,
+      "sellers": 562,
       "energyType": [
         "Darkness"
       ],
@@ -1434,7 +1440,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 4.18,
+      "marketPrice": 3.95,
       "lockPrice": false
     },
     {
@@ -1451,7 +1457,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2025-09-26",
-      "sellers": 573,
+      "sellers": 582,
       "energyType": [
         "Colorless"
       ],
@@ -1469,7 +1475,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 4.136,
+      "marketPrice": 3.92,
       "lockPrice": false
     },
     {
@@ -1486,7 +1492,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-07-17",
-      "sellers": 478,
+      "sellers": 492,
       "energyType": [
         "Metal"
       ],
@@ -1504,7 +1510,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 4.03,
+      "marketPrice": 3.9088,
       "lockPrice": false
     },
     {
@@ -1521,7 +1527,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-07-17",
-      "sellers": 433,
+      "sellers": 450,
       "energyType": [],
       "image": "/img/products/704862.jpg",
       "imageSmall": "/img/products/704862_sm.jpg",
@@ -1537,7 +1543,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 3.65,
+      "marketPrice": 4,
       "lockPrice": false
     },
     {
@@ -1554,7 +1560,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2023-06-09",
-      "sellers": 185,
+      "sellers": 186,
       "energyType": [
         "Fire"
       ],
@@ -1572,7 +1578,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 2.75,
+      "marketPrice": 2.8,
       "lockPrice": false
     },
     {
@@ -1589,7 +1595,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2025-09-26",
-      "sellers": 457,
+      "sellers": 471,
       "energyType": [
         "Darkness"
       ],
@@ -1607,7 +1613,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 2.89,
+      "marketPrice": 2.79,
       "lockPrice": false
     },
     {
@@ -1624,7 +1630,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-01-30",
-      "sellers": 539,
+      "sellers": 544,
       "energyType": [
         "Darkness"
       ],
@@ -1642,7 +1648,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 2.11,
+      "marketPrice": 2.17,
       "lockPrice": false
     },
     {
@@ -1659,7 +1665,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-07-17",
-      "sellers": 842,
+      "sellers": 851,
       "energyType": [
         "Fire"
       ],
@@ -1677,7 +1683,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 2.034,
+      "marketPrice": 1.8696,
       "lockPrice": false
     },
     {
@@ -1694,7 +1700,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2025-03-21",
-      "sellers": 132,
+      "sellers": 131,
       "energyType": [],
       "image": "/img/products/617115.jpg",
       "imageSmall": "/img/products/617115_sm.jpg",
@@ -1710,7 +1716,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 2.14,
+      "marketPrice": 2.28,
       "lockPrice": false
     },
     {
@@ -1727,7 +1733,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-07-17",
-      "sellers": 909,
+      "sellers": 918,
       "energyType": [
         "Darkness"
       ],
@@ -1745,7 +1751,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 1.05,
+      "marketPrice": 1.2,
       "lockPrice": false
     },
     {
@@ -1762,7 +1768,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-03-27",
-      "sellers": 1065,
+      "sellers": 1080,
       "energyType": [
         "Darkness"
       ],
@@ -1780,7 +1786,7 @@
       "status": "available",
       "notes": "",
       "myPrice": 1,
-      "marketPrice": 1.18,
+      "marketPrice": 1.13,
       "lockPrice": false
     },
     {
@@ -1797,7 +1803,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-09-16",
-      "sellers": 994,
+      "sellers": 1020,
       "energyType": [
         "Fighting"
       ],
@@ -1815,7 +1821,7 @@
       "status": "available",
       "notes": "",
       "myPrice": 1,
-      "marketPrice": 0.9452,
+      "marketPrice": 0.89,
       "lockPrice": false
     },
     {
@@ -1832,7 +1838,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-05-22",
-      "sellers": 1091,
+      "sellers": 1100,
       "energyType": [
         "Colorless"
       ],
@@ -1850,7 +1856,147 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 1.14,
+      "marketPrice": 1.15,
+      "lockPrice": false
+    },
+    {
+      "id": "727587",
+      "productId": 727587,
+      "tcgUrl": "https://www.tcgplayer.com/product/727587",
+      "section": "bulk",
+      "box": "illustration-rares",
+      "name": "Electivire",
+      "number": "108/103",
+      "set": "ME06: Delta Reign",
+      "setCode": "DLR",
+      "rarity": "Illustration Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2026-11-06",
+      "sellers": 291,
+      "energyType": [
+        "Lightning"
+      ],
+      "image": "/img/products/727587.jpg",
+      "imageSmall": "/img/products/727587_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 2.8,
+      "lockPrice": false
+    },
+    {
+      "id": "726561",
+      "productId": 726561,
+      "tcgUrl": "https://www.tcgplayer.com/product/726561",
+      "section": "bulk",
+      "box": "illustration-rares",
+      "name": "Pincurchin",
+      "number": "109/103",
+      "set": "ME06: Delta Reign",
+      "setCode": "DLR",
+      "rarity": "Illustration Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2026-11-06",
+      "sellers": 248,
+      "energyType": [
+        "Lightning"
+      ],
+      "image": "/img/products/726561.jpg",
+      "imageSmall": "/img/products/726561_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 2.29,
+      "lockPrice": false
+    },
+    {
+      "id": "726562",
+      "productId": 726562,
+      "tcgUrl": "https://www.tcgplayer.com/product/726562",
+      "section": "bulk",
+      "box": "illustration-rares",
+      "name": "Enamorus",
+      "number": "110/103",
+      "set": "ME06: Delta Reign",
+      "setCode": "DLR",
+      "rarity": "Illustration Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2026-11-06",
+      "sellers": 271,
+      "energyType": [
+        "Psychic"
+      ],
+      "image": "/img/products/726562.jpg",
+      "imageSmall": "/img/products/726562_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 2.2808,
+      "lockPrice": false
+    },
+    {
+      "id": "716225",
+      "productId": 716225,
+      "tcgUrl": "https://www.tcgplayer.com/product/716225",
+      "section": "bulk",
+      "box": "illustration-rares",
+      "name": "Scraggy",
+      "number": "140/128",
+      "set": "ME: 30th Celebration",
+      "setCode": "30C",
+      "rarity": "Illustration Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2026-09-16",
+      "sellers": 1045,
+      "energyType": [
+        "Darkness"
+      ],
+      "image": "/img/products/716225.jpg",
+      "imageSmall": "/img/products/716225_sm.jpg",
+      "imageSize": {
+        "w": 286,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 0.86,
       "lockPrice": false
     },
     {
@@ -1867,7 +2013,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2021-06-18",
-      "sellers": 403,
+      "sellers": 400,
       "energyType": [
         "Water"
       ],
@@ -1884,7 +2030,7 @@
       "qty": 1,
       "status": "available",
       "notes": "",
-      "myPrice": null,
+      "myPrice": 2,
       "marketPrice": 1.29,
       "lockPrice": false
     },
@@ -1902,7 +2048,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-05-22",
-      "sellers": 716,
+      "sellers": 722,
       "energyType": [
         "Dragon"
       ],
@@ -1920,7 +2066,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 2.18,
+      "marketPrice": 2.29,
       "lockPrice": false
     },
     {
@@ -1937,7 +2083,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-07-17",
-      "sellers": 505,
+      "sellers": 513,
       "energyType": [
         "Fighting"
       ],
@@ -1955,7 +2101,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 2.0528,
+      "marketPrice": 2.02,
       "lockPrice": false
     },
     {
@@ -1972,7 +2118,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-05-22",
-      "sellers": 809,
+      "sellers": 822,
       "energyType": [],
       "image": "/img/products/693554.jpg",
       "imageSmall": "/img/products/693554_sm.jpg",
@@ -1988,7 +2134,7 @@
       "status": "available",
       "notes": "",
       "myPrice": 1,
-      "marketPrice": 0.92,
+      "marketPrice": 0.93,
       "lockPrice": false
     },
     {
@@ -2005,7 +2151,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2025-07-18",
-      "sellers": 566,
+      "sellers": 574,
       "energyType": [
         "Colorless"
       ],
@@ -2019,11 +2165,11 @@
       "graded": "",
       "stamp": null,
       "trade": true,
-      "qty": 1,
+      "qty": 2,
       "status": "available",
       "notes": "",
       "myPrice": 1,
-      "marketPrice": 0.86,
+      "marketPrice": 0.85,
       "lockPrice": false
     },
     {
@@ -2040,7 +2186,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-01-30",
-      "sellers": 859,
+      "sellers": 862,
       "energyType": [
         "Fighting"
       ],
@@ -2075,7 +2221,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2025-07-18",
-      "sellers": 566,
+      "sellers": 578,
       "energyType": [
         "Fighting"
       ],
@@ -2093,7 +2239,7 @@
       "status": "available",
       "notes": "",
       "myPrice": 1,
-      "marketPrice": 0.82,
+      "marketPrice": 0.83,
       "lockPrice": false
     },
     {
@@ -2110,7 +2256,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-05-22",
-      "sellers": 779,
+      "sellers": 786,
       "energyType": [
         "Metal"
       ],
@@ -2145,7 +2291,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2026-05-22",
-      "sellers": 914,
+      "sellers": 916,
       "energyType": [
         "Psychic"
       ],
@@ -2180,7 +2326,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2025-07-18",
-      "sellers": 511,
+      "sellers": 515,
       "energyType": [
         "Darkness"
       ],
@@ -2198,7 +2344,77 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 1.08,
+      "marketPrice": 1.07,
+      "lockPrice": false
+    },
+    {
+      "id": "727588",
+      "productId": 727588,
+      "tcgUrl": "https://www.tcgplayer.com/product/727588",
+      "section": "bulk",
+      "box": "ultra-rares",
+      "name": "Mega Golisopod ex",
+      "number": "118/103",
+      "set": "ME06: Delta Reign",
+      "setCode": "DLR",
+      "rarity": "Ultra Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2026-11-06",
+      "sellers": 209,
+      "energyType": [
+        "Grass"
+      ],
+      "image": "/img/products/727588.jpg",
+      "imageSmall": "/img/products/727588_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 2.93,
+      "lockPrice": false
+    },
+    {
+      "id": "642609",
+      "productId": 642609,
+      "tcgUrl": "https://www.tcgplayer.com/product/642609",
+      "section": "bulk",
+      "box": "ultra-rares",
+      "name": "Kyurem ex",
+      "number": "157/086",
+      "set": "SV: Black Bolt",
+      "setCode": "BLK",
+      "rarity": "Ultra Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-07-18",
+      "sellers": 417,
+      "energyType": [
+        "Water"
+      ],
+      "image": "/img/products/642609.jpg",
+      "imageSmall": "/img/products/642609_sm.jpg",
+      "imageSize": {
+        "w": 288,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": 2,
+      "marketPrice": 1.2032,
       "lockPrice": false
     },
     {
@@ -2215,7 +2431,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2023-03-31",
-      "sellers": 655,
+      "sellers": 652,
       "energyType": [
         "Colorless"
       ],
@@ -2233,7 +2449,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 0.95,
+      "marketPrice": 0.97,
       "lockPrice": false
     },
     {
@@ -2266,7 +2482,7 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 1.078,
+      "marketPrice": 0.96,
       "lockPrice": false
     },
     {
@@ -2283,7 +2499,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2025-11-28",
-      "sellers": 151,
+      "sellers": 150,
       "energyType": [],
       "image": "/img/products/665897.jpg",
       "imageSmall": "/img/products/665897_sm.jpg",
@@ -2316,7 +2532,7 @@
       "productType": "Cards",
       "sealed": false,
       "releaseDate": "2020-11-20",
-      "sellers": 34,
+      "sellers": 32,
       "energyType": [],
       "image": "/img/products/571227.jpg",
       "imageSmall": "/img/products/571227_sm.jpg",
@@ -2332,8 +2548,640 @@
       "status": "available",
       "notes": "",
       "myPrice": null,
-      "marketPrice": 1.75,
+      "marketPrice": 1.77,
       "lockPrice": false
+    },
+    {
+      "id": "696607",
+      "productId": 696607,
+      "tcgUrl": "https://www.tcgplayer.com/product/696607",
+      "section": "bulk",
+      "box": "hits-box",
+      "name": "Mega Clefable ex",
+      "number": "072",
+      "set": "ME: Mega Evolution Promo",
+      "setCode": "MEP",
+      "rarity": "Promo",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-09-26",
+      "sellers": 617,
+      "energyType": [
+        "Psychic"
+      ],
+      "image": "/img/products/696607.jpg",
+      "imageSmall": "/img/products/696607_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 0.62,
+      "lockPrice": false
+    },
+    {
+      "id": "704765",
+      "productId": 704765,
+      "tcgUrl": "https://www.tcgplayer.com/product/704765",
+      "section": "bulk",
+      "box": "hits-box",
+      "name": "Mega Delphox ex",
+      "number": "008/084",
+      "set": "ME05: Pitch Black",
+      "setCode": "PBL",
+      "rarity": "Double Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2026-07-17",
+      "sellers": 1401,
+      "energyType": [
+        "Fire"
+      ],
+      "image": "/img/products/704765.jpg",
+      "imageSmall": "/img/products/704765_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 0.69,
+      "lockPrice": false
+    },
+    {
+      "id": "560369",
+      "productId": 560369,
+      "tcgUrl": "https://www.tcgplayer.com/product/560369",
+      "section": "bulk",
+      "box": "hits-box",
+      "name": "Dangerous Laser",
+      "number": "058/064",
+      "set": "SV: Shrouded Fable",
+      "setCode": "SFA",
+      "rarity": "ACE SPEC Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2024-08-02",
+      "sellers": 666,
+      "energyType": [],
+      "image": "/img/products/560369.jpg",
+      "imageSmall": "/img/products/560369_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 0.56,
+      "lockPrice": false
+    },
+    {
+      "id": "610474",
+      "productId": 610474,
+      "tcgUrl": "https://www.tcgplayer.com/product/610474",
+      "section": "bulk",
+      "box": "hits-box",
+      "name": "Prime Catcher",
+      "number": "119/131",
+      "set": "SV: Prismatic Evolutions",
+      "setCode": "PRE",
+      "rarity": "ACE SPEC Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-01-17",
+      "sellers": 1422,
+      "energyType": [],
+      "image": "/img/products/610474.jpg",
+      "imageSmall": "/img/products/610474_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 0.44,
+      "lockPrice": false
+    },
+    {
+      "id": "610472",
+      "productId": 610472,
+      "tcgUrl": "https://www.tcgplayer.com/product/610472",
+      "section": "bulk",
+      "box": "hits-box",
+      "name": "Maximum Belt",
+      "number": "117/131",
+      "set": "SV: Prismatic Evolutions",
+      "setCode": "PRE",
+      "rarity": "ACE SPEC Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-01-17",
+      "sellers": 1278,
+      "energyType": [],
+      "image": "/img/products/610472.jpg",
+      "imageSmall": "/img/products/610472_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 0.43,
+      "lockPrice": false
+    },
+    {
+      "id": "642711",
+      "productId": 642711,
+      "tcgUrl": "https://www.tcgplayer.com/product/642711",
+      "section": "bulk",
+      "box": "hits-box",
+      "name": "Chandelure (Poke Ball Pattern)",
+      "number": "018/086",
+      "set": "SV: White Flare",
+      "setCode": "WHT",
+      "rarity": "Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-07-18",
+      "sellers": 224,
+      "energyType": [
+        "Fire"
+      ],
+      "image": "/img/coming-soon-card.svg",
+      "imageSmall": "/img/coming-soon-card.svg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 0.77,
+      "lockPrice": false
+    },
+    {
+      "id": "668957",
+      "productId": 668957,
+      "tcgUrl": "https://www.tcgplayer.com/product/668957",
+      "section": "bulk",
+      "box": "hits-box",
+      "name": "Zekrom ex (Black Bolt Stamped)",
+      "number": "034/086",
+      "set": "Miscellaneous Cards & Products",
+      "setCode": "MCAP",
+      "rarity": "Double Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "",
+      "sellers": 541,
+      "energyType": [
+        "Lightning"
+      ],
+      "image": "/img/products/668957.jpg",
+      "imageSmall": "/img/products/668957_sm.jpg",
+      "imageSize": {
+        "w": 282,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": {
+        "x": 18,
+        "y": 40,
+        "w": 40,
+        "h": 19
+      },
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 0.69,
+      "lockPrice": false
+    },
+    {
+      "id": "668958",
+      "productId": 668958,
+      "tcgUrl": "https://www.tcgplayer.com/product/668958",
+      "section": "bulk",
+      "box": "hits-box",
+      "name": "Reshiram ex (White Flare Stamped)",
+      "number": "020/086",
+      "set": "Miscellaneous Cards & Products",
+      "setCode": "MCAP",
+      "rarity": "Double Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "",
+      "sellers": 560,
+      "energyType": [
+        "Fire"
+      ],
+      "image": "/img/products/668958.jpg",
+      "imageSmall": "/img/products/668958_sm.jpg",
+      "imageSize": {
+        "w": 284,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": {
+        "x": 82,
+        "y": 46,
+        "w": 42,
+        "h": 21
+      },
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": null,
+      "marketPrice": 0.672,
+      "lockPrice": false
+    },
+    {
+      "id": "642721",
+      "productId": 642721,
+      "tcgUrl": "https://www.tcgplayer.com/product/642721",
+      "section": "bulk",
+      "box": "pok-and-masterballs",
+      "name": "Alomomola (Poke Ball Pattern)",
+      "number": "024/086",
+      "set": "SV: Black Bolt",
+      "setCode": "BLK",
+      "rarity": "Uncommon",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-07-18",
+      "sellers": 272,
+      "energyType": [
+        "Water"
+      ],
+      "image": "/img/products/642721.jpg",
+      "imageSmall": "/img/products/642721_sm.jpg",
+      "imageSize": {
+        "w": 285,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": 0.5,
+      "marketPrice": 0.48,
+      "lockPrice": true
+    },
+    {
+      "id": "642698",
+      "productId": 642698,
+      "tcgUrl": "https://www.tcgplayer.com/product/642698",
+      "section": "bulk",
+      "box": "pok-and-masterballs",
+      "name": "Pansage (Poke Ball Pattern)",
+      "number": "004/086",
+      "set": "SV: Black Bolt",
+      "setCode": "BLK",
+      "rarity": "Common",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-07-18",
+      "sellers": 713,
+      "energyType": [
+        "Grass"
+      ],
+      "image": "/img/products/642698.jpg",
+      "imageSmall": "/img/products/642698_sm.jpg",
+      "imageSize": {
+        "w": 284,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": 0.5,
+      "marketPrice": 0.26,
+      "lockPrice": true
+    },
+    {
+      "id": "642372",
+      "productId": 642372,
+      "tcgUrl": "https://www.tcgplayer.com/product/642372",
+      "section": "bulk",
+      "box": "pok-and-masterballs",
+      "name": "Pignite (Poke Ball Pattern)",
+      "number": "012/086",
+      "set": "SV: White Flare",
+      "setCode": "WHT",
+      "rarity": "Common",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-07-18",
+      "sellers": 325,
+      "energyType": [
+        "Fire"
+      ],
+      "image": "/img/coming-soon-card.svg",
+      "imageSmall": "/img/coming-soon-card.svg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": 0.5,
+      "marketPrice": 0.33,
+      "lockPrice": true
+    },
+    {
+      "id": "642395",
+      "productId": 642395,
+      "tcgUrl": "https://www.tcgplayer.com/product/642395",
+      "section": "bulk",
+      "box": "pok-and-masterballs",
+      "name": "Cofagrigus (Poke Ball Pattern)",
+      "number": "040/086",
+      "set": "SV: White Flare",
+      "setCode": "WHT",
+      "rarity": "Rare",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-07-18",
+      "sellers": 347,
+      "energyType": [
+        "Psychic"
+      ],
+      "image": "/img/coming-soon-card.svg",
+      "imageSmall": "/img/coming-soon-card.svg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": 0.5,
+      "marketPrice": 0.36,
+      "lockPrice": true
+    },
+    {
+      "id": "642735",
+      "productId": 642735,
+      "tcgUrl": "https://www.tcgplayer.com/product/642735",
+      "section": "bulk",
+      "box": "pok-and-masterballs",
+      "name": "Reuniclus (Poke Ball Pattern)",
+      "number": "039/086",
+      "set": "SV: Black Bolt",
+      "setCode": "BLK",
+      "rarity": "Uncommon",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-07-18",
+      "sellers": 257,
+      "energyType": [
+        "Psychic"
+      ],
+      "image": "/img/products/642735.jpg",
+      "imageSmall": "/img/products/642735_sm.jpg",
+      "imageSize": {
+        "w": 284,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": 0.5,
+      "marketPrice": 0.56,
+      "lockPrice": true
+    },
+    {
+      "id": "642708",
+      "productId": 642708,
+      "tcgUrl": "https://www.tcgplayer.com/product/642708",
+      "section": "bulk",
+      "box": "pok-and-masterballs",
+      "name": "Darmanitan (Poke Ball Pattern)",
+      "number": "014/086",
+      "set": "SV: Black Bolt",
+      "setCode": "BLK",
+      "rarity": "Uncommon",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-07-18",
+      "sellers": 330,
+      "energyType": [
+        "Fire"
+      ],
+      "image": "/img/products/642708.jpg",
+      "imageSmall": "/img/products/642708_sm.jpg",
+      "imageSize": {
+        "w": 286,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": 0.5,
+      "marketPrice": 0.4208,
+      "lockPrice": true
+    },
+    {
+      "id": "610544",
+      "productId": 610544,
+      "tcgUrl": "https://www.tcgplayer.com/product/610544",
+      "section": "bulk",
+      "box": "pok-and-masterballs",
+      "name": "Dipplin (Poke Ball Pattern)",
+      "number": "010/131",
+      "set": "SV: Prismatic Evolutions",
+      "setCode": "PRE",
+      "rarity": "Uncommon",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-01-17",
+      "sellers": 595,
+      "energyType": [
+        "Grass"
+      ],
+      "image": "/img/products/610544.jpg",
+      "imageSmall": "/img/products/610544_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": 0.5,
+      "marketPrice": 0.39,
+      "lockPrice": true
+    },
+    {
+      "id": "610608",
+      "productId": 610608,
+      "tcgUrl": "https://www.tcgplayer.com/product/610608",
+      "section": "bulk",
+      "box": "pok-and-masterballs",
+      "name": "Black Belt's Training (Poke Ball Pattern)",
+      "number": "097/131",
+      "set": "SV: Prismatic Evolutions",
+      "setCode": "PRE",
+      "rarity": "Common",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-01-17",
+      "sellers": 1010,
+      "energyType": [],
+      "image": "/img/products/610608.jpg",
+      "imageSmall": "/img/products/610608_sm.jpg",
+      "imageSize": {
+        "w": 287,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": 0.5,
+      "marketPrice": 0.27,
+      "lockPrice": true
+    },
+    {
+      "id": "694693",
+      "productId": 694693,
+      "tcgUrl": "https://www.tcgplayer.com/product/694693",
+      "section": "bulk",
+      "box": "pok-and-masterballs",
+      "name": "Charmeleon (Cosmos Holo)",
+      "number": "079",
+      "set": "ME: Mega Evolution Promo",
+      "setCode": "MEP",
+      "rarity": "Promo",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-09-26",
+      "sellers": 653,
+      "energyType": [
+        "Fire"
+      ],
+      "image": "/img/products/694693.jpg",
+      "imageSmall": "/img/products/694693_sm.jpg",
+      "imageSize": {
+        "w": 286,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": 0.5,
+      "marketPrice": 0.6588,
+      "lockPrice": true
+    },
+    {
+      "id": "686342",
+      "productId": 686342,
+      "tcgUrl": "https://www.tcgplayer.com/product/686342",
+      "section": "bulk",
+      "box": "pok-and-masterballs",
+      "name": "Chikorita (Cosmos Holo)",
+      "number": "069",
+      "set": "ME: Mega Evolution Promo",
+      "setCode": "MEP",
+      "rarity": "Promo",
+      "productType": "Cards",
+      "sealed": false,
+      "releaseDate": "2025-09-26",
+      "sellers": 921,
+      "energyType": [
+        "Grass"
+      ],
+      "image": "/img/products/686342.jpg",
+      "imageSmall": "/img/products/686342_sm.jpg",
+      "imageSize": {
+        "w": 286,
+        "h": 400
+      },
+      "condition": "NM",
+      "graded": "",
+      "stamp": null,
+      "trade": true,
+      "qty": 1,
+      "status": "available",
+      "notes": "",
+      "myPrice": 0.5,
+      "marketPrice": 0.328,
+      "lockPrice": true
     }
   ],
   "wanted": [
@@ -2341,64 +3189,64 @@
       "id": "w-singles-0",
       "kind": "single",
       "name": "Wailord",
-      "detail": "",
-      "image": "",
-      "tcgUrl": "",
-      "note": "169/159"
+      "detail": "SV09: Journey Together · #162/159",
+      "image": "/img/products/623589_sm.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/623589",
+      "note": ""
     },
     {
       "id": "w-singles-1",
       "kind": "single",
       "name": "Xerneas",
-      "detail": "",
-      "image": "",
-      "tcgUrl": "",
-      "note": "91/86"
+      "detail": "ME04: Chaos Rising · #091/086",
+      "image": "/img/products/693564_sm.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/693564",
+      "note": ""
     },
     {
       "id": "w-singles-2",
       "kind": "single",
-      "name": "Mimikyu Delta Species",
-      "detail": "",
-      "image": "",
-      "tcgUrl": "",
-      "note": "SWSH136"
+      "name": "Mimikyu (Delta Species)",
+      "detail": "SWSH: Sword & Shield Promo Cards · #SWSH136",
+      "image": "/img/products/251092_sm.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/251092",
+      "note": ""
     },
     {
       "id": "w-singles-3",
       "kind": "single",
-      "name": "Snorlax Promo",
-      "detail": "",
-      "image": "",
-      "tcgUrl": "",
-      "note": "SVP122"
+      "name": "Snorlax",
+      "detail": "SV: Scarlet & Violet Promo Cards · #122",
+      "image": "/img/products/554297_sm.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/554297",
+      "note": ""
     },
     {
       "id": "w-singles-4",
       "kind": "single",
       "name": "Kingdra",
-      "detail": "",
-      "image": "",
-      "tcgUrl": "",
-      "note": "TG03/TG30"
+      "detail": "SWSH10: Astral Radiance Trainer Gallery · #TG03/TG30",
+      "image": "/img/products/272474_sm.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/272474",
+      "note": ""
     },
     {
       "id": "w-singles-5",
       "kind": "single",
-      "name": "Rayquaza Promo",
-      "detail": "",
-      "image": "",
-      "tcgUrl": "",
-      "note": "SWSH29"
+      "name": "Rayquaza",
+      "detail": "SWSH: Sword & Shield Promo Cards · #SWSH029",
+      "image": "/img/products/214240_sm.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/214240",
+      "note": ""
     },
     {
       "id": "w-singles-6",
       "kind": "single",
-      "name": "Radiant Evee",
-      "detail": "",
-      "image": "",
-      "tcgUrl": "",
-      "note": "SWSH230"
+      "name": "Radiant Eevee",
+      "detail": "SWSH: Sword & Shield Promo Cards · #SWSH230",
+      "image": "/img/products/270724_sm.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/270724",
+      "note": ""
     },
     {
       "id": "w-singles-7",

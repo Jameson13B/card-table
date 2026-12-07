@@ -1,5 +1,6 @@
 import { forwardRef } from 'react';
 import type { WantedItem } from '../../shared/types.ts';
+import { imgFallback } from './ItemArt.tsx';
 
 interface Props {
   wanted: WantedItem[];
@@ -32,7 +33,7 @@ export const WantedSign = forwardRef<HTMLElement, Props>(function WantedSign({ w
                   <li key={w.id}>
                     <button type="button" className="wanted-row" onClick={() => onHaveOne(w)} aria-label={`I have ${w.name}`}>
                       {w.image ? (
-                        <img src={w.image} alt="" loading="lazy" className={w.kind === 'sealed' ? 'is-sealed' : ''} />
+                        <img src={w.image} alt="" loading="lazy" className={w.kind === 'sealed' ? 'is-sealed' : ''} onError={imgFallback(w.kind === 'sealed')} />
                       ) : (
                         <span className="wanted-dot" aria-hidden>
                           ★

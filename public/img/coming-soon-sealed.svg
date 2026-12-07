@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="340" viewBox="0 0 420 340">
+  <path d="M40 92 L210 40 L380 92 L380 300 L210 330 L40 300 Z" fill="#9d764d"/>
+  <path d="M40 92 L210 40 L380 92 L210 140 Z" fill="#c49a6c"/>
+  <path d="M210 140 L380 92 L380 300 L210 330 Z" fill="#8a6640"/>
+  <path d="M118 68 L288 118" stroke="#e8d3b4" stroke-opacity=".55" stroke-width="22"/>
+  <path d="M288 118 L288 170" stroke="#e8d3b4" stroke-opacity=".45" stroke-width="22"/>
+  <g transform="translate(125 230) skewY(16)">
+    <rect x="-70" y="-46" width="140" height="74" rx="6" fill="#f3ece2"/>
+    <g font-family="Rubik, system-ui, -apple-system, 'Segoe UI', sans-serif" text-anchor="middle" fill="#2a1c10">
+      <text y="-12" font-size="19" font-weight="700" letter-spacing="1">IMAGE</text>
+      <text y="14" font-size="14" font-weight="600" letter-spacing="1">COMING SOON</text>
+    </g>
+  </g>
+</svg>
